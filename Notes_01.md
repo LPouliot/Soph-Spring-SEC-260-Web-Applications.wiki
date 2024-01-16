@@ -16,7 +16,9 @@
 
 7. Read Chapter 1 (Overview of HTTP)
 
+***
 
+## Notes:
 
 
 
