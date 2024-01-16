@@ -1,6 +1,6 @@
 # Welcome to the Sophomore-Spring-SEC-260-01-Web and Applications Security wiki!
 
-# [Weeks]()
+# [Weeks](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/1Weeks)
 
 ###
 
