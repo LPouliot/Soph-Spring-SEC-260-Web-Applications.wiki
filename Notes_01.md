@@ -20,7 +20,7 @@
 
 ## Notes:
 
-### HTTP: The Internet’s Multimedia Courier:
+### `HTTP: The Internet’s Multimedia Courier`
 
 HTTP moves the bulk of this information quickly, conveniently, and reliably from web servers all around the world to web browsers on people’s desktops.
 
@@ -28,7 +28,7 @@ Because HTTP uses reliable data-transmission protocols, it guarantees that your 
 
 ***
 
-### Web Clients and Servers
+### `Web Clients and Servers`
 
 Web content lives onweb servers. Web servers speak the HTTP protocol, so they are often called HTTP servers. These HTTP servers store the Internet’s data and provide the data when it is requested by HTTP clients.
 
