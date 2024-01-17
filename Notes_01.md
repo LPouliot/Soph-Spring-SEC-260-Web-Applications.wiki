@@ -26,6 +26,8 @@ HTTP moves the bulk of this information quickly, conveniently, and reliably from
 
 Because HTTP uses reliable data-transmission protocols, it guarantees that your data will not be damaged or scrambled in transit, even when it comes from the other side of the globe.
 
+***
+
 ### Web Clients and Servers
 
 Web content lives onweb servers. Web servers speak the HTTP protocol, so they are often called HTTP servers. These HTTP servers store the Internet’s data and provide the data when it is requested by HTTP clients.
