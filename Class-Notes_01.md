@@ -1,7 +1,3 @@
-# Whoops did the first notes in Google Docs
-
-[Intro and Review](https://docs.google.com/document/d/1SX8I725t56rfhfbzPRCMsYe-Jw7UeOInkO6wCeXjxH8/edit)
-
 # HTML and VI Basics
 
 What is a Web Page
