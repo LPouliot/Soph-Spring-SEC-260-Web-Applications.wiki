@@ -37,10 +37,16 @@ First HTML Page: Body
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/43d16516-0936-437f-a430-6bc6faff300c)
 
 Some Simple Tags
+* Hyperlink
+* Images inserts
+* Italics
+* Brackets for new lines
+* Bold
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/271b6e85-bcc4-4954-852e-28cf06f38c43)
 
 Some Simple Tags - Example
+* <a> <a/> - used for a link?
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5c900d78-1906-4878-aac9-afb21f4c6015)
 
