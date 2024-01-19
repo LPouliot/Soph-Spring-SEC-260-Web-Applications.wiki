@@ -58,10 +58,14 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0b10fa3e-f294-4f8b-900d-e87685a73acc)
 
-Deliverable-1: Submit Screen Capture of curl's command's output
+`Deliverable-1: Submit Screen Capture of curl's command's output`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9e71fca1-a429-4b04-9686-855e28418472)
 
 
-
-Deliverable-2: Submit screen capture of Apache Test Page
+`Deliverable-2: Submit screen capture of Apache Test Page`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fce3ae60-cfc8-4abb-9440-55cfe890407c)
+
+
+
