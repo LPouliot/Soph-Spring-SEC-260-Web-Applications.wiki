@@ -81,12 +81,12 @@
 2. Use vi to create a file called index.html. Also once done, you'll need to save the file before anything html can be seen!
 * use i for insert
 * use the esc button to exit
-* :w - to write 
+* :w - to write `DO THIS OR IT WILL NOT SAVE`
 * :wq - to write and quit
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/22cc6499-dce3-4f04-a54a-c76fc1d2bd1c)
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/abebf2a0-e771-4f8b-beaa-bd229a366a61)
 
 Check out "VI-Help-Sheet" under Lecture for help on VI
 
@@ -94,13 +94,50 @@ Check out "VI-Help-Sheet" under Lecture for help on VI
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/46e3e186-66b8-4a78-b06e-d484e51f140e)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b6ef802b-508e-45a8-aaad-83cfe5b25abd)
+
 Tips: vi reminder (vi the_filename) will open the file in insert mode:
 
 * ESC will take you out of Insert Mode
 * Pressing the "i" key will put you back in Insert Mode
 * When all changes are done: ESC (to exit Insert Mode) then ":" will put you in Command Mode then "wq" to write-quit (save) the file.
+* cat index.html to see the file
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ffc8a3b1-6da4-40cd-b1f1-5c7231467436)
 
 Can you see the page from your workstation's browser?
 
 `Deliverable-3: Screenshot of a browser rendering your web page`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0596292a-1b0d-4f64-9f5d-089c2caba27c)
+
+
+### `Adding PHP`
+
+1. Install PHP with: yum install php php-common php-cli php-curl
+
+2. Test PHP: php -v
+
+3. Restart httpd: systemctl restart httpd
+
+4. Testing httpd: systemctl status httpd
+
+5. Edit index.html with the following content:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e8c201ec-c9c8-4ba4-b974-58316633984c)
+
+6. Changing the extension:  mv index.html index.php
+
+
+`Deliverable-4: Screenshot of a browser rendering your web page with PHP added`
+
+
+### `Personalizing Your Page`
+
+Check out: [https://www.w3schools.com/html/Links to an external site.](https://www.w3schools.com/html/) 
+
+add some custom content to your page including a few different tags
+(e.g. For text styles: <h1> <p> For lists: <ul> <li>)
+
+
+`Deliverable-5: Screenshot of a browser rendering your personalized web page`
