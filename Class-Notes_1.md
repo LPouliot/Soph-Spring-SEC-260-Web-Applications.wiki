@@ -46,7 +46,7 @@ Some Simple Tags
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/271b6e85-bcc4-4954-852e-28cf06f38c43)
 
 Some Simple Tags - Example
-* <a> <a/> - used for a link?
+* a and a/ - used for a link?
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5c900d78-1906-4878-aac9-afb21f4c6015)
 
