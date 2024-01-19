@@ -1,4 +1,4 @@
-## Week 1: Introduction & HTML & VI
+## Week 1.1: Introduction
 
 > [Week Notes - 01](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Notes_01)
 >
