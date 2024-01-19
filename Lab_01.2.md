@@ -137,7 +137,7 @@ Can you see the page from your workstation's browser?
 Check out: [https://www.w3schools.com/html/Links to an external site.](https://www.w3schools.com/html/) 
 
 add some custom content to your page including a few different tags
-(e.g. For text styles: <h1> <p> For lists: <ul> <li>)
+* (e.g. For text styles: <h1> <p> For lists: <ul> <li>)
 
 
 `Deliverable-5: Screenshot of a browser rendering your personalized web page`
