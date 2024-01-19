@@ -14,7 +14,7 @@
 
 ***
 
-## [Google Notes During Class](https://drive.google.com/drive/folders/1ojHuIZne0mSx26BA4t8iqhlayv_i5RB1)
+## [Google Drive](https://drive.google.com/drive/folders/1ojHuIZne0mSx26BA4t8iqhlayv_i5RB1)
 
 ## [W3Schools](https://www.w3schools.com/)
 
