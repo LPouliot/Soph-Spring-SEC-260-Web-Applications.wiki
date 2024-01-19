@@ -1,6 +1,6 @@
 # HTTPD on CentOS
 
-`A. Check Connection`
+### `A. Check Connection`
 
 1.  Type "ip addr" to see if you have an IP - write down IP for later. "ping -c1 google.com" for good measure.
 * IP - `10.0.17.49/24`
@@ -10,7 +10,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a6cecb17-0b1f-467b-8ea6-c97d3992660a)
 
 
-`B. Set-up Apache/HTTPD`
+### `B. Set-up Apache/HTTPD`
 
 1. Install Apache/httpd with: yum install -y httpd 
 
@@ -41,7 +41,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cee017c1-eb14-434e-a62c-798d64d079ed)
 
 
-`C. Testing your server`
+### `C. Testing your server`
 
 1. On the web server, let's curl it: curl http://10.0.17.49 | grep "Test Page"   
 
@@ -68,4 +68,25 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fce3ae60-cfc8-4abb-9440-55cfe890407c)
 
 
+### `Basic HTML Page`
 
+1. Go to "/var/www/html" as root in Rocky
+
+This is the default root directory of the web server, which you will use frequently!
+
+2. Use vi to create a file called index.html. Also once done, you'll need save the file before anything html can be seen!
+
+Check out "VI-Help-Sheet" under Lecture for help on VI
+
+3. Create a html doc using the follow as guideline
+
+`<html>`
+ `<head>`
+   `<title>`
+     `Title goes here`
+   `</title>`
+ `</head>`
+ `<body>`
+   `stuff goes here`
+ `</body>`
+`</html>`
