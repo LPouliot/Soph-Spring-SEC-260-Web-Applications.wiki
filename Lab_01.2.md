@@ -167,4 +167,6 @@ add some custom content to your page including a few different tags
 
 ### `Deliverable-5: Screenshot of a browser rendering your personalized web page`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/74888631-9a50-4c89-9649-b61c98dd9ae7)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bae94295-e8ad-46c2-8d07-66bd0a6dbb39)
