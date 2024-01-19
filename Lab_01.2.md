@@ -48,7 +48,8 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ce97daa3-1ee1-475b-8816-c7144cf4c534)
 
 2. Start your Kali VM
-* Pass - 
+* username: champuser
+* password:  Ch@mpl@1n!22
 
 3. Open a web browser 
 
