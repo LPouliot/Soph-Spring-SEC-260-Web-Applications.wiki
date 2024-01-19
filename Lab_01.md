@@ -53,9 +53,8 @@ There should be 3 virtual machines. Please verify that you do.
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bd0f6018-9ef4-4944-a6c1-300945e0fc7b)
 
 13. Power On and launch web console for Windows
-
-username: champuser
-password:  Ch@mpl@1n!22
+* username: champuser
+* password:  Ch@mpl@1n!22
 
 14. Start command prompt and run ipconfig
 
