@@ -18,3 +18,4 @@
 
 ### [W3Schools](https://www.w3schools.com/)
 
+### [VI-Help-Sheet](https://drive.google.com/drive/folders/1GQXQdZK_cUJllStChlXTJkePhuc_4XA9)
