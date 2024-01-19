@@ -24,7 +24,7 @@ There should be 3 virtual machines. Please verify that you do.
 6. LAUNCH WEB CONSOLE
 
 7.  localhost login: root
-     Password: Ch@mpl@1n!22
+* Password: Ch@mpl@1n!22
 
 8. Run "ip addr" to ensure you have an assigned IP address
 
@@ -38,9 +38,8 @@ There should be 3 virtual machines. Please verify that you do.
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ef321a5d-96cf-4f72-a453-d63188e0f8f2)
 
 10. Power On and launch web console for Kali
-
-username: champuser
-password:  Ch@mpl@1n!22
+* username: champuser
+* password:  Ch@mpl@1n!22
 
 11. Open terminal and get your IP address.
 
