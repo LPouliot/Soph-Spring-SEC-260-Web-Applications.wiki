@@ -71,22 +71,36 @@
 ### `Basic HTML Page`
 
 1. Go to "/var/www/html" as root in Rocky
+* cd - change directory
+* pwd - to check where you are in the directory 
 
-This is the default root directory of the web server, which you will use frequently!
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cab2d687-2a98-4508-991c-f13b092db59f)
 
-2. Use vi to create a file called index.html. Also once done, you'll need save the file before anything html can be seen!
+**This is the default root directory of the web server, which you will use frequently!**
+
+2. Use vi to create a file called index.html. Also once done, you'll need to save the file before anything html can be seen!
+* use i for insert
+* use the esc button to exit
+* :w - to write 
+* :wq - to write and quit
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/22cc6499-dce3-4f04-a54a-c76fc1d2bd1c)
+
+
 
 Check out "VI-Help-Sheet" under Lecture for help on VI
 
 3. Create a html doc using the follow as guideline
 
-`<html>`
- `<head>`
-   `<title>`
-     `Title goes here`
-   `</title>`
- `</head>`
- `<body>`
-   `stuff goes here`
- `</body>`
-`</html>`
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/46e3e186-66b8-4a78-b06e-d484e51f140e)
+
+Tips: vi reminder (vi the_filename) will open the file in insert mode:
+
+* ESC will take you out of Insert Mode
+* Pressing the "i" key will put you back in Insert Mode
+* When all changes are done: ESC (to exit Insert Mode) then ":" will put you in Command Mode then "wq" to write-quit (save) the file.
+
+Can you see the page from your workstation's browser?
+
+`Deliverable-3: Screenshot of a browser rendering your web page`
+
