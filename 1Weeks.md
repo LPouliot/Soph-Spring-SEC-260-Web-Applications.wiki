@@ -2,7 +2,7 @@
 
 > [Week Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Notes_01)
 >
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_1)
 >
 > [Lab 01](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_01)
 >
