@@ -49,12 +49,19 @@
 
 2. Start your Kali VM
 * username: champuser
-* password:  Ch@mpl@1n!22
+* password: Lily
 
 3. Open a web browser 
 
 4. Navigate to URL "[http://Your_IP_Here"Links to an external site.](http://your_ip_here"/)
+* http://10.0.17.49
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0b10fa3e-f294-4f8b-900d-e87685a73acc)
 
 Deliverable-1: Submit Screen Capture of curl's command's output
 
+
+
 Deliverable-2: Submit screen capture of Apache Test Page
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fce3ae60-cfc8-4abb-9440-55cfe890407c)
