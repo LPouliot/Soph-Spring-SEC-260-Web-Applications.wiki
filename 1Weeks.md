@@ -14,7 +14,7 @@
 
 > [Class Notes - 01.2](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_01.2)
 >
-> [Lab - 01.2]()
+> [Lab - 01.2](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_01.2)
 >
 > [Homework]()
 
