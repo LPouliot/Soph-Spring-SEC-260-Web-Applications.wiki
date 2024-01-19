@@ -9,3 +9,15 @@
 > [Homework](https://docs.google.com/document/d/1_7Xdg0aGj6JYbC-4_cX-LdaeBM_gKkJTDIOX99m14DQ/edit)
 
 ***
+
+## Week 1.2: HTML & VI
+
+> [Week Notes - 01.2]()
+>
+> [Class Notes - 01.2]()
+>
+> [Lab - 01.2]()
+>
+> [Homework]()
+
+***
