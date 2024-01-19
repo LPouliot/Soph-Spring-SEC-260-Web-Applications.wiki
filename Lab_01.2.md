@@ -1,6 +1,6 @@
 # HTTPD on CentOS
 
-### `A. Check Connection`
+## `A. Check Connection`
 
 1.  Type "ip addr" to see if you have an IP - write down IP for later. "ping -c1 google.com" for good measure.
 * IP - `10.0.17.49/24`
@@ -10,7 +10,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a6cecb17-0b1f-467b-8ea6-c97d3992660a)
 
 
-### `B. Set-up Apache/HTTPD`
+## `B. Set-up Apache/HTTPD`
 
 1. Install Apache/httpd with: yum install -y httpd 
 
@@ -41,7 +41,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cee017c1-eb14-434e-a62c-798d64d079ed)
 
 
-### `C. Testing your server`
+## `C. Testing your server`
 
 1. On the web server, let's curl it: curl http://10.0.17.49 | grep "Test Page"   
 
@@ -58,17 +58,18 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0b10fa3e-f294-4f8b-900d-e87685a73acc)
 
-`Deliverable-1: Submit Screen Capture of curl's command's output`
+
+### `Deliverable-1: Submit Screen Capture of curl's command's output`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9e71fca1-a429-4b04-9686-855e28418472)
 
 
-`Deliverable-2: Submit screen capture of Apache Test Page`
+### `Deliverable-2: Submit screen capture of Apache Test Page`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fce3ae60-cfc8-4abb-9440-55cfe890407c)
 
 
-### `Basic HTML Page`
+## `Basic HTML Page`
 
 1. Go to "/var/www/html" as root in Rocky
 * cd - change directory
@@ -107,37 +108,63 @@ Tips: vi reminder (vi the_filename) will open the file in insert mode:
 
 Can you see the page from your workstation's browser?
 
-`Deliverable-3: Screenshot of a browser rendering your web page`
+### `Deliverable-3: Screenshot of a browser rendering your web page`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0596292a-1b0d-4f64-9f5d-089c2caba27c)
 
 
-### `Adding PHP`
+## `Adding PHP`
 
 1. Install PHP with: yum install php php-common php-cli php-curl
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bd4b0c36-f6ad-4c9c-9f1b-effec9502740)
+
 2. Test PHP: php -v
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/113bac69-1c84-4db3-a5a3-4a6259ed1650)
 
 3. Restart httpd: systemctl restart httpd
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/adba2f09-adf2-490b-94b6-5ef967f21c13)
+
 4. Testing httpd: systemctl status httpd
+* Do Ctrl C to exit
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/55a94409-1582-4219-b13a-507d274037bd)
 
 5. Edit index.html with the following content:
+* vi index.html
+* :w TO SAVE
+* :wq to quit
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e8c201ec-c9c8-4ba4-b974-58316633984c)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/72235dee-6ce2-4acf-8e8d-3bc9a4e5294a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9a9c36d6-154c-411b-87a8-a89fcaf2cbe5)
+
 6. Changing the extension:  mv index.html index.php
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b3859131-9f30-4cd0-b0cf-b810db918d54)
 
-`Deliverable-4: Screenshot of a browser rendering your web page with PHP added`
 
+### `Deliverable-4: Screenshot of a browser rendering your web page with PHP added`
 
-### `Personalizing Your Page`
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d19c81de-748e-4c7a-945d-c8365058ee37)
+
+## `Personalizing Your Page`
 
 Check out: [https://www.w3schools.com/html/Links to an external site.](https://www.w3schools.com/html/) 
 
 add some custom content to your page including a few different tags
 * (e.g. For text styles: h1 p For lists: ul li)
+* Images I used for help
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/538cd597-d2da-4c52-84e8-6476b7548784)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/19e4a627-bcbc-4836-9982-31c180fbe18f)
 
 
-`Deliverable-5: Screenshot of a browser rendering your personalized web page`
+### `Deliverable-5: Screenshot of a browser rendering your personalized web page`
+
+
