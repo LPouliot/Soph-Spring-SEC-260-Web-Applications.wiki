@@ -1,10 +1,9 @@
 # HTML Links and URL-Class Lab
+## Links in HTML and URLs-
 
-Links in HTML and URLs-
+### Starting with the root directory for your web server: /var/www/html
 
-Starting with the root directory for your web server: /var/www/html
-
-1. Create the following directories:
+### 1. Create the following directories:
 * ./about
 
 * ./locations
@@ -20,12 +19,12 @@ Starting with the root directory for your web server: /var/www/html
 * ./specials
 
 
-2. Create simple HTML web pages in each directory
+### 2. Create simple HTML web pages in each directory
 * Remember:
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3308b241-b542-4a54-b774-53dd4c848380)
 
-3. Add absolute links from some pages to another
+### 3. Add absolute links from some pages to another
 * In HTML, links are defined with the <a> tag:  <a href="url">link text</a>
 
 * * Example: <a href="http://192.168.3.142/sales/Sep2021/flyer.html">September Sales Flyer</a> 
@@ -33,11 +32,11 @@ Starting with the root directory for your web server: /var/www/html
 * * http://www.w3schools.com/html/html_basic.asp
 
 
-4. Add a few relative links to see the difference
+### 4. Add a few relative links to see the difference
 
-5. Create a link to a file on one of your or a classmate's website
+### 5. Create a link to a file on one of your or a classmate's website
 
-6. Take screenshots of:
+### 6. Take screenshots of:
 * The folder structure within /var/www/html
 * The HTML code showing the <a> tags of both relative and absolute links within your webpages
 
