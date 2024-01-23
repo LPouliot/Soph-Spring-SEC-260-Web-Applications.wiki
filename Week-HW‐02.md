@@ -14,7 +14,7 @@
 
 6. Find the `DNS Query packet and the DNS Response packet for your computer's lookup of the website's IP address`. 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d0774c78-114a-4893-a43f-76f687e2df3c)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/baeee6fc-acf8-4ac1-95c8-fa4ec740abf5)
 
 7. Insert screenshot(s) of the packets into a document. If the DNS Query does not appear, then try flushing your DNS cache:
 * ipconfig /flushdns <on Windows via CLI>
