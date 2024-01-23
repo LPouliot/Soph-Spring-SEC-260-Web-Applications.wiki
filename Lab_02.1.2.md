@@ -39,4 +39,8 @@ See there is only one port on the firewall, this needs to be changed
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e8bdb9de-ca99-4e3c-8862-fb047d4446b7)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9c26442c-a3a0-471c-87db-368d9261e3c9)
+
 4. Submit a Screenshot of your site running on port 8008.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c23bca9a-4947-45db-b770-b4ba10ff7b00)
