@@ -32,4 +32,4 @@
 
 
 
-10. Submit individual targeted screenshots, calling out the particular packets needed. (You need to highlight the correct packets for points)
+10. `Submit individual targeted screenshots, calling out the particular packets needed. (You need to highlight the correct packets for points)`
