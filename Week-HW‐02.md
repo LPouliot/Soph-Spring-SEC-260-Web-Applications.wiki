@@ -1,8 +1,10 @@
 # HTTP Capture Homework Assignment
 
-1. Run Wireshark in Windows VM
+1. Run Wireshark in Windows VM (win10)
 
 2. Download and install Wireshark: [https://wireshark.org/download.htmlLinks to an external site.](https://wireshark.org/download.html)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/55d76320-69c6-4d5e-803d-73e2c53e05a1)
 
 3. Start a Wireshark capture on the active interface (look for the interface that is recording packet activity) Make sure you do not click the link until you start the capture or the DNS Query (Step 5) won't happen because the IP will be cached.
 
@@ -10,13 +12,24 @@
 
 5. After the page loads, stop the capture.
 
-6. Find the DNS Query packet and the DNS Response packet for your computer's lookup of the website's IP address. 
+6. Find the `DNS Query packet and the DNS Response packet for your computer's lookup of the website's IP address`. 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d0774c78-114a-4893-a43f-76f687e2df3c)
 
 7. Insert screenshot(s) of the packets into a document. If the DNS Query does not appear, then try flushing your DNS cache:
+* ipconfig /flushdns <on Windows via CLI>
 
-ipconfig /flushdns <on Windows via CLI>
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/7e028a41-fbda-4610-828b-3c9ea4368b23)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/73025da2-a0f2-4124-b477-2858f7cf13dd)
+
+
 8. Find the 3 packets of the TCP handshake between your workstation and the server.  Insert screenshot(s) of the packets into a document.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/aac2fe16-d4f1-4bf2-946c-8b85de2cb7f9)
+
 9. Find the packet from the server that contains the HTML page. Insert a screenshot of that packet.
+
+
 
 10. Submit individual targeted screenshots, calling out the particular packets needed. (You need to highlight the correct packets for points)
