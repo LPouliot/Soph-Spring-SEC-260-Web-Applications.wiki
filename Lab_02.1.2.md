@@ -6,7 +6,13 @@
 
 ### Using your simple CentOS web server, configure the following:
 
+### Using the Rocky VM
+
 1. Set up Apache to listen on port 8008. Use your online searching skills to find the exact config change needed. 
+* [How to Change Port of Apache Webserver](https://dwops.com/blog/how-to-change-port-of-apache-webserver/)
+
+
+
 
 2. Once you make the change, restart Apache (systemctl restart httpd). Are you able to load the page from a browser on your host machine? Why does it fail?
 
