@@ -4,19 +4,19 @@
 ### Starting with the root directory for your web server: /var/www/html
 
 ### 1. Create the following directories:
-* ./about
+* .../about
 
-* ./locations
+* .../locations
 
-* ./locations/Montreal
+* .../locations/Montreal
 
-* ./locations/Detroit
+* .../locations/Detroit
 
-* ./locations/Berlin
+* .../locations/Berlin
 
-* .locations/Burlington
+* ...locations/Burlington
 
-* ./specials
+* .../specials
 
 
 ### 2. Create simple HTML web pages in each directory
@@ -30,7 +30,6 @@
 * * Example: <a href="http://192.168.3.142/sales/Sep2021/flyer.html">September Sales Flyer</a> 
 * * Optional Challenge: Add some headings or an image to the body of your html age: 
 * * http://www.w3schools.com/html/html_basic.asp
-
 
 ### 4. Add a few relative links to see the difference
 
