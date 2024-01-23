@@ -6,7 +6,7 @@
 >
 > [Lab](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_01)
 >
-> [Homework](https://docs.google.com/document/d/1_7Xdg0aGj6JYbC-4_cX-LdaeBM_gKkJTDIOX99m14DQ/edit)
+> [Homework](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Week-HW%E2%80%9001)
 
 ***
 
@@ -16,7 +16,7 @@
 >
 > [Lab](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_01.2)
 >
-> [Homework](https://docs.google.com/document/d/1QQmeZI8HrKF7oyN75Yfr4ktaD9nT0y2EXHN718A2U24/edit)
+> [Homework](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Week-HW%E2%80%9001)
 
 ***
 
