@@ -25,6 +25,8 @@ Ctrl X > Y > Then enter to save to the same file
 
 3. Update firewall to allow port 8008 (firewall-cmd is the command - figure out how to add TCP 8008). Don't forget to reload the firewall config after changes.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/57c612b6-6542-44b5-90a3-c33dba6f0019)
+
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/12063cd0-7523-4387-873f-975fa5b32a69)
 
 See there is only one port on the firewall, this needs to be changed 
@@ -33,4 +35,8 @@ See there is only one port on the firewall, this needs to be changed
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6e1b38bb-54e4-48de-b662-cb2e3eba4996)
 
-4. Submit Screenshot of your site running on port 8008.
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9e17d3d6-bf90-4821-8e9c-d0db4e478351)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e8bdb9de-ca99-4e3c-8862-fb047d4446b7)
+
+4. Submit a Screenshot of your site running on port 8008.
