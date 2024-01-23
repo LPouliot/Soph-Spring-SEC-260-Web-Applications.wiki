@@ -29,8 +29,8 @@ Starting with the root directory for your web server: /var/www/html
 * In HTML, links are defined with the <a> tag:  <a href="url">link text</a>
 
 * * Example: <a href="http://192.168.3.142/sales/Sep2021/flyer.html">September Sales Flyer</a> 
-* * # Optional Challenge: Add some headings or an image to the body of your html age: 
-* * # http://www.w3schools.com/html/html_basic.asp
+* * Optional Challenge: Add some headings or an image to the body of your html age: 
+* * http://www.w3schools.com/html/html_basic.asp
 
 
 4. Add a few relative links to see the difference
