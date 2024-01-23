@@ -28,6 +28,6 @@
 >
 > [Lab-2](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_02.1.2)
 >
-> [Homework]()
+> [Homework](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Week-HW%E2%80%9002)
 
 
