@@ -6,17 +6,11 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/606d5260-7c59-499f-8664-67d77c94a67b)
 
 ### 1. Create the following directories:
+* DIRECTORIES NOT INDEX FILES
+
 * .../about
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/715cda2b-8aab-42e3-ab52-31052ee9e42b)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a955eccd-e4b6-4c15-a099-7e006b64eb7a)
-
 * .../locations
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ef2f8ba5-df92-4f24-bb90-a361bb710788)
-
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/27ed5b1a-1e61-48ee-afa9-b0bebbf81877)
 
 * .../locations/Montreal
 
