@@ -42,6 +42,7 @@
 ### 6. Take screenshots of:
 * The folder structure within /var/www/html
 * The HTML code showing the <a> tags of both relative and absolute links within your webpages
+* ### `use inspect element on the web pages in the windows10 VM to display the HTML structure`
 
 
 
