@@ -26,16 +26,17 @@
 ### 2. Create simple HTML web pages in each directory
 * Remember:
 
-`<HTML>`
-  `<head>`
-    `<title>`
-      `Title goes here`
-    `</title>`
-  `</head>`
-  `<body>`
-    `stuff goes here`
-  `</body>`
-`</html>`
+<HTML>
+  <head>
+    <title>
+      Title goes here
+    </title>
+  </head>
+  <body>
+    stuff goes here
+  </body>
+</html>
+
 
 ### 3. Add absolute links from some pages to another
 * In HTML, links are defined with the <a> tag:  <a href="url">link text</a>
