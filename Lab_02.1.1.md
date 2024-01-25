@@ -72,7 +72,7 @@
 ### 6. Take screenshots of:
 * The folder structure within /var/www/html
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f9055324-c26f-4f36-8ef9-f9c42d8a0b62)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/272f8899-aa72-4255-87e6-d6879a9fe84f)
 
 * The HTML code showing the <a> tags of both relative and absolute links within your webpages
 * ### `use inspect element on the web pages in the windows10 VM to display the HTML structure`
