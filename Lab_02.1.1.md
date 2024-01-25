@@ -1,6 +1,3 @@
-# TO DO, FINISH LINKING ALL THE FILES TOGETHER
-
-
 # HTML Links and URL-Class Lab
 ## Links in HTML and URLs-
 
