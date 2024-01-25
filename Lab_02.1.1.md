@@ -86,12 +86,11 @@
 
 ### About Page
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/15b8f252-6554-4484-a3b6-46bad4e623ea)
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5acf005b-11ed-4b27-aab5-fb0dd24312cc)
 
 ### Locations Page
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/094a8403-1139-4647-882b-8930902935ef)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e59a88de-e424-4a97-b8a4-a1b8194a034c)
 
 
 
