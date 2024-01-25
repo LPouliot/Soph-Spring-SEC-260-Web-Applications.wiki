@@ -76,7 +76,7 @@
 
 * The HTML code showing the <a> tags of both relative and absolute links within your webpages
 * `use inspect element on the web pages in the windows10 VM to display the HTML structure`
-* `Or use View Page Source (which I am using)`
+* `Or use View Page Source`
 
 ## The HTML code showing the <a> tags of both relative and absolute links within your webpages
 
