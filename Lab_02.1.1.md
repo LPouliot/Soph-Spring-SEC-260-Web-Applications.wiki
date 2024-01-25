@@ -82,7 +82,7 @@
 
 ### Homepage
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/947f62bb-af9d-420f-8869-111dadc58c91)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6c37476d-b649-481e-b995-dae79d8a44cd)
 
 ### About Page
 
