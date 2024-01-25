@@ -75,9 +75,23 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/272f8899-aa72-4255-87e6-d6879a9fe84f)
 
 * The HTML code showing the <a> tags of both relative and absolute links within your webpages
-* ### `use inspect element on the web pages in the windows10 VM to display the HTML structure`
+* `use inspect element on the web pages in the windows10 VM to display the HTML structure`
+* `Or use View Page Source (which I am using)`
+
+## The HTML code showing the <a> tags of both relative and absolute links within your webpages
+
+### Homepage
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/947f62bb-af9d-420f-8869-111dadc58c91)
+
+### About Page
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/15b8f252-6554-4484-a3b6-46bad4e623ea)
 
 
+### Locations Page
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/094a8403-1139-4647-882b-8930902935ef)
 
 
 
