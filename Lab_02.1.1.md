@@ -1,6 +1,15 @@
 # HTML Links and URL-Class Lab
 ## Links in HTML and URLs-
 
+### Commands:
+* rm - to remove 
+* tree - to see indexes and files
+* mv - to rename files
+* mkdir - to create a dictionary 
+* rmdir - to remove a dictionary 
+* cd - to change directories 
+
+
 ### Starting with the root directory for your web server: /var/www/html
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/606d5260-7c59-499f-8664-67d77c94a67b)
@@ -26,16 +35,7 @@
 ### 2. Create simple HTML web pages in each directory
 * Remember:
 
-<HTML>
-  <head>
-    <title>
-      Title goes here
-    </title>
-  </head>
-  <body>
-    stuff goes here
-  </body>
-</html>
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/43d7c30d-ebef-4d09-a32d-548524d4859f)
 
 
 ### 3. Add absolute links from some pages to another
