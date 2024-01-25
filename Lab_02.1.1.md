@@ -19,18 +19,35 @@
 
 * .../about
 
-* .../locations
-
-* .../locations/Montreal
-
-* .../locations/Detroit
-
-* .../locations/Berlin
-
-* ...locations/Burlington
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5a1aa866-c1ab-4c5a-9809-51eed35ae202)
 
 * .../specials
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c639c293-bac0-4e0a-8e34-e8bf01a54bac)
+
+* .../locations
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/8f775353-893b-46af-a40e-31ada1baf85b)
+
+### The rest are under locations:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bf2a829c-924a-4bf0-8c0e-648b319e3197)
+
+* .../locations/Montreal
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0845d888-c08c-46ff-8aef-fedb1479a954)
+
+* .../locations/Detroit
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b8f0c77c-c5e7-4160-903b-170a077f6deb)
+
+* .../locations/Berlin
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9ea10844-4a90-481e-8d04-66f85c8c42e2)
+
+* ...locations/Burlington
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cf82eecf-ec8a-48ca-ba68-ab872f12fef8)
 
 ### 2. Create simple HTML web pages in each directory
 * Remember:
