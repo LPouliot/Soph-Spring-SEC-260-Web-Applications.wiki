@@ -5,26 +5,43 @@
 
 ### 1. Click F12 in Chrome to bring up the Developers Window
 
-
 ### 2. Click on Network Tab
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ca3bc80c-5a8b-4cb1-b0fc-73e88bf952dc)
 
-### 3. Browse to [http://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.htmlLinks to an external site.](http://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html)
+### 3. Browse to [`http`://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.htmlLinks to an external site.](http://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f8f9c873-f7c5-4843-9d32-1ca7022687fd)
 
 ### 4. Under Name on the left - click on 05_simple.html
 
-
 ### 5. Click on the Headers tab on the right - you should see the Request and Response Headers
 * What is your the User-Agent from your browser?
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5540bbbb-a1db-48c0-bae3-2aa089432556)
+
 * What is the content-type of the page?
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/19fcac81-2975-42c0-b0d3-61a9377a0086)
+
 * When was the page last modified (might not be set if page has a no-cache directive)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/167b7aba-b449-4a0f-9659-622dab9d03f6)
 
 
 ### 6. Under Name - Click on prettypicture.jpg
 * What is the content-type?
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c11a646e-cf31-4fd3-ae34-27ea113b4b6a)
+
 * What is the Referer?
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/00d36b58-87bf-4e72-a695-62f11c5576cd)
+
 * Why do you think the Referer is what is listed (hint: look at the source code of the 05_simple.html page)
+* As the referer tells the server what page the item is coming from, the picture comes from the code found in the 05_simple.html file.  
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f50dbd23-a49e-4d20-986f-b98ea6481c6c)
 
 
 ### 7. Open another web page and then refresh in same tab
