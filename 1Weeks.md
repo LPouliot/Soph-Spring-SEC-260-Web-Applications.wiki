@@ -22,7 +22,7 @@
 
 ## Week 2.1 Web Resources and Paths
 
-> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_02.1)
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_02)
 >
 > [Lab-1](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_02.1.1)
 >
@@ -34,7 +34,7 @@
 
 ## Week 2.2 
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_02)
 >
 > [Lab-1]()
 >
