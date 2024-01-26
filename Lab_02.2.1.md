@@ -41,11 +41,9 @@ Checking to see if I have DCHP
 
 `Yum install nc` **To install netcat**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/285eb036-6342-4ce6-b05e-2c79fb11cf7c)
-
-
 **Take a screenshot of the results**
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/70bb2b70-650d-4259-a265-cbd28453be0a)
 
 
 ### 3. Now try using the curl command to connect to the web server and retrieve a web page.
