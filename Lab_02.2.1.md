@@ -18,19 +18,33 @@ Checking to see if I have DCHP
 
 ### `DCHP Is just the Rocky IP Address - 10.0.17.49`
 
+
+
 ### 1. Use telnet (likely needing to install) to connect to your web server and retrieve a web page.  You will have to manually type the HTTP Message Request Start Line. Take a screen shot showing the text html you received from the server.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/101e8484-622b-4a3f-bf61-99d98a42c52b)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ab7c72e2-3af3-4808-a431-2a8cca46c312)
+### `Connecting to 10.0.17.49 via telnet`
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/548a5295-22f5-431b-afd3-6408e50c1285)
 
 **Take a screenshot of the results**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d43fbb9f-51ed-470a-b86e-994f9bfe6c19)
+
+
 
 ### 2. Use the nc command to query the web server and return only the headers of a web page.
+* The Netcat ( nc ) command is a command-line utility for reading and writing data between two computer networks. The communication happens using either TCP or UDP. The command differs depending on the system ( netcat , nc , ncat , and others) 
+
+`yum update` **first on the computer**
+
+`Yum install nc` **To install netcat**
+
 
 **Take a screenshot of the results**
+
+
 
 ### 3. Now try using the curl command to connect to the web server and retrieve a web page.
 
