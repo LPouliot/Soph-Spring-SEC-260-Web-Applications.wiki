@@ -16,7 +16,7 @@ Checking to see if I have DCHP
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cc8553f3-38fe-49e9-a7fb-388a7be4fa8e)
 
-### DCHP Is just the Rocky IP Address - 10.0.17.49
+### `DCHP Is just the Rocky IP Address - 10.0.17.49`
 
 ### 1. Use telnet (likely needing to install) to connect to your web server and retrieve a web page.  You will have to manually type the HTTP Message Request Start Line. Take a screen shot showing the text html you received from the server.
 
