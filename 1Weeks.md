@@ -32,7 +32,7 @@
 
 ***
 
-## Week 2.2 
+## Week 2.2 HTTP Methods, Status and Headers
 
 > [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_02)
 >
