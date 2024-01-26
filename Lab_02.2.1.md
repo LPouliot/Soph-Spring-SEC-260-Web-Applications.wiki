@@ -41,6 +41,8 @@ Checking to see if I have DCHP
 
 `Yum install nc` **To install netcat**
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/285eb036-6342-4ce6-b05e-2c79fb11cf7c)
+
 
 **Take a screenshot of the results**
 
