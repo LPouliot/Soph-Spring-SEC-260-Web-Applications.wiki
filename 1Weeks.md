@@ -36,7 +36,7 @@
 
 > [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_02)
 >
-> [Lab-1]()
+> [Lab-1](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_02.2.1)
 >
 > [Lab-2]()
 
