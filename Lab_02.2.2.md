@@ -39,13 +39,16 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/00d36b58-87bf-4e72-a695-62f11c5576cd)
 
 * Why do you think the Referer is what is listed (hint: look at the source code of the 05_simple.html page)
-* As the referer tells the server what page the item is coming from, the picture comes from the code found in the 05_simple.html file.  
+* * As the referer tells the server what page the item is coming from, the picture comes from the code found in the 05_simple.html file.  
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f50dbd23-a49e-4d20-986f-b98ea6481c6c)
 
 
-### 7. Open another web page and then refresh in same tab
+### 7. Open web page and then refresh in same tab
 * Looking at the request and response headers ... Did you get a 304?
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a9eabf86-0da5-443f-8d6f-a5049c901ce4)
+
 * List the specific Request header that is relevant to get a 304 Response.
 
 
