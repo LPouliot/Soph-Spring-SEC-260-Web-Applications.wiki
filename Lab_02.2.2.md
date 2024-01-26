@@ -50,8 +50,10 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a9eabf86-0da5-443f-8d6f-a5049c901ce4)
 
 * List the specific Request header that is relevant to get a 304 Response.
+* * An HTTP 304 not modified status code means that the requested website hasn't been updated since the last time accessed. Typically, the browser will save (or cache) web pages so it doesn't have to repeatedly download the same information.
+* * If-None-Match and If-Modified-Since headers are specific to a 304 Response. 
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6cbe0d91-b5ad-46f3-b414-e3948f3d352b)
 
 
 
