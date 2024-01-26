@@ -20,6 +20,12 @@ Checking to see if I have DCHP
 
 ### 1. Use telnet (likely needing to install) to connect to your web server and retrieve a web page.  You will have to manually type the HTTP Message Request Start Line. Take a screen shot showing the text html you received from the server.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/101e8484-622b-4a3f-bf61-99d98a42c52b)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ab7c72e2-3af3-4808-a431-2a8cca46c312)
+
+
+
 **Take a screenshot of the results**
 
 ### 2. Use the nc command to query the web server and return only the headers of a web page.
