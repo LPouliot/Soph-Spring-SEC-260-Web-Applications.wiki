@@ -42,10 +42,16 @@ Checking to see if I have DCHP
 `Yum install nc` **To install netcat**
 
 **Take a screenshot of the results**
+* [How do I interactively type \r\n-terminated query in netcat? - Super User](https://superuser.com/questions/942217/how-do-i-interactively-type-r-n-terminated-query-in-netcat)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/70bb2b70-650d-4259-a265-cbd28453be0a)
 
 
 ### 3. Now try using the curl command to connect to the web server and retrieve a web page.
+* I had some help from Savannah Ciak as she had experience using this command in one of her other classes 
+* Her notes can be found here [Savannah's GitHub](https://github.com/savannahc502/SavC-TechJournal-SEC300/wiki/Lab-2---ElasticSearch-Queries).
 
 **Take a screenshot of the results.**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c2942c88-2e8f-4f8a-9c87-e96b22d403e3)
+
