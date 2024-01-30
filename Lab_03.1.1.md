@@ -4,11 +4,17 @@
 
 ## 2. Navigate to /var/www/html
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/25e668df-3190-4a14-a732-b7a21161f794)
+
 ## 3. Create a page called form1.php
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ec96e8a4-77d5-4b21-9773-d1911d23751e)
 
 ## 4. Add the following content:
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2af8e269-c41d-4ebf-9023-61ea4bfba4d8)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b1fbe7b6-21c6-46f4-8a1d-e0356141f4aa)
 
 
 ## 5. Test your form from Kali web browser. Do not submit yet. We did not create the page that would capture the form submit.
