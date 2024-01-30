@@ -44,7 +44,7 @@
 
 ## Week 3.1  POST
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_03)
 >
 > [Lab-1](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_03.1.1)
 >
