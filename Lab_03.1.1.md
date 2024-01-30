@@ -35,16 +35,16 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2ad1813b-67fd-497d-a4ab-54e68402abf9)
 
 
-11. Fill and submit the form
+## 11. Fill and submit the form
 
-12. Go back to burp application and find the packet that have your name and last name submitted as GET request.
+## 12. Go back to burp application and find the packet that have your name and last name submitted as GET request.
 
 ## `Deliverable-1: Screenshot of browser's GET request with the parameters shown in burp application`
 
 ## `Deliverable-2:  Screenshot of server's response`
 
-13. Now alter your code and change the delivery method to POST in your form. Also receive the data with POST in form1action.php
+## 13. Now alter your code and change the delivery method to POST in your form. Also receive the data with POST in form1action.php
 
-14. Utilize burp application and browser to repeat the the steps 10-12 for POST method. 
+## 14. Utilize burp application and browser to repeat the the steps 10-12 for POST method. 
 
 ## `Deliverable-3: Screenshot of browser's POST request with the parameters shown in burp application`
