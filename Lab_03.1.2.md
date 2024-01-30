@@ -4,7 +4,7 @@
 
 ## 1. Examine the following HTTP Request:
 
-`(Method Removed from Start Line so you can answer question) HTTP/1.1
+* (Method Removed from Start Line so you can answer question) HTTP/1.1
 Host: 192.168.1.212
 Connection: keep-alive
 Content-Length: 31
@@ -17,4 +17,5 @@ Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/a
 Referer: http://192.168.1.212/forms/POST-Form.html
 Accept-Encoding: gzip, deflate
 Accept-Language: en-US,en;q=0.8
-name=cindi&email=cindi%40test.com`
+name=cindi&email=cindi%40test.com
+
