@@ -1,6 +1,5 @@
 # GET-Post-Reading Review
-
-## Refer to the Class Slides to answer the following questions:
+# Refer to the Class Slides to answer the following questions:
 
 ## 1. Examine the following HTTP Request:
 
