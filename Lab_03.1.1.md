@@ -1,6 +1,8 @@
 # GET & POST Capture
 
-# REMINDER: FROM NOW ON THE PORT WILL BE BACK TO 80 AND NOT 8008 
+***
+
+`# REMINDER: FROM NOW ON THE PORT WILL BE BACK TO 80 AND NOT 8008 `
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/90bd245e-d164-4dd3-8525-91d5f6093a97)
 
