@@ -8,13 +8,13 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/85888366-3859-4043-a27f-57e6980fcd07)
 
 A. What is the HTTP Method used for this request (remember - methods are what we ask the server to do)?
-* 
+* The example above is an HTTP GET request method. Request messages request an action from a web server, and GET sends data within the message of the URL. It can be cached and remains on the browser history while POST cannot.  
 
 B. How can you differentiate between lines from the Header and the Body?
-* 
+* When looking for headers, which are important metadata about the message, it is important to know the form. The form of a header is "name : value". The body the the content is returned to the client and it mostly contains HTML code and can only be found in responses (POST). 
 
 C. Does this Request have a Body - if so, what is it?
-* 
+* This request does not have a body. If it did, it would be using the POST method and would include the HTML code found on the website the packets are pulling from. 
 
 
 ## 2. Review the following Form in HTML:
