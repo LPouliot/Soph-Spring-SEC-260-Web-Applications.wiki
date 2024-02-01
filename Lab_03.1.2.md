@@ -25,14 +25,14 @@ A. If you filled out the form with your first name and favorite color and hit su
 * When using GET request, it sends data within the message URL. In the lab for deliverable one, it shows a GET request after filling out the information on the website. For this example, it would be the name and favorite color. The start line of the GET request will include the name and color that the user put on the website. 
 
 B. Would the request after the Submit have anything in the body?
-* 
+* The request after the submission would be asking for input from the next file that is inserted into the HTML code shown above. The input type is tasked to carry the responses from the user input as they interact with the website. 
 
 ## 3. Review the following Start Line of a HTTP Request:
 
 ### `GET /test/demo_form.asp?first_name=cindi&last_name=cyber HTTP/1.1`
 
 A. What does the information after the “?” tell you?
-
+* In the Get HTTP request after the ?, it is asking for the input found inside of the variables first_name and last_name, which are cindi and cyber. 
 
 
 ## 4. Look at the following Form:
@@ -40,7 +40,7 @@ A. What does the information after the “?” tell you?
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/420fdc37-03bf-4a5b-8451-d5fabff867db)
 
 A. Describe what occurs when someone fills it out and hits Submit - how does the web server know what the user filled in?
-
+* When a person fills out the submission form on the website, the form action in the HTML code is put to use. The variables fname and pet is what store the input from the user. Another request is sent to gather information from welcom_get.php and the variables are carried with it to be used for the next file. 
 
 
 
