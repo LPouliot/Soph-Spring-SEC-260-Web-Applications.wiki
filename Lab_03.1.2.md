@@ -3,6 +3,8 @@
 
 ## [Notes from prior classes to help answer the questions](https://github.com/LPouliot/Sophomore-Fall-NET-215-Network-Protocols/wiki/Notes12)
 
+## [Along with slides from the class](https://docs.google.com/presentation/d/17DlcyPs0VwNudC_2s7EnmUOeMYM_mt7F/edit#slide=id.p1)
+
 ## 1. Examine the following HTTP Request:
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/85888366-3859-4043-a27f-57e6980fcd07)
