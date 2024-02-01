@@ -22,10 +22,10 @@ C. Does this Request have a Body - if so, what is it?
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/223d465b-7cd4-4369-9a0a-24237682b4a7)
 
 A. If you filled out the form with your first name and favorite color and hit submit, what is the GET request that is sent to the php file?
-* 
+* When using GET request, it sends data within the message URL. In the lab for deliverable one, it shows a GET request after filling out the information on the website. For this example, it would be the name and favorite color. The start line of the GET request will include the name and color that the user put on the website. 
 
 B. Would the request after the Submit have anything in the body?
-
+* 
 
 ## 3. Review the following Start Line of a HTTP Request:
 
