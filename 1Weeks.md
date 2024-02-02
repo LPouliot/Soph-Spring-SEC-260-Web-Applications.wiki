@@ -62,6 +62,6 @@
 >
 > [Lab-3](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_03.2.3)
 >
-> [Study-Guide]()
+> [Study-Guide](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Quiz-One-Study-Guide)
 
 ***
