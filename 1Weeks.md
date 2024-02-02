@@ -60,7 +60,7 @@
 >
 > [Lab-2](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_03.2.2)
 >
-> [Lab-3]()
+> [Lab-3](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_03.2.3)
 >
 > [Study-Guide]()
 
