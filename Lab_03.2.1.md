@@ -35,6 +35,7 @@
 * First the client reaches out to the server and then the server reaches out to the client. Then the cipher is established and changed before sending application data between each other. 
 
 **Find the `server certificate` in a packet**
+* Version 2 is very important since it holds the certificate before it gets encrypted in Version 3
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e8527303-ea1c-4cc4-a25b-c314c67f1cf9)
 
