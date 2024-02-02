@@ -23,7 +23,7 @@
 
 **Can you find all the information that you found when clicking the lock?**
 
-**Post details about the certificate: **
+**Post details about the certificate:**
 
 Validity Date
 
