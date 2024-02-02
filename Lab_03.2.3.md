@@ -8,12 +8,12 @@
 
 Use Wireshark to capture a HTTPS session - make sure to start the capture before you load the page.
 
-* Identify the packets that make up the TLS negotiation and certificate exchange
+### * Identify the packets that make up the TLS negotiation and certificate exchange
 * * Submit Screenshot(s) of capture 
 
 
 
-* What details can you find in the server certificate, such as:
+### * What details can you find in the server certificate, such as:
 * * validity date
 
 * * certificate authority (issuer)
