@@ -1,6 +1,9 @@
 # TLS Captures and Decode
 
 ## Understanding Certificates is very important when working with modern web services.
+## Resources:
+
+[Identifying and retrieving TLS/SSL Certificates from a PCAP file using Wireshark.](https://richardatkin.com/post/2022/01/15/Identifying-and-retrieving-certificates-from-a-PCAP-file-using-Wireshark.html)
 
 ## 1. Go to a HTTPS site in a browser - click the lock and get the certificate information.
 
