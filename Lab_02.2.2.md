@@ -9,7 +9,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ca3bc80c-5a8b-4cb1-b0fc-73e88bf952dc)
 
-### 3. Browse to [`http`://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html(http://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html)
+### 3. Browse to `http`://web.ics.purdue.edu/~gchopra/class/public/pages/webdesign/05_simple.html
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f8f9c873-f7c5-4843-9d32-1ca7022687fd)
 
