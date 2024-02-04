@@ -24,7 +24,7 @@
 
 * This is in the Transport Layer Security section of the packet 
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fdd531d5-9873-4cbb-a23c-6462a011d29c)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/46cc3783-e3a3-4b9c-9fc4-0a06368a957e)
 
 ### What details can you find in the server certificate, such as:
 
