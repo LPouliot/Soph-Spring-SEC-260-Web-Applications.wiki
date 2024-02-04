@@ -34,6 +34,6 @@
 ### 5. Using earlier CLI tools, connect to 192.168.4.243  and request the file /private/file.html. You should receive a 403 error.  Post the syntax you used or a screenshot of the exchange.
 * 403 Forbidden: The server understood the request, but is refusing to fulfill it. Authorization will not help and the request SHOULD NOT be repeated. If the request method was not HEAD and the server wishes to make public why the request has not been fulfilled, it SHOULD describe the reason for the refusal in the entity. If the server does not wish to make this information available to the client, the status code 404 (Not Found) can be used instead.
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4573a9ea-28b2-43ea-87e6-a53858e72211)
 
 
