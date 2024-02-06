@@ -72,7 +72,7 @@
 >
 > [Lab-1]()
 >
-> [Lab-2]()
+> [Lab-2](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_04.1.2)
 >
 > [Study-Guide](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Quiz-One-Study-Guide)
 
