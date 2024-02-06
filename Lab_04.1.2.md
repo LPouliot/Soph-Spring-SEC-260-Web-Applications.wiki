@@ -111,7 +111,23 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 **Describe this step and what the command arguments mean**
 * `DO LATER`
 
-### 2) SCP the websrv.csr file to the Certificate Authority (/root/ca/private/cakey.pem) (see [http://www.hypexr.org/linux_scp_help.phpLinks to an external site.](http://www.hypexr.org/linux_scp_help.php) for SCP syntax)
+### 2) SCP the websrv.csr file to the Certificate Authority (/root/ca) (see [http://www.hypexr.org/linux_scp_help.phpLinks to an external site.](http://www.hypexr.org/linux_scp_help.php) for SCP syntax)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/798ca750-e6c1-48f6-bc20-d1f1d501b3e3)
+* `~ is used for home directory`
+* `.. is used to exit out of one directory instead of multiple`
+
+To move to champuser in the home directory  
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/34ea77c2-0bc5-445e-9822-e13f54a94024)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3ca8ba66-c33c-49cf-a231-12abda50341a)
+
+Get to the champuser and move the file to root (in kali)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e899f546-a629-42ce-98af-6d382140a4be)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1a104034-54e5-4452-9c9d-2f7102194692)
 
 
 
