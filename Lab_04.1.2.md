@@ -39,8 +39,18 @@ The basic commands are included below.  Pay attention to the file paths as your 
 
 **echo 1000 > serial  (used to assign serial #’s to certs)**
 
-The default configuration file for openssl in Kali is: /usr/lib/ssl/openssl.cnf
-nano /usr/lib/ssl/openssl.cnf
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d0f29d18-9ee9-4468-ad91-b15dccd9ecc7)
+
+**The default configuration file for openssl in Kali is: /usr/lib/ssl/openssl.cnf**
+* nano /usr/lib/ssl/openssl.cnf
+
+BEFORE:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3ee44bf4-7c07-43d8-bf25-c9733d0a0f61)
+
+AFTER:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/886e3643-5db0-4613-b4a5-a1cc220a4e06)
 
 Change the dir directory under [ CA_default ] to your new locations
 Will look like this: dir   = /root/ca
@@ -49,10 +59,12 @@ Will look like this: dir   = /root/ca
 ### 2. Create your CA's private key - use the filenames as indicated
 
 openssl genrsa -des3 -out private/cakey.pem 2048
+* Passphrase - Lily
 
-Describe this step and what the command arguments mean 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cf62ab98-13cc-4e75-bb61-35f174b00df6)
 
-
+**Describe this step and what the command arguments mean**
+* DO LATER
 
 
 ## 3. Create your CA certificate
