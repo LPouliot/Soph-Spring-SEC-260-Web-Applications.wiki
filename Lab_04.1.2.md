@@ -39,7 +39,6 @@ The basic commands are included below.  Pay attention to the file paths as your 
 
 **echo 1000 > serial  (used to assign serial #’s to certs)**
 
-
 The default configuration file for openssl in Kali is: /usr/lib/ssl/openssl.cnf
 nano /usr/lib/ssl/openssl.cnf
 
