@@ -20,7 +20,7 @@ The basic commands are included below.  Pay attention to the file paths as your 
 
 ### On the Kali VM -
 
-### 1. File system prep
+### 1) File system prep
 
 **Choose a directory (/root/ca) to store all keys and certificates.**
 * mkdir /root/ca
@@ -56,7 +56,7 @@ AFTER:
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/886e3643-5db0-4613-b4a5-a1cc220a4e06)
 
 
-### 2. Create your CA's private key - use the filenames as indicated
+### 2) Create your CA's private key - use the filenames as indicated
 
 openssl genrsa -des3 -out private/cakey.pem 2048
 * Passphrase - Lily
@@ -67,43 +67,51 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 * `DO LATER`
 
 
-## 3. Create your CA certificate
+## 3) Create your CA certificate
 
-openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem
+**openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem**
 
-Fill out the prompts + record your entries
+**Fill out the prompts + record your entries**
 * pass phrase: Lily
 
-Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
+**Make sure to use Joyce310 as organization name, org unit name, and common name when prompted**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6daec21c-822d-4e2f-b9a4-e62e90f2852e)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2dfb5f8b-8042-4163-bde8-20652a403899)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6fd61795-346b-497d-9a30-ad99b7955d2c)
 
-
-
-Describe this step and what the command arguments mean 
+**Describe this step and what the command arguments mean **
 * `DO LATER`
 
 
 ## II. Create the certificate request on your web server
-(*Rocky)
+### `(Rocky)`
 
 
 
-### 1. Generate a private key for the web server and a certificate request file
+### 1) Generate a private key for the web server and a certificate request file
 
-openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr
+**openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr**
+* Pem Pass phrase: Lily
+* All Pass for this lab - `Lily`
 
-Make sure your entries here match those from above
+**Make sure your entries here match those from above**
 
-Do not need the 'extra' attributes
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6776e70a-ea53-447d-bb28-155a87241f31)
 
-Make sure to record the password you set for the private key - you will need it for later labs!
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4b75bb23-02ac-498f-8779-17a74491c12c)
 
-Describe this step and what the command arguments mean
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b651af3b-996b-46d0-8f90-e55fec9dc2c3)
 
+**Do not need the 'extra' attributes**
 
-### 2. SCP the csr file to the Certificate Authority (see [http://www.hypexr.org/linux_scp_help.phpLinks to an external site.](http://www.hypexr.org/linux_scp_help.php) for SCP syntax)
+**Make sure to record the password you set for the private key - you will need it for later labs!**
+* PASS - Lily
+
+**Describe this step and what the command arguments mean**
+* `DO LATER`
+
+### 2) SCP the websrv.csr file to the Certificate Authority (/root/ca/private/cakey.pem) (see [http://www.hypexr.org/linux_scp_help.phpLinks to an external site.](http://www.hypexr.org/linux_scp_help.php) for SCP syntax)
 
 
 
