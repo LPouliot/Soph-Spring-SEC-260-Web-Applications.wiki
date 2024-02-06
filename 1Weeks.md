@@ -68,7 +68,7 @@
 
 ## Week 4.1  CAs & PKI
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_04)
 >
 > [Lab-1]()
 >
