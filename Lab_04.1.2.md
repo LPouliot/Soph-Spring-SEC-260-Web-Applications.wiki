@@ -115,6 +115,10 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/798ca750-e6c1-48f6-bc20-d1f1d501b3e3)
 * `~ is used for home directory`
+* AS AN EXAMPLE
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ddaecfda-d916-4099-b3d2-bf531fd3f6f5)
+
 * `.. is used to exit out of one directory instead of multiple`
 
 To move to champuser in the home directory  
@@ -129,7 +133,7 @@ Get to the champuser and move the file to root (in kali)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1a104034-54e5-4452-9c9d-2f7102194692)
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/353440d5-db70-44e6-a48c-1ae6d3b28302)
 
 ## III. Sign the certificate on the Certificate Authority
 
