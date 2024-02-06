@@ -127,7 +127,7 @@ To move to champuser in the home directory
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3ca8ba66-c33c-49cf-a231-12abda50341a)
 
-Get to the champuser and move the file to root (in kali)
+**Get to the champuser and move the file to root (both in kali)**
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e899f546-a629-42ce-98af-6d382140a4be)
 
@@ -136,7 +136,7 @@ Get to the champuser and move the file to root (in kali)
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/353440d5-db70-44e6-a48c-1ae6d3b28302)
 
 ## III. Sign the certificate on the Certificate Authority
-
+### (Back on Kali)
 
 On the Certificate Authority Server
 
