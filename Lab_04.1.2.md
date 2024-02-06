@@ -1,0 +1,109 @@
+# Certificate Authority Lab- Class Activity
+
+For this lab, you are going to configure a Certificate Authority using OpenSSL.  You will then request a certificate from a separate web server - and use your CA to issue that certificate.
+
+The basic commands are included below.  Pay attention to the file paths as your OS has specific locations it uses by default for [PKILinks to an external site.](https://en.wikipedia.org/wiki/Public_key_infrastructure) related files.
+
+## Outcomes and Submission:
+
+* For each step, should decode the OpenSSL commands and describe the command arguments: 
+
+* Create a functioning CA and issue a certificate for a web server
+
+* * So using 2 VMs total: one a Web Server (make sure it's on default port 80), and another a Cert Authority.
+
+## Tips: Some common items to troubleshoot: syntax, file names, passwords, file paths, access, error messages, logs
+
+***
+
+## I. Create the Certificate Authority
+
+### On the Kali VM -
+
+### 1. File system prep
+
+Choose a directory (/root/ca) to store all keys and certificates.
+mkdir /root/ca
+cd /root/ca
+
+Create directories "certs", "crl", "newcerts", "private"
+mkdir certs crl newcerts private
+
+touch index.txt   (CA uses this file to keep track of certs)
+
+echo 1000 > serial  (used to assign serial #’s to certs)
+
+The default configuration file for openssl in Kali is: /usr/lib/ssl/openssl.cnf
+nano /usr/lib/ssl/openssl.cnf
+
+Change the dir directory under [ CA_default ] to your new locations
+Will look like this: dir   = /root/ca
+
+
+### 2. Create your CA's private key - use the filenames as indicated
+
+openssl genrsa -des3 -out private/cakey.pem 2048
+
+Describe this step and what the command arguments mean 
+
+
+
+
+## 3. Create your CA certificate
+
+openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem
+
+Fill out the prompts + record your entries
+
+Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
+
+Describe this step and what the command arguments mean 
+
+
+
+## II. Create the certificate request on your web server
+(*Rocky)
+
+
+
+### 1. Generate a private key for the web server and a certificate request file
+
+openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr
+
+Make sure your entries here match those from above
+
+Do not need the 'extra' attributes
+
+Make sure to record the password you set for the private key - you will need it for later labs!
+
+Describe this step and what the command arguments mean
+
+
+### 2. SCP the csr file to the Certificate Authority (see [http://www.hypexr.org/linux_scp_help.phpLinks to an external site.](http://www.hypexr.org/linux_scp_help.php) for SCP syntax)
+
+
+
+## III. Sign the certificate on the Certificate Authority
+
+
+On the Certificate Authority Server
+
+* openssl ca -out websrv.crt -infiles websrv.csr
+
+* Describe this step and what the command arguments mean
+
+* Good measure, do a ls -l and cat the new .crt file for due diligence
+
+Using SCP, transfer the websrv.crt file back to the web server.
+
+
+
+## IV. Submit as screenshots with descriptions cat outputs of:
+
+cacert.pem
+
+websrv.key
+
+websrv.crt 
+
+
