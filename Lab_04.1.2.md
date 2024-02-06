@@ -48,12 +48,12 @@ BEFORE:
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3ee44bf4-7c07-43d8-bf25-c9733d0a0f61)
 
+Change the dir directory under [ CA_default ] to your new locations
+Will look like this: dir   = /root/ca
+
 AFTER:
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/886e3643-5db0-4613-b4a5-a1cc220a4e06)
-
-Change the dir directory under [ CA_default ] to your new locations
-Will look like this: dir   = /root/ca
 
 
 ### 2. Create your CA's private key - use the filenames as indicated
