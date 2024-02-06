@@ -22,16 +22,23 @@ The basic commands are included below.  Pay attention to the file paths as your 
 
 ### 1. File system prep
 
-Choose a directory (/root/ca) to store all keys and certificates.
-mkdir /root/ca
-cd /root/ca
+**Choose a directory (/root/ca) to store all keys and certificates.**
+* mkdir /root/ca
+* cd /root/ca
 
-Create directories "certs", "crl", "newcerts", "private"
-mkdir certs crl newcerts private
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6695e219-b15e-4b90-815e-e408bb430694)
 
-touch index.txt   (CA uses this file to keep track of certs)
+**Create directories "certs", "crl", "newcerts", "private"**
+* mkdir certs crl newcerts private
 
-echo 1000 > serial  (used to assign serial #’s to certs)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2d880a4b-95b3-4d9e-9430-2478d6162968)
+
+**touch index.txt   (CA uses this file to keep track of certs)**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b6b56ead-09c1-4abe-b781-ea908b9dadb4)
+
+**echo 1000 > serial  (used to assign serial #’s to certs)**
+
 
 The default configuration file for openssl in Kali is: /usr/lib/ssl/openssl.cnf
 nano /usr/lib/ssl/openssl.cnf
