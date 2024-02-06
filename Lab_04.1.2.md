@@ -64,7 +64,7 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cf62ab98-13cc-4e75-bb61-35f174b00df6)
 
 **Describe this step and what the command arguments mean**
-* DO LATER
+* `DO LATER`
 
 
 ## 3. Create your CA certificate
@@ -72,11 +72,17 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem
 
 Fill out the prompts + record your entries
+* pass phrase: Lily
 
 Make sure to use Joyce310 as organization name, org unit name, and common name when prompted
 
-Describe this step and what the command arguments mean 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6daec21c-822d-4e2f-b9a4-e62e90f2852e)
 
+
+
+
+Describe this step and what the command arguments mean 
+* `DO LATER`
 
 
 ## II. Create the certificate request on your web server
