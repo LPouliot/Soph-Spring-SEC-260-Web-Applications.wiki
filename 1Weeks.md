@@ -65,3 +65,17 @@
 > [Study-Guide](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Quiz-One-Study-Guide)
 
 ***
+
+## Week 4.1  
+
+> [Class Notes]()
+>
+> [Lab-1]()
+>
+> [Lab-2]()
+>
+> [Study-Guide](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Quiz-One-Study-Guide)
+
+***
+
+
