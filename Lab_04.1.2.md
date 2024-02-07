@@ -92,8 +92,8 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 ### 1) Generate a private key for the web server and a certificate request file
 
 **openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr**
-* Pem Pass phrase: Lily
-* All Pass for this lab - `Lily`
+* Pem Pass phrase: lilyp
+* All Pass for this lab - lilyp
 
 **Make sure your entries here match those from above**
 
@@ -104,7 +104,7 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 **Do not need the 'extra' attributes**
 
 **Make sure to record the password you set for the private key - you will need it for later labs!**
-* PASS - lily (no caps)
+* PASS - lily (no caps) or lilyp
 
 **Describe this step and what the command arguments mean**
 * `DO LATER`
