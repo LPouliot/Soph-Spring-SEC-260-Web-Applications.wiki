@@ -101,12 +101,10 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4b75bb23-02ac-498f-8779-17a74491c12c)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b651af3b-996b-46d0-8f90-e55fec9dc2c3)
-
 **Do not need the 'extra' attributes**
 
 **Make sure to record the password you set for the private key - you will need it for later labs!**
-* PASS - Lily
+* PASS - lily (no caps)
 
 **Describe this step and what the command arguments mean**
 * `DO LATER`
