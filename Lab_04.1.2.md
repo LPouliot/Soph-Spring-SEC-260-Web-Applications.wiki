@@ -59,7 +59,7 @@ AFTER:
 ### 2) Create your CA's private key - use the filenames as indicated
 
 openssl genrsa -des3 -out private/cakey.pem 2048
-* Passphrase - Lily
+* Passphrase - lily
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cf62ab98-13cc-4e75-bb61-35f174b00df6)
 
@@ -72,7 +72,7 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 **openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem**
 
 **Fill out the prompts + record your entries**
-* pass phrase: Lily
+* pass phrase: lily
 
 **Make sure to use Joyce310 as organization name, org unit name, and common name when prompted**
 
@@ -92,8 +92,8 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 ### 1) Generate a private key for the web server and a certificate request file
 
 **openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr**
-* Pem Pass phrase: lilyp
-* All Pass for this lab - lilyp
+* Pem Pass phrase: lily
+* All Pass for this lab - lily
 
 **Make sure your entries here match those from above**
 
