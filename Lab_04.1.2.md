@@ -35,7 +35,7 @@ The basic commands are included below.  Pay attention to the file paths as your 
 
 **touch index.txt   (CA uses this file to keep track of certs)**
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b6b56ead-09c1-4abe-b781-ea908b9dadb4)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4e5d47a6-1605-45c5-ad86-4ad9e55f6159)
 
 **echo 1000 > serial  (used to assign serial #’s to certs)**
 
@@ -140,20 +140,51 @@ On the Certificate Authority Server
 
 * openssl ca -out websrv.crt -infiles websrv.csr
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d98a4982-e80f-408c-99bd-1aa805365606)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/32de00f5-43cb-4b95-956d-7b83b5d19108)
+
 * Describe this step and what the command arguments mean
+* * `DO LATER`
 
 * Good measure, do a ls -l and cat the new .crt file for due diligence
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c2a48047-d67d-4b8f-8a1a-16b4f93deb99)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1e317227-10cd-470c-8f58-5af7c605734d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/560336d0-a0b4-4aba-a066-6c448b430ea8)
+
 Using SCP, transfer the websrv.crt file back to the web server.
+* IP for Rocky - 10.0.17.49
 
+**Added a new user for the file to enter**
+* usermod -aG wheel lily (for privileges)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fc6a3699-797d-472f-970e-6355a93fda3a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/09473387-21e7-4c49-9c18-3d99fb0c15fa)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4b3bd1ae-9783-46cb-ac5e-08983bbd2791)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0368ccac-4faa-4dcc-b53a-52b32cf09be2)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/41795187-2f36-4669-8853-82cb8c87eab9)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b4d3f02d-f4dd-480d-8c33-d342aa518286)
 
 ## IV. Submit as screenshots with descriptions cat outputs of:
 
 cacert.pem
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6dc297eb-f771-4d29-8838-5729ffe090a0)
+
 websrv.key
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6ca7ef1f-e783-407d-9716-dda3c54f089f)
+
 websrv.crt 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/683f1a4f-53ef-4fa5-9a0c-152cb797c882)
 
 
