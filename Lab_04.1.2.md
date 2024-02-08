@@ -64,7 +64,7 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cf62ab98-13cc-4e75-bb61-35f174b00df6)
 
 **Describe this step and what the command arguments mean**
-* `DO LATER`
+* The openssl genrsa -des3 -out private/cakey.pem 2048 command uses OpenSSL to generate an RSA private key with 2048 bits. This also uses the Data Encryption Standard algorithm for more security.  
 
 
 ## 3) Create your CA certificate
@@ -81,7 +81,7 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6fd61795-346b-497d-9a30-ad99b7955d2c)
 
 **Describe this step and what the command arguments mean **
-* `DO LATER`
+* The openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem command generates a self-signed certificate. the -key private/cakey.pem in the command specifies the specific file that is going to be used. 
 
 
 ## II. Create the certificate request on your web server
@@ -107,7 +107,7 @@ openssl genrsa -des3 -out private/cakey.pem 2048
 * PASS - lily (no caps) or lilyp
 
 **Describe this step and what the command arguments mean**
-* `DO LATER`
+* The openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr command is used to create a new private key and a certificate with a request to be signed. The private key will be saved in the directory with the file websrv.key. 
 
 ### 2) SCP the websrv.csr file to the Certificate Authority (/root/ca) (see [http://www.hypexr.org/linux_scp_help.phpLinks to an external site.](http://www.hypexr.org/linux_scp_help.php) for SCP syntax)
 
@@ -145,7 +145,7 @@ On the Certificate Authority Server
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/32de00f5-43cb-4b95-956d-7b83b5d19108)
 
 * Describe this step and what the command arguments mean
-* * `DO LATER`
+* * The openssl ca -out websrv.crt -infiles websrv.csr command is used to sign the websrv.csr certificate request using OpenSSL CA and then outputting a websrv.crt file with the signed certificate. 
 
 * Good measure, do a ls -l and cat the new .crt file for due diligence
 
