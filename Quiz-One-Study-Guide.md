@@ -48,3 +48,8 @@
 ### **Response Headers**
 
 [Found in this presentation](https://docs.google.com/presentation/d/1jlqWuHCzB4KCVAHXV0-IiO1M-Ss--UkH/edit#slide=id.p15)
+
+
+***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/82433251-8fa7-4100-a24c-82290f829e4a)
