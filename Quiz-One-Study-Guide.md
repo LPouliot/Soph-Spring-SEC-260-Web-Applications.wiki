@@ -1,8 +1,9 @@
 # HTTP Basics - Quiz 1 Study Guide
 
-## Date: Next Week from today
+## Date: 2/9/2024
 
 ## All questions will come from Readings and posted class notes:
+## Week 1 - Week 2 (four notes in total) 
 
 ### **TCP 3-Way Handshake**
 
