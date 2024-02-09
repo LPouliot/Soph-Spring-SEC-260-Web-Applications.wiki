@@ -56,3 +56,4 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/23362c99-f44e-4698-855e-536c955895c2)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/46190415-4625-40a6-b3b6-df7a11ab1a05)
