@@ -8,26 +8,43 @@
 ## I. Setting up Certificate and Key on web server
 
 ### 1) On your CentOS Web Server - make sure to copy the files into the following locations:
+* **Web Server certificate: /etc/pki/tls/certs**
+* **Web server private key: /etc/pki/tls/private**
+* `To copy a file in your current directory into another directory:  cp websrv.crt /etc/pki/tls/certs.`
 
-**Web Server certificate: /etc/pki/tls/certs**
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/59669a88-80d4-47c3-bf1d-84c9bd87e129)
 
-**Web server private key: /etc/pki/tls/private**
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/522d8f54-ef76-4459-9f57-02295a946401)
+
 
 ### 2) Install mod-ssl for Apache
+* **yum -y install mod_ssl**
 
-**yum -y install mod_ssl**
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/7dea8400-68e9-4951-ac99-39db0e083da4)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/61deaa36-fd18-41fd-950f-2664458d552c)
+
 
 ### 3) Update /etc/httpd/conf.d/ssl.conf
+* **Find SSLCertificateFile and make sure the path and filename match your certificate file**
+* **Find SSLCertificateKeyFile and make sure the path and filename match your key file**
+* **Save file**
 
-**Find SSLCertificateFile and make sure the path and filename match your certificate file**
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/df23fdec-f449-41dd-8a1c-76d709bb29b7)
 
-**Find SSLCertificateKeyFile and make sure the path and filename match your key file**
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/54f4363b-978f-4906-9ccb-d5ef92d5b624)
 
-**Save file**
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1978b55e-bd13-4275-9d36-f53c75a7d6cb)
+
 
 ### 4) Update firewall to allow port 443 - reload firewall
+*  firewall-cmd --permanent --add-port=443/tcp 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e26d4404-c125-4ab2-8f49-645ac1293a34)
 
 ### 5) Restart httpd
+
+
 
 ### 6) Browse to your server using HTTPS - You should have success
 
