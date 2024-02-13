@@ -47,7 +47,9 @@
 
 ### 5) Restart httpd
 
-- find the logs for the server 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4d577f76-b258-420d-8c5d-9133dee86030)
+
+
 
 ### 6) Browse to your server using HTTPS - You should have success
 
