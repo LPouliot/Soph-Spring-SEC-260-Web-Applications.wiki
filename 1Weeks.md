@@ -86,7 +86,7 @@
 
 ## Week 5.1
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_05)
 >
 > [Lab-1]()
 >
@@ -96,7 +96,7 @@
 
 ## Week 5.2
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_05)
 >
 > [Lab-1]()
 >
