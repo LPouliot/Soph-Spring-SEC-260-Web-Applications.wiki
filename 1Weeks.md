@@ -80,7 +80,7 @@
 
 ## Week 4.2
 
-> First Quiz!
+> [First Quiz!]
 
 ***
 
