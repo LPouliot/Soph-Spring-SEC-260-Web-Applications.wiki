@@ -78,6 +78,12 @@
 
 ***
 
+## Week 4.2
+
+> First Quiz!
+
+***
+
 ## Week 5.1
 
 > [Class Notes]()
