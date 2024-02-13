@@ -38,13 +38,16 @@
 
 
 ### 4) Update firewall to allow port 443 - reload firewall
-*  firewall-cmd --permanent --add-port=443/tcp 
+*  `firewall-cmd --permanent --add-port=443/tcp` 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e26d4404-c125-4ab2-8f49-645ac1293a34)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d0c18312-8332-4bb0-b299-a48649ea45af)
+
+
 ### 5) Restart httpd
 
-
+- find the logs for the server 
 
 ### 6) Browse to your server using HTTPS - You should have success
 
