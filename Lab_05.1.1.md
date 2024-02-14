@@ -47,13 +47,16 @@
 
 ### 5) Restart httpd
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4d577f76-b258-420d-8c5d-9133dee86030)
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f851f2e6-c849-4200-b4d0-cfef3bc02fe9)
 
 
 ### 6) Browse to your server using HTTPS - You should have success
+* HTTPS://10.0.17.49
 
 ### `Submit` screenshot of a browser loading your server using your HTTPS
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/220037f0-c1e5-4a5a-9e65-1269005c12c7)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6133b43e-60aa-4583-8ca3-7523a97d10ac)
 
 
