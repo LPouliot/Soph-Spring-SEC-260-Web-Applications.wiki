@@ -9,6 +9,7 @@
 * Again in your own words, describe the behavior of the Heartbeat Extension and the vulnerability that was discovered.
 * Describe how the vulnerability could be exploited and the impact of that exploitation. Pay particular attention to the topics we have covered in class.
 
+***
 
 # II. Extended Validation Certificate
 
