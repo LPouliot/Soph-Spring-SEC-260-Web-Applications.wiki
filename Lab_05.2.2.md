@@ -1,6 +1,6 @@
 # Heartbleed and Extended Validation Assignment
 
-## I. Heartbleed
+# I. Heartbleed
 
 ## The past two weeks we have been studying HTTPS and TLS/SSL.  Perhaps the most well-known and widespread vulnerability affecting TLS on the Internet was Heartbleed.
 
