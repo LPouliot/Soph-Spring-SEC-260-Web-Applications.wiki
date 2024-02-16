@@ -100,6 +100,6 @@
 >
 > [Lab-1](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_05.2.1)
 >
-> [Lab-2]()
+> [Lab-2](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_05.2.2)
 
 ***
