@@ -17,9 +17,11 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5af174a4-fa7b-40cf-8a50-53ab77c51107)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/de32593a-ab54-4dee-960b-ae27f0ff2c9a)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/52f2b260-4a1b-4c82-bc4a-30bf04826171)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9a2a5c5d-7448-4196-8c43-b399412b7f23)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/392a1bf9-e5e5-4150-93a1-a8a4ffd19b79)
 
 ### `II. Test Logging`
 
