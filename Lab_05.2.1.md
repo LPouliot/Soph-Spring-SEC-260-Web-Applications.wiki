@@ -8,9 +8,18 @@
 
 **1) On your Windows VM, go to Environment Variables**
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0b2f0b43-c38e-4ebd-96ff-0a9f4b0c2075)
+
+
 **2) Create a new System Variable:**
 * Variable name: SSLKEYLOGFILE
 * Variable Value: c:\users\champuser\sslkeylog.log
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5af174a4-fa7b-40cf-8a50-53ab77c51107)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/de32593a-ab54-4dee-960b-ae27f0ff2c9a)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9a2a5c5d-7448-4196-8c43-b399412b7f23)
 
 ### `II. Test Logging`
 
@@ -18,7 +27,9 @@
 
 **2) Open Chrome and go to any HTTPS website**
 
-**3) Look in Windows Explorer for logfile you created above**
+**3) Look in Windows Explorer (files) for logfile you created above**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/75060f94-fa0f-4f9f-aedb-c7aa759ff108)
 
 **4) Open in Notepad - you should see some key info recorded**
 
