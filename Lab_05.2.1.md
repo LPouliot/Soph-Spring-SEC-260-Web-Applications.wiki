@@ -4,7 +4,7 @@
 
 ## Systems can store these keys in a logfile if the SSLKEYLOGFILE environmental variable is set.  Some browsers (Chrome and Firefox) will look for this variable and store the keys there.
 
-### I. Tell Windows to create the Log File
+### `I. Tell Windows to create the Log File`
 
 **1) On your Windows VM, go to Environment Variables**
 
@@ -12,7 +12,7 @@
 * Variable name: SSLKEYLOGFILE
 * Variable Value: c:\users\champuser\sslkeylog.log
 
-### II. Test Logging
+### `II. Test Logging`
 
 **1) Kill all running instances of any browser (if any)**
 
@@ -27,7 +27,7 @@
 **6) Close the .log file**
 
 
-###  III. Configure Wireshark
+###  `III. Configure Wireshark`
 
 **1) Open up Wireshark > Edit > Preferences**
 
@@ -35,7 +35,7 @@
 
 **3) Under Pre Master Secret Log File - browse to the file you created above**
 
-### Restart Wireshark
+### `Restart Wireshark`
 
 **4) Start a capture**
 
