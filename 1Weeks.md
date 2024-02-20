@@ -78,13 +78,13 @@
 
 ***
 
-## Week 4.2
+## Week 4.2 Quiz!
 
 > [First Quiz!]
 
 ***
 
-## Week 5.1
+## Week 5.1 Hashes and Digital Certs
 
 > [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_05)
 >
@@ -94,7 +94,7 @@
 
 ***
 
-## Week 5.2
+## Week 5.2 Decrypting TLS
 
 > [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_05.1.1)
 >
@@ -104,7 +104,7 @@
 
 ***
 
-## Week 6.1
+## Week 6.1 MiTM
 
 > [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_06)
 >
