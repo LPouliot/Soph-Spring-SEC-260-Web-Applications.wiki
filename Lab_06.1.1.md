@@ -133,6 +133,7 @@ A particularly dangerous type of attack is the modification (integrity) of data.
 
 ### `Submit: a screen capture of the mitmproxy flow showing the Champlain query and UVM results.`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c71019dd-fb20-4157-9bc2-783363d4bb7c)
 
 ### Perform your own "replacement" with terms and sites of your choosing
 (also check out the options of --modify-body and --modify-headers: https://docs.mitmproxy.org/stable/overview-features/#modify-body)
