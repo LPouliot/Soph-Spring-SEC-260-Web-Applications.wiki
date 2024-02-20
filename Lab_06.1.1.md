@@ -18,16 +18,22 @@ Commercial Proxies work the exact same way.  This allows the anti-virus and othe
 ### Run the proxy with no options in Kali VM:
 *  mitmproxy
 
-* You will see a screen which has no contents, but a [0] at the bottom left and "?:help [*:8080] at the bottom right on a blue bar.
-
+### You will see a screen which has no contents, but a [0] at the bottom left and "?:help [*:8080] at the bottom right on a blue bar.
 * `NOTE:` You can change the port if you want by checking the switches shown in the 'help' output from the command you ran earlier (./mitmproxy -h).
 
 * `KALI` - Notes: may need to update mitmproxy with: easy_install --upgrade pip  and then  pip install mitmproxy
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9a2e9719-8762-449e-b1c3-d21e170bb7ff)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d59e461d-d1ff-40ba-96be-6003af30f6b1)
+
+
 ### Configure Windows 10 to use Kali as the proxy
 * Let's first start Chrome with security options disabled:
 
-Create a .bat file with the following content and start chrome using this .bat file**
+Create a **.bat file** with the following content and start chrome using this .bat file
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fd0ef7a4-f539-4384-9758-2939e827a0f5)
 
 Go to settings
 
@@ -40,16 +46,23 @@ Check "Use Proxy Server"
 ### Enter IP address of your Kali VM and port 8080 (my example:)
 * `NOTE:` This process is being done manually for the purposes of demonstration of this lab.  However, malicious software can modify the configuration files for Firefox etc. and inject their own Proxies IP address.
 
-### In Chrome, browse to a site like http://burlingtoncityarts.org . Watch the MITMProxy screen in Kali.  Notice how you can see all traffic.  That is how a standard proxy works.
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6c94a350-f95e-4118-a3b6-d3a9c9c267af)
+
+
+### In Chrome- through the file created, browse to a site like http://burlingtoncityarts.org . Watch the MITMProxy screen in Kali.  Notice how you can see all traffic.  That is how a standard proxy works.
 
 ### `Submit Screenshot of MitmProxy capturing the traffic Burlington City Arts GET Request`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bf9dff79-fe5a-4a21-97c5-e5d6b97d40f0)
 
 ***
 
 ## Intercept and View HTTPS Traffic
 
-### In Chrome - Browse to [https://login.comcast.net/loginLinks to an external site.](https://login.comcast.net/login) - you should receive some certificate errors - and after last weeks lab you should know why!
+### In Chrome - Browse to [https://login.comcast.net/login](https://login.comcast.net/login) - you should receive some certificate errors - and after last weeks lab you should know why!
 * `Submit: Why is a certificate error displayed? (sentence or two)`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a0a6c262-0852-47e4-a7a8-bf1e854ed3bb)
 
 
 ###  Malware can also add CA's to the certificate store - so:
@@ -58,19 +71,28 @@ Browse to http://mitm.itLinks to an external site.
 
 Click on the Windows icon (read the instructions first)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fa887270-3cb8-4fb4-8b45-26847b9d3fa0)
+
 Note: if the site doesn't link, then View Source to view the raw HTML & it's relative reference. 
 
 Click on the .p12 file to install the MiTM Proxy CA cert
 
 Important: Make sure to change the Certificate Store during the certificate import. Select Trusted Root Certification Authorities.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6875bb07-ae39-4b04-bba9-e4a92ec3892b)
+
 
 ### Browse to https://wikipedia.org - You should not receive any certificate warnings
 * `Submit: Why are was Wikipedia now able to load with no cert warnings?`
+* Something about installing mitmproxy's certificate authority which creates a new certificate for the user to use HTTPS without any warnings
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/deb78e6b-0628-46c1-a5ab-2cea433f614e)
 
 
 ### View the Kali mitmproxy window. You can now see GET's and other traffic that would be encrypted in a traffic capture.
 * (You can now continue with secure Chrome - instead of the one you have started with .bat file)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4790341b-5334-4b9b-acee-cd019e9b5518)
 
 
 ###  Search for Champlain College in Wikipedia
@@ -79,7 +101,13 @@ Important: Make sure to change the Certificate Store during the certificate impo
 ### Review the MitmProxy output and find a request that shows the search for Champlain College.  
 * `Submit a screenshot of MITM Proxy Logs showing in clear text what would be encrypted in a normal traffic capture.`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/654b7252-e39d-43f6-b041-195fb2f90e72)
+
+
 ###  Go Deeper: Can you capture a username and password?  Go to any encrypted login page on the Windows VM.  You should be able to find the POST packet in the MITM Proxy Window on Kali.  Go into the details and you should see the user/pass. Post screenshot of the clear text password.
+* Used Animal Jam Login Page
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f91861d6-7f97-4323-8d9e-a77879a349b1)
 
 
 ***
@@ -99,9 +127,12 @@ A particularly dangerous type of attack is the modification (integrity) of data.
 
 ### sudo mitmproxy --map-remote "|https://champlain.edu|https://uvm.edu"
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/c29d6579-be62-4f32-b4b0-4a01c147fcc1)
+
 ### Type [https://champlain.eduLinks to an external site.](https://champlain.edu/) in your web browser
 
 ### `Submit: a screen capture of the mitmproxy flow showing the Champlain query and UVM results.`
+
 
 ### Perform your own "replacement" with terms and sites of your choosing
 (also check out the options of --modify-body and --modify-headers: https://docs.mitmproxy.org/stable/overview-features/#modify-body)
