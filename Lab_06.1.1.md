@@ -10,6 +10,8 @@ Since it is able to intercept the HTTPS request, it has the ability to decrypt t
 
 Commercial Proxies work the exact same way.  This allows the anti-virus and other intrusion detection software to drop malicious traffic before it gets back to the client within an organization.
 
+***
+
 
 ## Configure MitmProxy to intercept all web traffic.  Configure Chrome Web Browser to use the attacking host as a proxy
 
