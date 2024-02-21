@@ -61,14 +61,14 @@ Check "Use Proxy Server"
 ### In Chrome - Browse to [https://login.comcast.net/login](https://login.comcast.net/login) - you should receive some certificate errors - and after last weeks lab you should know why!
 
 ### `Submit: Why is a certificate error displayed? (sentence or two)`
-* The error found 
+* The error found when trying to access the Comcast login page was the 301 error. An HTTP 301 error is when the page the user is looking for has been moved to a new location, usually when the URL structure has changed or the website hosts a different domain name. 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a0a6c262-0852-47e4-a7a8-bf1e854ed3bb)
 
 
 ###  Malware can also add CA's to the certificate store - so:
 
-Browse to http://mitm.itLinks to an external site.
+Browse to http://mitm.it
 
 Click on the Windows icon (read the instructions first)
 
@@ -82,10 +82,11 @@ Important: Make sure to change the Certificate Store during the certificate impo
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6875bb07-ae39-4b04-bba9-e4a92ec3892b)
 
-
 ### Browse to https://wikipedia.org - You should not receive any certificate warnings
-* `Submit: Why are was Wikipedia now able to load with no cert warnings?`
-* Something about installing mitmproxy's certificate authority which creates a new certificate for the user to use HTTPS without any warnings
+
+### `Submit: Why are was Wikipedia now able to load with no cert warnings?`
+* Installing mitmproxy's certificate authority, although malware, creates a new certificate using SSL or Secure Sockets Layer. Although these certificates that are created by attackers can include malware that gives the attacker more access to personal information, especially when it comes to Man-in-the-middle attacks as they could read potential information such as passwords or usernames.
+* [Resource](https://www.trendmicro.com/en_za/research/21/i/analyzing-ssl-tls-certificates-used-by-malware.html)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/deb78e6b-0628-46c1-a5ab-2cea433f614e)
 
