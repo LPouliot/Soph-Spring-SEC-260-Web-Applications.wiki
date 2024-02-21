@@ -101,7 +101,8 @@ Important: Make sure to change the Certificate Store during the certificate impo
 
 
 ### Review the MitmProxy output and find a request that shows the search for Champlain College.  
-* `Submit a screenshot of MITM Proxy Logs showing in clear text what would be encrypted in a normal traffic capture.`
+
+### `Submit a screenshot of MITM Proxy Logs showing in clear text what would be encrypted in a normal traffic capture.`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/654b7252-e39d-43f6-b041-195fb2f90e72)
 
