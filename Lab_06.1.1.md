@@ -12,7 +12,6 @@ Commercial Proxies work the exact same way.  This allows the anti-virus and othe
 
 ***
 
-
 ## Configure MitmProxy to intercept all web traffic.  Configure Chrome Web Browser to use the attacking host as a proxy
 
 ### Run the proxy with no options in Kali VM:
@@ -60,7 +59,9 @@ Check "Use Proxy Server"
 ## Intercept and View HTTPS Traffic
 
 ### In Chrome - Browse to [https://login.comcast.net/login](https://login.comcast.net/login) - you should receive some certificate errors - and after last weeks lab you should know why!
-* `Submit: Why is a certificate error displayed? (sentence or two)`
+
+### `Submit: Why is a certificate error displayed? (sentence or two)`
+* The error found 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a0a6c262-0852-47e4-a7a8-bf1e854ed3bb)
 
@@ -144,9 +145,17 @@ A particularly dangerous type of attack is the modification (integrity) of data.
 (also check out the options of --modify-body and --modify-headers: https://docs.mitmproxy.org/stable/overview-features/#modify-body)
 
 ### `Submit: Screenshot of your custom replacement`
+* Replacement:  sudo mitmproxy --map-remote "|https://www.ford.com/|https://www.lingscars.com/"
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/8cf3ae2e-2d7f-49b4-9ee4-20af1f95f0ff)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/8017914d-195d-4a43-9aa1-0edaf024528b)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5cbe8116-dc54-47bc-aff8-f0e6fa9a2064)
+
 
 ### `Submit: Identify one reason a malicious actor might use the MITM replacement?`
-
+* One reason why a malicious attacker would use MITM replacement is to lure the victim into a false website. The attacker could create a website that looks as identical as possible to the original, like a Facebook login, then use MITM replacement to direct the victim to their website. The victim will then put in their login information on the fake website and press the button to log in. The attacker can have the button direct the victim to the real website, which will ask them to log in again. This could look like the login attempt didn't work and refreshed if the victim didn't realize the website was fake.   
 
 
 
