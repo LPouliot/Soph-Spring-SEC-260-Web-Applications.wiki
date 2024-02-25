@@ -111,3 +111,13 @@
 > [Lab-1](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_06.1.1)
 
 ***
+
+## Week 6.2 Apache and Virtual Hosts
+
+> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_06)
+>
+> [Lab-1]()
+>
+> [Lab-2]()
+
+***
