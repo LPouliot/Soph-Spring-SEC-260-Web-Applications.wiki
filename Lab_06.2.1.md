@@ -6,7 +6,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a9e34e2a-b7c0-471d-97d6-6ddb64c8b5ce)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cdc98271-ad5d-4ae4-b3e3-dd28e0ca1b2c)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/97c71d7e-ce36-4c6a-b37c-56495a2b0d15)
 
 
 ### 2) Try to enter first name as a less than 6 character string from Kali web browser:
@@ -23,11 +23,13 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3d52a003-eaef-4074-ad69-cfb09feb92d4)
 
 **Then I tried to apply the needed code. I used ld instead of Id**
+
 `THE var nameField = document.getElementBy**I**d("fname").value`
 
 
 ### `Deliverable-1: Screenshot of the alert displayed at web browser when form is submitted with a First Name that is less than 6 characters.`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1fa3f6bf-d9b6-4cf5-91af-3a016ff394e7)
 
 
 ### 3) Right click on your web browser and click "Inspect"
@@ -38,8 +40,7 @@
 
 #### `Deliverable-2: Screenshot of the script displayed at web browser while being inspected. Like the one above.`
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0246b088-6836-45fe-ad0b-b115ba6e6596)
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b176345f-d2a6-4048-88a6-d26466d4f1ff)
 
 ### 5) Start burp application and burp web browser
 
@@ -48,6 +49,8 @@
 
 
 ### 7) Once you see the form, before submitting, make sure that the Intercept is on:
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3dbe7692-54bd-495d-98b7-043e7f71febc)
 
 
 ### 8) Fill the First Name with a value that is more than 5 characters and Submit
