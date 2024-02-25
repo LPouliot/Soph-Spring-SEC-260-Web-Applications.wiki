@@ -22,8 +22,8 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3d52a003-eaef-4074-ad69-cfb09feb92d4)
 
-**Then I tried to apply the needed code**
-
+**Then I tried to apply the needed code. I used ld instead of Id**
+`THE var nameField = document.getElementBy**I**d("fname").value`
 
 
 ### `Deliverable-1: Screenshot of the alert displayed at web browser when form is submitted with a First Name that is less than 6 characters.`
