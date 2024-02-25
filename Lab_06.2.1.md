@@ -2,9 +2,15 @@
 
 ### 1) Utilize the form1.php from previous contents by adding the JavaScript verification on fname field:
 
+**Used [Lab_03.1.1](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Lab_03.1.1) to find the directory needed to find form1.php**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a9e34e2a-b7c0-471d-97d6-6ddb64c8b5ce)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/468b2b04-b5c0-4339-8033-764994f96af6)
 
 ### 2) Try to enter first name as a less than 6 character string from Kali web browser:
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bbfd765d-fd1a-421c-9483-7975959bf126)
 
 ### `Deliverable-1: Screenshot of the alert displayed at web browser when form is submitted with a First Name that is less than 6 characters.`
 
@@ -12,11 +18,13 @@
 
 ### 3) Right click on your web browser and click "Inspect"
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/dd16142e-6796-44b6-af0c-6f3279ed78ea)
 
 ### 4) Find the script from the html page part of the code:
 
-
 #### `Deliverable-2: Screenshot of the script displayed at web browser while being inspected. Like the one above.`
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0246b088-6836-45fe-ad0b-b115ba6e6596)
 
 
 ### 5) Start burp application and burp web browser
