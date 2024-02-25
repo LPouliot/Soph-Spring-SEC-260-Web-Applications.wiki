@@ -6,7 +6,8 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a9e34e2a-b7c0-471d-97d6-6ddb64c8b5ce)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/468b2b04-b5c0-4339-8033-764994f96af6)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2116b7c7-ff7e-408c-a40b-1e404ada4da5)
+
 
 ### 2) Try to enter first name as a less than 6 character string from Kali web browser:
 
