@@ -13,6 +13,19 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/bbfd765d-fd1a-421c-9483-7975959bf126)
 
+## Troubleshooting:
+### The Javascript wasn't working
+
+**First I tried just a simple test to make sure it was working**
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/effe79d9-a59c-46e1-a47b-6265d5473ca4)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3d52a003-eaef-4074-ad69-cfb09feb92d4)
+
+**Then I tried to apply the needed code**
+
+
+
 ### `Deliverable-1: Screenshot of the alert displayed at web browser when form is submitted with a First Name that is less than 6 characters.`
 
 
