@@ -103,11 +103,42 @@ Host:lastname.com
 (enter)
 ```
 
+***For lily.com***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1ebf5e31-0caf-4047-a6c0-e26f2a342876)
+
+***For pouliot.com***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/7938c2c4-c9c6-4b3b-8954-497411160502)
+
+
 ### Next, open Kali's browser and enter the hostnames - you should see your two different files.
 
 ### `Submit Screenshots of your webpages loaded and/or successful telnet sessions`
 
+***lily.com webpage***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/e7ea54c1-686b-45f8-913a-19da752276cd)
+
+***pouliot.com webpage***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/fed66f6e-8316-420f-b9af-c664908c5aa2)
+
+
 ### `Submit Screenshots of cat outputs from your successful vhost config files`
+
+***Cat of index.html for lily.com***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/aaf3d00e-9335-4588-8e2f-f64de5063fc1)
+
+
+***Cat of index.html for pouliot.com***
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/ab73f581-c023-4495-aec9-349426bfa29c)
+
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/52c2168e-b1a9-4e4a-b4ea-c1e910751daa)
+
 
 
 
