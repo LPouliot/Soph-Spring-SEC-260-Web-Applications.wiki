@@ -67,10 +67,9 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4681ad9d-6509-4319-a683-cd8db756657c)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d9d273aa-bd6c-4d57-abc8-54ba312a3c08)
-
 ### `Deliverable-3: Screenshot of burp browser displaying your name in less than 5 characters. Like the one above`
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d9d273aa-bd6c-4d57-abc8-54ba312a3c08)
 
 ## Lets add server side validation
 
