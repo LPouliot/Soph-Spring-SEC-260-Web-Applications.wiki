@@ -24,7 +24,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1f7db773-123c-4a79-8c50-d6d5fd576600)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2b9b570b-1ab8-42e3-a836-ce02fa0ed385)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/af1300fb-3ee6-450e-b91a-0e6c140cd7ec)
 
 
 ## 5) Create Apache configuration file for Virtual host.
