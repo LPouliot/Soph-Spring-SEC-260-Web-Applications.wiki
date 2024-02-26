@@ -38,7 +38,7 @@
 
 ### 4) Find the script from the html page part of the code:
 
-#### `Deliverable-2: Screenshot of the script displayed at web browser while being inspected. Like the one above.`
+### `Deliverable-2: Screenshot of the script displayed at web browser while being inspected. Like the one above.`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b176345f-d2a6-4048-88a6-d26466d4f1ff)
 
