@@ -46,8 +46,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/226495ac-a02b-4efd-a025-5f2c57d26588)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/dc12952b-c166-4bac-ae80-fd3e92ac86e6)
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/90efb191-15be-440d-967c-0d51a50b9eb8)
 
 ### 6) Restart httpd
 
@@ -56,6 +55,16 @@
 ## II. Set up Second Virtual Host
 
 ### Repeat steps 4-6, but use your First Name instead of your last name
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/8b8184c3-3f86-459d-8bb1-8950bbb35bda)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/8d9260ad-ca9f-4631-972d-4c75ab2509b7)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d7f2072e-bfdf-4ff8-90cc-a41d34ef9335)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5e4ba40f-6aed-4b03-9ed7-8509d2ea54d1)
+
+
 
 
 
