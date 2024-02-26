@@ -46,10 +46,11 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/226495ac-a02b-4efd-a025-5f2c57d26588)
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/dc12952b-c166-4bac-ae80-fd3e92ac86e6)
 
 
 ### 6) Restart httpd
+
 
 
 ## II. Set up Second Virtual Host
