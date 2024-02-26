@@ -15,11 +15,11 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0a38fa92-613e-4d53-b5b1-40a23840bf2d)
 
 ### 4) Create the root for your first Virtual Host site
-* Create directory /var/www/vhosts/your-last-name.com/html
+* Create directory /var/www/vhosts/pouliot.com/html
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4d1f0964-892d-4363-9b3b-7a1c6a44b726)
 
-* Create simple file with "Hello for your-last-name.com" as the index.html file in that directory
+* Create simple file with "Hello for pouliot.com" as the index.html file in that directory
 * * e.g.   /var/www/vhosts/washington.com/html/index.html
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1f7db773-123c-4a79-8c50-d6d5fd576600)
@@ -28,7 +28,7 @@
 
 
 ## 5) Create Apache configuration file for Virtual host.
-* Add following content into /etc/httpd/conf.d/your-last-name.com.conf file.
+* Add following content into /etc/httpd/conf.d/pouliot.com.conf file.
 * Apache will automatically load all conf files from conf.d directory.
 ```
 <VirtualHost *:80>
@@ -43,6 +43,11 @@
         </Directory>
 </VirtualHost>
 ```
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/226495ac-a02b-4efd-a025-5f2c57d26588)
+
+
+
 
 ### 6) Restart httpd
 
