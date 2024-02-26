@@ -62,6 +62,8 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/28514a58-647c-456e-9940-51380c27605d)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3def77a7-7512-4ef2-acb1-88fe4a5428fc)
+
 
 ### 10) Click Forward and observe the web page in burp browser. Should be similar to this:
 
@@ -69,9 +71,10 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4681ad9d-6509-4319-a683-cd8db756657c)
 
-### `Deliverable-3: Screenshot of burp browser displaying your name in less than 5 characters. Like the one above`
+### `Deliverable-3: Screenshot of burp browser displaying your name in `less than 5 characters`. Like the one above`
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d9d273aa-bd6c-4d57-abc8-54ba312a3c08)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cd4134c1-f9ba-4d3b-a433-8e335337f072)
+
 
 ## Lets add server side validation
 
