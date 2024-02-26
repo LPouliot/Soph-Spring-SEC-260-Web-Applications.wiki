@@ -65,6 +65,8 @@
 
 ### 10) Click Forward and observe the web page in burp browser. Should be similar to this:
 
+**Once forwarded, just go back to the form page and it should have forwarded anyway**
+
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4681ad9d-6509-4319-a683-cd8db756657c)
 
 ### `Deliverable-3: Screenshot of burp browser displaying your name in less than 5 characters. Like the one above`
@@ -75,11 +77,15 @@
 
 ### 11) Edit the form1action.php with the following content:
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6ab09974-5114-408b-bfac-9b6cd3e3d57b)
 
-### 12) Repeat steps 7 to 9 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/88b5e6aa-60ef-4324-a71d-e4fb11b17090)
+
+### 12) Repeat steps 7 to 9 but instead of more than 6 characters it is less than 6
 
 
 ### `Deliverable-4: Screenshot of burp browser displaying the new message. Should be similar to this:`
+
 
 
 
