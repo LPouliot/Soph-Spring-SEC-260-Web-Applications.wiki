@@ -44,9 +44,11 @@
 
 ### 5) Start burp application and burp web browser
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0bf0b368-f755-49d6-9c0d-af5d6722e58d)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5a6022b4-10dc-472b-8a46-af1d944e6244)
 
 ### 6) Navigate to your form
-
 
 ### 7) Once you see the form, before submitting, make sure that the Intercept is on:
 
