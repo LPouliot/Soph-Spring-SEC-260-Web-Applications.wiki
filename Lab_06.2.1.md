@@ -38,7 +38,7 @@
 
 ### 4) Find the script from the html page part of the code:
 
-### `Deliverable-2: Screenshot of the script displayed at web browser while being inspected. Like the one above.`
+### `Deliverable-2: Screenshot of the script displayed at web browser while being inspected.`
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/b176345f-d2a6-4048-88a6-d26466d4f1ff)
 
@@ -71,7 +71,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4681ad9d-6509-4319-a683-cd8db756657c)
 
-### `Deliverable-3: Screenshot of burp browser displaying your name in `less than 5 characters`. Like the one above`
+### `Deliverable-3: Screenshot of burp browser displaying your name in `less than 5 characters`.
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/cd4134c1-f9ba-4d3b-a433-8e335337f072)
 
