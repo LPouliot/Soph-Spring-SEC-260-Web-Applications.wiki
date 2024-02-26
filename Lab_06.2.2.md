@@ -51,11 +51,12 @@
 
 ### 6) Restart httpd
 
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/f755dc71-f644-40a3-a759-79359064b817)
 
 ## II. Set up Second Virtual Host
 
 ### Repeat steps 4-6, but use your First Name instead of your last name
+
 
 
 ## III. Connect to the different sites
