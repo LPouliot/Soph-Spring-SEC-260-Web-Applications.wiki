@@ -79,9 +79,10 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/6ab09974-5114-408b-bfac-9b6cd3e3d57b)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/88b5e6aa-60ef-4324-a71d-e4fb11b17090)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d2ea1ecb-8c37-473c-aae4-2bb3101247ea)
 
-### 12) Repeat steps 7 to 9 but instead of more than 6 characters it is less than 6
+
+### 12) Repeat steps 7 to 9 but less than 6 characters
 
 
 ### `Deliverable-4: Screenshot of burp browser displaying the new message. Should be similar to this:`
