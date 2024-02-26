@@ -62,10 +62,9 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d7f2072e-bfdf-4ff8-90cc-a41d34ef9335)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/5e4ba40f-6aed-4b03-9ed7-8509d2ea54d1)
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/92eda32c-33c4-48bf-b2e1-99cf026125f4)
 
-
-
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/428c4c93-2ee3-42ac-a6ce-454b4d3a9f77)
 
 
 ## III. Connect to the different sites
@@ -77,12 +76,18 @@
 ### You can do update the DNS names in the local Hosts file:
 * On Kali: Edit the /etc/hosts file
 * On Windows: C:\Windows\System32\drivers\etc\hosts
+* * Not working- so voided for now
 
 ### Add the following at the end - replace X with your server's IP address:
 ```
 192.168.x.x      first-name.com
 192.168.x.x      last-name.com
 ```
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/23d3be1e-8d98-42e8-93fe-9b2359b46d76)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a676bb55-dc8f-4567-8e38-1f2be4f78374)
+
 
 ### Save the file.
 
