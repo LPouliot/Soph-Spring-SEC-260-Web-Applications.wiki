@@ -55,16 +55,22 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/3dbe7692-54bd-495d-98b7-043e7f71febc)
 
 
-### 8) Fill the First Name with a value that is more than 5 characters and Submit
+### 8) Fill the First Name with a value that `is more than 5 characters` and Submit
 
 
 ### 9) Find the fname value section captured in Burp and change it to a string that is less than 5 characters:
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/28514a58-647c-456e-9940-51380c27605d)
+
 
 ### 10) Click Forward and observe the web page in burp browser. Should be similar to this:
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4681ad9d-6509-4319-a683-cd8db756657c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/d9d273aa-bd6c-4d57-abc8-54ba312a3c08)
 
 ### `Deliverable-3: Screenshot of burp browser displaying your name in less than 5 characters. Like the one above`
+
 
 ## Lets add server side validation
 
