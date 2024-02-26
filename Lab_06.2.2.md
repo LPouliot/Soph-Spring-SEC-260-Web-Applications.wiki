@@ -8,12 +8,24 @@
 
 ### 2) Take a note of your IP address
 
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/9c59a7c8-44b8-4d7a-aa70-08c55bd3f252)
+
 ### 3) Create vhosts webroot (/var/www/vhosts) (as directory)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/0a38fa92-613e-4d53-b5b1-40a23840bf2d)
 
 ### 4) Create the root for your first Virtual Host site
 * Create directory /var/www/vhosts/your-last-name.com/html
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/4d1f0964-892d-4363-9b3b-7a1c6a44b726)
+
 * Create simple file with "Hello for your-last-name.com" as the index.html file in that directory
 * * e.g.   /var/www/vhosts/washington.com/html/index.html
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/1f7db773-123c-4a79-8c50-d6d5fd576600)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/2b9b570b-1ab8-42e3-a836-ce02fa0ed385)
+
 
 ## 5) Create Apache configuration file for Virtual host.
 * Add following content into /etc/httpd/conf.d/your-last-name.com.conf file.
