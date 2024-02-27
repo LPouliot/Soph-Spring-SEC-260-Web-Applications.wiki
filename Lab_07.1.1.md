@@ -1,10 +1,12 @@
 # Basic Apache Hardening
 
-## Basic Apache Hardening Steps:
+### Basic Apache Hardening Steps:
 
-## Bring up a clean Apache Base VM
+### Bring up a clean Apache Base VM
 
-## `I. Remove Server Version Banner`
+*** 
+
+# `I. Remove Server Version Banner`
 
 ### Show Version of Apache with Google Chrome
 
@@ -43,7 +45,9 @@ ServerSignature Off
 
 ### `Take Screenshot`
 
-## `II. Disable directory browser listing`
+***
+
+# `II. Disable directory browser listing`
 
 ### Disable directory listing in a browser so the visitor doesn’t see wall the file and folders you have under root or subdirectory. Let’s test what it looks like with default settings.
 
@@ -94,8 +98,9 @@ Options None
 
 ### You should still be able to see your files
 
+***
 
-## `III. Disable Trace HTTP Request`
+# `III. Disable Trace HTTP Request`
 
 ### By default, the Trace method is enabled in Apache web server. The TRACE method will echo back whatever is in the Request.  It was originally used to troubleshoot to make sure the server was receiving properly formatted headers from the client
 
