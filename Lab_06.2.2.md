@@ -140,6 +140,15 @@ Host:lastname.com
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/52c2168e-b1a9-4e4a-b4ea-c1e910751daa)
 
 
+***
+
+# Since I did this lab before the first one, I need to fix vhosts to work with my personal website since there have been some issues with the ports. The instructions below shows what to do.
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/a971f5a5-7e65-44c9-af2f-b1bc9414a508)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/939ecf43-2cfd-4086-a971-e0fcca630950)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/7d44ae9d-b356-4e70-be4b-d8e3f6d24d0a)
 
 
 
