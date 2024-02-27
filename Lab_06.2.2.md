@@ -31,7 +31,7 @@
 * Add following content into /etc/httpd/conf.d/pouliot.com.conf file.
 * Apache will automatically load all conf files from conf.d directory.
 ```
-<VirtualHost *:80>
+<VirtualHost *:80>  (now it's 8008 or 8009) 
         DocumentRoot "/var/www/vhosts/your-last-name.com/html"
         ServerName lastname.com
         ServerAlias www.lastname.com
@@ -47,6 +47,8 @@
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/226495ac-a02b-4efd-a025-5f2c57d26588)
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/90efb191-15be-440d-967c-0d51a50b9eb8)
+
+## The port has changed look at the new instructions at the bottom
 
 ### 6) Restart httpd
 
@@ -66,6 +68,7 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/assets/113251856/428c4c93-2ee3-42ac-a6ce-454b4d3a9f77)
 
+## The port has changed look at the new instructions at the bottom
 
 ## III. Connect to the different sites
 
