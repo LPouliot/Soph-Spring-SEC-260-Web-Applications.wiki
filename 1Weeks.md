@@ -124,7 +124,7 @@
 
 ## Week 7.1 
 
-> [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_06)
+> [Class Notes]()
 >
 > [Lab-1]()
 >
