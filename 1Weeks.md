@@ -122,7 +122,7 @@
 
 ***
 
-## Week 7.1 
+## Week 7.1 Hardening
 
 > [Class Notes](https://github.com/LPouliot/Sophomore-Spring-SEC-260-01-Web-Applications/wiki/Class-Notes_07)
 >
