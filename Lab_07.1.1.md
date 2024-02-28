@@ -131,7 +131,12 @@ Options None
 </Directory>
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/73ff1575-c961-430d-8eff-ab4812daac6d)
+
 * **Restart Apache**
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/2711c1c5-3636-4b09-b8b4-0a8e76579d81)
+
 
 ## Verification:
 
@@ -141,9 +146,17 @@ Options None
 
 ### Take Screenshot of your Forbidden Message
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/2abce657-1323-4418-9882-ce90d2e405fc)
+
 ### Now go to http://your-server_IP/test/hi or http://your-server_IP/test/hello
 
 ### You should still be able to see your files
+* Specify .HTML 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5f8a9d90-788c-4a1b-a687-a19ff647831e)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff76d64a-432d-4379-9b69-71f23b35d290)
+
 
 ***
 
@@ -181,6 +194,8 @@ Connection closed by foreign host.
 ```
 
 ### As you can see above, the TRACE request responded to the query and echoes back the request (start line and headers).
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7c8b3f77-71c4-420b-a3ae-9b23c66059c9)
 
 ### Try sending it some different requests - as long as the general format is correct, it should work regardless of what you type.
 
