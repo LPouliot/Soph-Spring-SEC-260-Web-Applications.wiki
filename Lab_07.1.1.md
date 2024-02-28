@@ -221,6 +221,9 @@ Meaningless: NonSense <script>bar</script>
 
 ### `Submit screenshot of a TRACE with script tags in it`
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/cb24b4e8-e3bb-4d58-b634-b3c355f7b166)
+
+
 ## Disable Trace
 
 * **Go to $Web_Server/conf directory**
@@ -231,7 +234,12 @@ Meaningless: NonSense <script>bar</script>
  TraceEnable off
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/68cc4d4c-6ab1-4bf7-94d0-40e619e9e8e6)
+
+
 * **Restart apache**
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ddbdea84-f249-4177-90ca-42dfd38054cf)
 
 ## Verification:
 
@@ -262,3 +270,5 @@ Connection closed by foreign host.
 ### As you can see above, the TRACE request has blocked request with a HTTP 405 Method Not Allowed. 
 
 ### `Submit screenshot of 405 Response`
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1ffe247b-b201-468c-82c8-e233dd8b05c8)
