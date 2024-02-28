@@ -86,24 +86,39 @@ ServerSignature Off
 
 ***The hi.html***
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/6e253b11-c20a-46c3-a2cc-dcba04be1793)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/00063c86-6217-4d85-b545-175241574491)
 
 
 ***The hello.html***
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7f96935a-8a06-4088-a155-0c052d84a9a0)
+
+**Tree**
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/37a1478e-80db-4ec5-ab83-4238cb5d4754)
 
 
 ### Now, let’s try to access Apache by going to http://ip_address/test
 
 ### As you can see, it reveals the file/folders which you may not want to expose.
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff491af8-e4b0-4dd7-b827-e1c61dd03e1c)
+
 ### Open up the hello and hi files to read the message
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5a6f248a-c959-4c96-9588-32fa5ce257da)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5c52b790-7ae6-462f-8ad7-784f9dd54e15)
+
 ### `Take screenshot of Directory Listing`
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/03aa7a19-620c-41b9-8d66-f28ebae8519b)
+
 
 ## Restrict Directory Browsing
 
 * **Go to $Web_Server/conf directory**
+* * vi /etc/httpd/conf/httpd.conf
 
 * **Open httpd.conf using vi**
 
