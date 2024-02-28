@@ -84,12 +84,12 @@ ServerSignature Off
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/29bbcecb-a88b-4cac-ad14-ac667c27c662)
 
-***The hi.html**
+***The hi.html***
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/6e253b11-c20a-46c3-a2cc-dcba04be1793)
 
 
-***The hello.html**
+***The hello.html***
 
 
 
