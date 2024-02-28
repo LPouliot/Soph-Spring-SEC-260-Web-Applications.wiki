@@ -20,7 +20,13 @@
 
 * **In the Response Header - you should see the Apache Version**
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/08b5d0dc-d98b-4ef2-96b3-b197411c007e)
+
 * **Document for submission the version you are running**
+* * Apache/2.4.37 (rocky) OpenSSL/1.1.1k
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/fa255dfa-8444-410a-9f1f-ca3f6373ba06)
+
  
 ### Exposing the version of your Apache server means you are helping hackers with the reconnaissance process. The default configuration will expose Apache Version and OS type as shown below.
 
