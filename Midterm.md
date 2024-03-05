@@ -85,6 +85,31 @@ _Used lab 4 for this section_
 ***
 ***
 
+## `Challenge 3 - Configure Apache for HTTPS`
+
+_Used lab 5 for this section_
+
+## 1) Using the private key you created and the signed .crt file, configure Apache to use HTTPS
+* Files need to be in the correct folders
+* The proper configuration files need to be updated
+* Firewall?
+* Restart httpd when needed
+
+## `Submit screenshot of a browser showing successful https connection to your server (don't forget to include the URL part of your web browser for me to see the correct server IP address)`
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/9b434658-4b74-4594-abd7-971639480fd7)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/04a89320-3ae7-476e-bbbb-d0ecf7b1e400)
 
 
+***
+***
+
+## `Challenge 4 - Only allow HTTPS to your server`
+
+### 1) Configure your server to only accept HTTPS connections
+* There are a few ways to do this, so do a little research
+
+
+## `Submit a short description of what you did and screenshot proof`
 
