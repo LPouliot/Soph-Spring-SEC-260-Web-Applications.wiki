@@ -124,9 +124,9 @@ vi httpd.conf
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/be229cf4-484c-4b74-b8b0-ebaf2c95ea6f)
 
 
-### From there, have it only listening to port 80, which is a secure port used for sending and receiving unencrypted web pages.
+### From there, have it only listening to port 443, which is a secure port used for HTTPS.
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/8e52abb2-77cb-485a-9840-67d4a656a502)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/56594f69-662e-4ae5-a25a-5e0fc2609082)
 
 ### After refreshing the httpd service, the website should still be up and working with https
 
