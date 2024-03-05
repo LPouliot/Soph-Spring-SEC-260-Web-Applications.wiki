@@ -138,5 +138,3 @@ vi httpd.conf
 
 ### After refreshing the firewall, the website should still be up and working with https
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b09a2868-a53f-4e79-8c86-9ca0b8cf11ad)
-
