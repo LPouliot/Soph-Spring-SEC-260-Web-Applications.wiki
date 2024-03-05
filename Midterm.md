@@ -113,3 +113,22 @@ _Used lab 5 for this section_
 
 ## `Submit a short description of what you did and screenshot proof`
 
+### At first I was was using an entire step-by-step instruction for [Use Certbot to Enable HTTPS with Apache on CentOS 7](https://www.linode.com/docs/guides/enabling-https-using-certbot-with-apache-on-centos-7/), as cerbot enables HTTPs. But after a few failed attempts of trying to download certbot, I decided to go a more simple route and change ports Rocky was listening to. 
+
+```
+cd /etc/httpd/conf
+
+vi httpd.conf
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/be229cf4-484c-4b74-b8b0-ebaf2c95ea6f)
+
+
+### From there, have it only listening to port 80, which is a secure port used for sending and receiving unencrypted web pages.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/8e52abb2-77cb-485a-9840-67d4a656a502)
+
+### After refreshing the httpd service, the website should still be up and working with https
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b09a2868-a53f-4e79-8c86-9ca0b8cf11ad)
+
