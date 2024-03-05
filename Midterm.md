@@ -128,7 +128,15 @@ vi httpd.conf
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/56594f69-662e-4ae5-a25a-5e0fc2609082)
 
-### After refreshing the httpd service, the website should still be up and working with https
+### Make sure that 443 is in the  firewall, if not, include it and refresh the service 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/39c6509f-cb43-4e18-80c1-0b8c9bf56944)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a2efc446-38f6-4bbd-89de-c88a906ad055)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/97d5d552-6971-49c5-acfb-a198d1eed448)
+
+### After refreshing the firewall, the website should still be up and working with https
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b09a2868-a53f-4e79-8c86-9ca0b8cf11ad)
 
