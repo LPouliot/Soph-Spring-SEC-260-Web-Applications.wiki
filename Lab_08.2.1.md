@@ -23,7 +23,7 @@
 * \w \d \s = a word (letter), digit, or whitespace
 * Black means a space 
 * 1A = 1 followed by an A (Can probably go with other numbers too)
-* - = a range ([E-S])
+* _-_ = a range ([E-S])
 * \D = Match any non digit 
 *  
 
