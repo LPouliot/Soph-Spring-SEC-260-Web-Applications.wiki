@@ -140,7 +140,7 @@
 
 ## Week 8.2 Mod_Security-1
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_08)
 >
 > [Lab-1]()
 
