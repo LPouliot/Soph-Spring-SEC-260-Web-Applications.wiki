@@ -132,8 +132,17 @@
 
 ***
 
-## Week 8 Midterm!
+## Week 8.1 Midterm!
 
 > [Assesment]()
+
+***
+
+## Week 8.2 Mod_Security-1
+
+> [Class Notes]()
+>
+> [Lab-1]()
+
 
 ***
