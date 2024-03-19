@@ -5,15 +5,25 @@
 Mod Security is an open-source Web Application Firewall that integrates with Apache. It comes as a module which has to be compiled and installed. In order to provide protection to generic web applications, the Core Rules use the following techniques:
 
 * HTTP Protection – detects violations of the HTTP protocol and a locally defined usage policy
+
 * Real-time Blacklist Lookups – utilizes 3rd Party IP Reputation
+
 * Web-based Malware Detection – identifies malicious web content by check against the Google Safe Browsing API.
+
 * HTTP Denial of Service Protections – defends against HTTP Flooding and Slow HTTP DoS Attacks.
+
 * Common Web Attacks Protection – detects common web application attacks
+
 * Automation Detection – Detects bots, crawlers, scanners and other recognizable malicious activity
+
 * Integration with AV Scanning for File Uploads – detects malicious files uploaded through the web application.
+
 * Tracking Sensitive Data – Tracks Credit Card usage and blocks leakages.
+
 * Trojan Protection – Detects access to Trojans horses.
-* Identification of Application Defects – alerts on application misconfigurations.
+
+* Identification of Application Defects – alerts on application misconfiguration.
+
 * Error Detection and Hiding – Disguises error messages sent by the server.
 
 ***
@@ -87,6 +97,11 @@ security2_module (shared)
 
 
 Now restart the Apache and verify whether the Mod_security module is loaded on restart in the Apache logs.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/2ce3c748-a06a-43ad-80d4-1607065b81ce)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/35ab45ff-c72f-447c-b411-03a7695fec49)
+
 * Might need "tail -n 15" etc, if the log you are looking for did not make it to last 10.
 
 * From the logs, you can identify the ModSecurity version loaded and other details.
@@ -105,6 +120,7 @@ Mon Apr 18 06:24:35.170359 2016] [suexec:notice] [pid 2819] AH01232: suEXEC mech
 [Mon Apr 18 06:24:35.501101 2016] [mpm_prefork:notice] [pid 2819] AH00163: Apache/2.4
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/abec0480-4c79-48e1-a378-2361482a431f)
 
 
 ## `Reviewing Configuration and Log Files`
@@ -112,12 +128,16 @@ Mon Apr 18 06:24:35.170359 2016] [suexec:notice] [pid 2819] AH01232: suEXEC mech
 The ModSecurity configuration file contains the include path for the rules which we can add for customization and also identify the log file path for further analysis.
 
 Inspect /etc/httpd/conf.d/mod_security.conf and look for the following and then verify that the activated_rules folder was created:
+* vi into the config file
 
 ```
 # ModSecurity Core Rules Set configuration
 IncludeOptional modsecurity.d/*.conf
 IncludeOptional modsecurity.d/activated_rules/*.conf
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/067f36d9-031e-44cd-a931-d36c46d14c04)
+
 
 ```
 [root@server1 modsecurity.d]# pwd
@@ -130,3 +150,37 @@ drwxr-xr-x 2 root root 4096 Jun 10 2014 activated_rules
 As above, the rules will be loaded from the activated_rules folder
 
 And we can also verify that the log file was created at /var/log/httpd/modsec_audit.log
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7f149eba-7426-4389-a7bf-5967cc618798)
+
+
+## `Core Ruleset Configuration`
+
+We can get the custom rule sets from the official repo. These rule sets are automatically symlinked to the activated rules and are made effective on install by default.
+
+```
+root@server1 conf.d]# yum -y install mod_security_crs 
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ef731906-4032-4799-a72f-12cf8bce2f78)
+
+Review the directory /etc/httpd/modsecurity.d/activated_rules to make sure that the rules were loaded.
+
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/e113a708-e3fe-4918-b996-4b9ea443da22)
+
+
+**Do not forget to restart Apache web server**
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a0204096-42ad-4b75-bc60-02e91895db4f)
+
+
+## `Submission`
+
+Screenshot of a 'ls' of /etc/httpd/modscurity.d/activated_rules showing that the rules were installed.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/09303730-fd2b-46ce-9bfb-64bc4b4d8862)
+
+Screenshot showing that the  /var/log/httpd/modsec_audit.log was created 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/24aff4c2-4033-4f55-aa0c-d27caf2ec74b)
