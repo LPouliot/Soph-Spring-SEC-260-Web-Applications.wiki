@@ -26,14 +26,20 @@ Launch Rocky VM
 
 Create an index.html file in /var/www/html if one does not already exist (any html page would do. You can simply print Hello World)
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/9123ae02-e8fe-4739-aa4a-1793001ea5a6)
+
 
 To compare with later results, try the following simulated URLs attacks (read: not real) to your server from a browser and record what happens (for instance: server does not take any action and displays the page, server does not display the page etc.):
+* 
 
 ```
 http://server-IP/?../../boot
 
 http://server_ip??<script>XSS Attack</script>
 ```
+
+
+
 
 **Disable the Apache "Testing 123" sample page**
 
