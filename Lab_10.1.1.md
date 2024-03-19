@@ -35,3 +35,8 @@ http://server-IP/?../../boot
 http://server_ip??<script>XSS Attack</script>
 ```
 
+**Disable the Apache "Testing 123" sample page**
+
+It is good practice to disable sample web pages on web servers.  The Apache sample page is loaded by the welcome.conf file.  To disable:
+* Rename /etc/httpd/conf.d/welcome.conf to something that does not end in "conf" so that Apache does not load it.
+* You can name it to anything else. If creativity is not peaking right now, you can rename it to /etc/httpd/conf.d/backUpOfWelcome
