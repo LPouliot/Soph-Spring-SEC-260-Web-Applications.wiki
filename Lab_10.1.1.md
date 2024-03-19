@@ -81,6 +81,10 @@ Check for the configuration file generated with the default set of rules. The co
 security2_module (shared)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f19200ea-8cb7-458e-afa5-7bcfea5ebcce)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a55392af-a0ae-436f-b79d-d961dcf411c9)
+
 
 Now restart the Apache and verify whether the Mod_security module is loaded on restart in the Apache logs.
 * Might need "tail -n 15" etc, if the log you are looking for did not make it to last 10.
@@ -100,6 +104,8 @@ Mon Apr 18 06:24:35.170359 2016] [suexec:notice] [pid 2819] AH01232: suEXEC mech
 [Mon Apr 18 06:24:35.452305 2016] [lbmethod_heartbeat:notice] [pid 2819] AH02282: No slotmem from mod_heartmonitor
 [Mon Apr 18 06:24:35.501101 2016] [mpm_prefork:notice] [pid 2819] AH00163: Apache/2.4
 ```
+
+
 
 ## `Reviewing Configuration and Log Files`
 
