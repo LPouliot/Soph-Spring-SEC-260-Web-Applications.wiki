@@ -142,7 +142,7 @@
 
 > [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_08)
 >
-> [Lab-1]()
+> [Lab-1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_08.2.1)
 
 
 ***
