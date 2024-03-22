@@ -31,7 +31,7 @@ http://server-ip/?../../boot
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/14c4760c-c4c1-4004-bcbb-06be8debb450)
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b6edc9e8-bb3f-4f09-bd81-4b8be5fc1afc)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5033b618-3a2b-4550-8537-a181d52ef912)
 
 
 ## `Telnet web client:`
