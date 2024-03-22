@@ -172,5 +172,5 @@ The default page count is 2
 
 ### Submit a screenshot of the 403 message from Google Chrome Developer Mode (F12)
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/82eff8a8-8b4f-4fcb-a574-7bf746852507)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b421dfcd-4816-447e-94c8-b6581c8e38dc)
 
