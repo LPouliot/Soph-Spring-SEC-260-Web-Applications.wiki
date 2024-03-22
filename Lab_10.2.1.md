@@ -37,9 +37,18 @@ http://server-ip/?../../boot
 ## `Telnet web client:`
 
 As we have done the last few weeks, use telnet to the web server and attempt to load the page.
+* Had to reinstall telnet again
 
 use <script> in the GET page request parameter.
 
+```
+telnet localhost 80
+GET /?<script>foo</script> HTTP/1.1
+Host: tothemoon
+Meaning: Non <script>bar</script>
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/0e459273-f42a-4103-9f44-5a1bfeaa2ca2)
 
 
 ## `Submission`
