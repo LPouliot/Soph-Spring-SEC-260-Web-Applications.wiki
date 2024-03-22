@@ -165,5 +165,5 @@
 >
 > [Lab-1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_10.2.1)
 >
-> [Lab-2]()
+> [Lab-2](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_10.2.2)
 
