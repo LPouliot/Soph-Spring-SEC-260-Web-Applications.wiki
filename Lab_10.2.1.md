@@ -16,7 +16,7 @@ As you can see Mod Security blocks this request as it contains <script> tag whic
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c3bfbda0-2cd0-442c-90f2-9e37ec555530)
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/3c0a3050-a78f-49b9-92a4-dcab14857aea)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/6455ccb4-bb61-421d-a507-ff016037bad4)
 
 ## **Directory Traversal Attack:**
 
