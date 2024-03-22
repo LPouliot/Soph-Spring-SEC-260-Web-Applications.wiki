@@ -174,3 +174,11 @@ The default page count is 2
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b421dfcd-4816-447e-94c8-b6581c8e38dc)
 
+
+## `Submit:`
+
+Screenshot of the 403 responses
+
+A screenshot of your mod_evasive.conf file
+
+Evidence ( Chrome Developer ) showing that your IP was blocked
