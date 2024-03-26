@@ -174,7 +174,7 @@
 
 > [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_11)
 >
-> [Lab-1]()
+> [Lab-1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_11.1.1)
 >
 > [Lab-2](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_11.1.2)
 >
