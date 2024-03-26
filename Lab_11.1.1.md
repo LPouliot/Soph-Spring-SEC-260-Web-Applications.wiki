@@ -47,6 +47,7 @@ In PHP, system() function will run system commands within the ( ) e.g.
 Create a PHP file and see if you can execute "cat /etc/passwd" through your php file. Remember - you can't send "spaces" through a URL, so need to use %encoding
 * Try other commands
 * Used [Lab 03.1.1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_03.1.1) For help!
+* The whoami in the PHP is the VARIABLE not the command shown in the Kali screenshot, I named my variable one of the commands used 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4da8ec6a-55f6-4934-90f9-9f6c2e974b43)
 
