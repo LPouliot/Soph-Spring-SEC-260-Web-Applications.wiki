@@ -68,19 +68,13 @@ Create a web shell that only has the letters GET in the script
 
 HINTS:
 * Collect both the php function (e.g. system) and the system command (e.g. /etc/passwd) as two different GET parameters. In other words. The function name 'system' will be passed as a parameter.
-* Use "&" to join multiple GET parameters  (http://www.test.com/test.php?firstname=cyber&lastname=duck)
+* Use "&" to join multiple GET parameters EX: http://www.test.com/test.php?firstname=cyber&lastname=duck
 * You are expected to do a bit of research for this.
 
  
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5ff0a562-9b6c-4503-a402-473fd3335569)
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/320dfd86-11d1-4781-90be-2e5c84c06de6)
-
-
-
-
-
-
 
 
 ## `Deliverable-2 Create a web shell that only has the letters GET in the script.`
