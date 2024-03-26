@@ -172,7 +172,7 @@
 
 ## Week 11.1 PHP Shell
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_11)
 >
 > [Lab-1]()
 >
