@@ -134,7 +134,7 @@
 
 ## Week 8.1 Midterm!
 
-> [Assesment]()
+> [Assesment](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Midterm)
 
 ***
 
