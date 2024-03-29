@@ -54,7 +54,15 @@ Examples:
 
 * A user accessing something can have the application generate something like this:  `https://example.com/user/111`. The 111 is a direct reference to the user's record in the database, (often represented by a private key). If someone changes the number from 111 to 112, then they can gain access to another user's information. This application is vulnerable to Insecure Direct Object Reference as the application didn't properly check if the user had permission to view this 112 user data. 
 
-* 
+* Sometimes it doesn't have to be in the URL, but it can show up in the POST body as well.
+
+```
+<form action="/update_profile" method="post">
+  <!-- Other fields for updating name, email, etc. -->
+  <input type="hidden" name="user_id" value="12345">
+  <button type="submit">Update Profile</button>
+</form>
+```
 
 
 
