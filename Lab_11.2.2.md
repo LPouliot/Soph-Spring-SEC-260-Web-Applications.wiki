@@ -9,6 +9,13 @@
 
 Summarize the differences between 2017 and 2021 TOP 10
 * What has changed in ranking?
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7f97525a-3265-400b-88ff-c5036f3aeb84)
+
+A03:2017-Sensitive Data Exposure ->  A02:2021-Cryptographic Failures
+
+
+
 * What has been consolidated and why?
 * What has been removed?
 
