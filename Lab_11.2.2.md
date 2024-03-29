@@ -37,5 +37,6 @@ A08:2017-Insecure Deserialization -> A08:2021-Software and Data Integrity Failur
 
 
 
-There are 3 new entries in 2021.  For each:
-* Write a paragraph in your own words describing the vulnerability. Site sources used.
+## There are 3 new entries in 2021.  For each:
+
+### Write a paragraph in your own words describing the vulnerability. Site sources used.
