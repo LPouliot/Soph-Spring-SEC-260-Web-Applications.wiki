@@ -25,13 +25,15 @@ A010:2017-Security Logging and Monitoring Failures -> A09:2021-Security Logging 
 
 * What has been consolidated and why?
 
-A04:2017-XML External Entities (XXE)
+A04:2017-XML External Entities (XXE) -> A05:2021-Security Misconfiguration
 
-A07:2017-Cross-Site Scripting(XSS)
+A07:2017-Cross-Site Scripting(XSS) -> A03:2021-Injection
 
-A08:2017-Insecure Deserialization 
+A08:2017-Insecure Deserialization -> A08:2021-Software and Data Integrity Failures
 
 * What has been removed?
+
+
 
 There are 3 new entries in 2021.  For each:
 * Write a paragraph in your own words describing the vulnerability. Site sources used.
