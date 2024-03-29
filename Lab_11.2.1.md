@@ -28,6 +28,6 @@ Partners: Hanne & Savannah
 
 ### Submission:
 
-Slides containing your findings on questions 1-4, including a Title page with team member names, and a references slide
-As you complete this presentation, think of this as a prep for a conference talk you're about to deliver
-Everyone submits slides in Canvas
+* Slides containing your findings on questions 1-4, including a Title page with team member names, and a references slide
+* As you complete this presentation, think of this as a prep for a conference talk you're about to deliver
+* Everyone submits slides in Canvas
