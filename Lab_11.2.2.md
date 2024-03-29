@@ -14,9 +14,23 @@ Summarize the differences between 2017 and 2021 TOP 10
 
 A03:2017-Sensitive Data Exposure ->  A02:2021-Cryptographic Failures
 
+A05:2017-Broken Access Control -> A01:2021-Broken Access Control 
+
+A06:2017-Security Misconfiguration -> A05:2021-Security Misconfiguration
+
+A09:2017-Vulnerable and Outdated Components -> A06:2021-Vulnerable and Outdated Components
+
+A010:2017-Security Logging and Monitoring Failures -> A09:2021-Security Logging and Monitoring Failures
 
 
 * What has been consolidated and why?
+
+A04:2017-XML External Entities (XXE)
+
+A07:2017-Cross-Site Scripting(XSS)
+
+A08:2017-Insecure Deserialization 
+
 * What has been removed?
 
 There are 3 new entries in 2021.  For each:
