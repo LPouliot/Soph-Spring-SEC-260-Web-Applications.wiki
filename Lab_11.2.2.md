@@ -35,6 +35,9 @@ A08:2017-Insecure Deserialization -> A08:2021-Software and Data Integrity Failur
 
 ### What has been removed?
 
+A01:2017-Injection -> A03:2021-Injection 
+
+A02:2017-Broken Authentication -> A07:2021-Identification and Authentication Failures
 
 
 ## There are 3 new entries in 2021.  For each:
