@@ -23,7 +23,7 @@ A09:2017-Vulnerable and Outdated Components -> A06:2021-Vulnerable and Outdated 
 
 A010:2017-Security Logging and Monitoring Failures -> A09:2021-Security Logging and Monitoring Failures
 
-NEW ONES
+**NEW ONES**
 
 A04:2021-Insecure Design
 
