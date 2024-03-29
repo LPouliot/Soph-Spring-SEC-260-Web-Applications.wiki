@@ -179,3 +179,15 @@
 > [Lab-2](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_11.1.2)
 >
 > [Study Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Quiz-Two-Study-Guide)
+
+***
+
+## Week 11.2 OWASP Introduction
+
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_11)
+>
+> [Lab-1]()
+>
+> [Lab-2]()
+>
+> [Study Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Quiz-Two-Study-Guide)
