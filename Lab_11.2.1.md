@@ -64,11 +64,15 @@ Examples:
 </form>
 ```
 
+### Prevention
 
+* Implement access control checks for each object that users try to access through Web frameworks, which are software framework that is designed to support the development of web applications. 
+
+* Use complex identifiers as a defense-in-depth measure along with avoiding exposing identifiers in URLs and POST bodies. Instead, verify the authenticated user from the session information and verify the user's permission every time an access attempt is made 
 
 ### References:
 
-[Testing for Insecure Direct Object References](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References#:~:text=Insecure%20Direct%20Object%20References%20(IDOR,example%20database%20records%20or%20files.)
+[Testing for Insecure Direct Object References](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References#:~:text=Insecure%20Direct%20Object%20References%20(IDOR,example%20database%20records%20or%20files)
 
 [Insecure Direct Object Reference Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html#introduction)
 
