@@ -26,7 +26,7 @@ Group 2 - Broken Authentication and Session Management
 
 Group 3 - Cross-Site Scripting
 
-Group 4 - Insecure Direct Object Reference
+### `Group 4 - Insecure Direct Object Reference`
 
 Group 5 - Missing Function-Level Access Control
 
