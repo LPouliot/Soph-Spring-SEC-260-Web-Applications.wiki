@@ -22,6 +22,8 @@ FYI: Similar to [Lightning TalksLinks to an external site.](https://en.wikipedia
 
 ### `Group 4 - Insecure Direct Object Reference`
 
+Partners: Hanne & Savannah 
+
 ***
 
 ### Submission:
