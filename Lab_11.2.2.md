@@ -23,6 +23,14 @@ A09:2017-Vulnerable and Outdated Components -> A06:2021-Vulnerable and Outdated 
 
 A010:2017-Security Logging and Monitoring Failures -> A09:2021-Security Logging and Monitoring Failures
 
+NEW ONES
+
+A04:2021-Insecure Design
+
+A08:2021-Software and Data Integrity Failures
+
+A10:2021-Server-Side Request Forgery
+
 
 ### **What has been consolidated and why?**
 
