@@ -64,7 +64,7 @@ Partners: Hanne & Savannah
 </form>
 ```
 
-### Prevention
+**Prevention**
 
 * Implement access control checks for each object that users try to access through Web frameworks, which are software framework that is designed to support the development of web applications. 
 
