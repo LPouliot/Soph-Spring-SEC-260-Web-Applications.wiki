@@ -36,21 +36,21 @@ Partners: Hanne & Savannah
 
 ### Notes:
 
-IDOR - Insecure Direct Object References 
+**IDOR - Insecure Direct Object References** 
 
-Summary:
+**Summary:**
 
 * Insecure Direct Object References (IDOR) occur when an application provides direct access to objects based on user-supplied input. As a result of this vulnerability attackers can bypass authorization and access resources in the system directly, for example database records or files. 
 
 * Allows attackers to bypass authorization and access resources directly by modifying the value of a parameter used to directly point to an object. The application takes user supposed input and uses it to retrieve an object without preforming authorization checks.
 
-Test Objectives:
+**Test Objectives:**
 
 * Identify points where object references may occur.
 * Assess the access control measures and if they’re vulnerable to IDOR.
 
 
-Examples:
+**Examples:**
 
 * A user accessing something can have the application generate something like this:  `https://example.com/user/111`. The 111 is a direct reference to the user's record in the database, (often represented by a private key). If someone changes the number from 111 to 112, then they can gain access to another user's information. This application is vulnerable to Insecure Direct Object Reference as the application didn't properly check if the user had permission to view this 112 user data. 
 
