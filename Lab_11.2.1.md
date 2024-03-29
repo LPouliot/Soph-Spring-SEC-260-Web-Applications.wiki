@@ -20,19 +20,7 @@ FYI: Similar to [Lightning TalksLinks to an external site.](https://en.wikipedia
 
 ***
 
-Group 1 - Injection
-
-Group 2 - Broken Authentication and Session Management
-
-Group 3 - Cross-Site Scripting
-
 ### `Group 4 - Insecure Direct Object Reference`
-
-Group 5 - Missing Function-Level Access Control
-
-Group 6 - Cross-Site Request Forgery
-
-Group 7 - Unvalidated Redirects and Forwards
 
 ***
 
