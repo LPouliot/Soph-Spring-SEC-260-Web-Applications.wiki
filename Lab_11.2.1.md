@@ -31,3 +31,37 @@ Partners: Hanne & Savannah
 * Slides containing your findings on questions 1-4, including a Title page with team member names, and a references slide
 * As you complete this presentation, think of this as a prep for a conference talk you're about to deliver
 * Everyone submits slides in Canvas
+
+***
+
+### Notes:
+
+IDOR - Insecure Direct Object References 
+
+Summary:
+
+* Insecure Direct Object References (IDOR) occur when an application provides direct access to objects based on user-supplied input. As a result of this vulnerability attackers can bypass authorization and access resources in the system directly, for example database records or files. 
+
+* Allows attackers to bypass authorization and access resources directly by modifying the value of a parameter used to directly point to an object. The application takes user supposed input and uses it to retrieve an object without preforming authorization checks.
+
+Test Objectives:
+
+* Identify points where object references may occur.
+* Assess the access control measures and if they’re vulnerable to IDOR.
+
+
+Examples:
+
+* A user accessing something can have the application generate something like this:  `https://example.com/user/111`. The 111 is a direct reference to the user's record in the database, (often represented by a private key). If someone changes the number from 111 to 112, then they can gain access to another user's information. This application is vulnerable to Insecure Direct Object Reference as the application didn't properly check if the user had permission to view this 112 user data. 
+
+* 
+
+
+
+### References:
+
+[Testing for Insecure Direct Object References](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References#:~:text=Insecure%20Direct%20Object%20References%20(IDOR,example%20database%20records%20or%20files.)
+
+[Insecure Direct Object Reference Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html#introduction)
+
+
