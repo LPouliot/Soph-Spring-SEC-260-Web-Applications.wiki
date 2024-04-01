@@ -108,6 +108,22 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 -- | -- | -- | -- | -- | -- | -- | -- | --
 10 | 16.67% | 2.05% | 6.94 | 7.94 | 75.04% | 45.35% | 47,972 | 1,152
 
+**Overview**
+* This new category focuses on assumptions with software updates, critical data, and CI/CD pipelines without verifying integrity. Just a reminder, integrity is part of the CIA triad and protects data from deletion or modification from any unauthorized user. This failure is a key issue in Common Vulnerability and Exposures/Common Vulnerability Scoring System (CVE/CVSS) data. CWEs include CWE-829: Inclusion of Functionality from Untrusted Control Sphere, CWE-494: Download of Code Without Integrity Check, and CWE-502: Deserialization of Untrusted Data.
+
+**Description**
+* These failures start due to code and infrastructure that do not protect against integrity violations. An application that relies on anything from untrusted sources, such as plugins or libraries, is an example of a software and data integrity failure. For an insecure CI/CD pipeline, this can cause unauthorized access, malicious code, or even a system compromise. Auto-update functionalities are being applied to applications, this means items can be downloaded without integrity verifications and attackers can have their own malicious updates distributed through all installations. 
+
+**How to prevent**
+* Use digital signatures or similar mechanisms to verify the software or data is from the expected source and has not been altered.
+* Ensure libraries and dependencies, such as npm or Maven, are consuming trusted repositories. If you have a higher risk profile, consider hosting an internal known-good repository that's vetted.
+* Ensure that a software supply chain security tool, such as OWASP Dependency Check or OWASP CycloneDX, is used to verify that components do not contain known vulnerabilities
+* Ensure that there is a review process for code and configuration changes to minimize the chance that malicious code or configuration could be introduced into your software pipeline.
+* Ensure that your CI/CD pipeline has proper segregation, configuration, and access control to ensure the integrity of the code flowing through the build and deploy processes.
+* Ensure that unsigned or unencrypted serialized data is not sent to untrusted clients without some form of integrity check or digital signature to detect tampering or replay of the serialized data
+
+**Example of Attack**
+* 
 
 
 
