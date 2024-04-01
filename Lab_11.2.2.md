@@ -55,9 +55,10 @@ A08:2017-Insecure Deserialization -> A08:2021-Software and Data Integrity Failur
 * I couldn't see anything that has been removed but some sections have been moved down 
 
 A01:2017-Injection -> A03:2021-Injection 
+* This was brought down because, "94% of the applications were tested for some form of injection with a max incidence rate of 19%, an average incidence rate of 3.37%" This is the second most common occurrence in applications, but the last two are found more frequently. 
 
 A02:2017-Broken Authentication -> A07:2021-Identification and Authentication Failures
-
+* Identification and Authentication Failures were brought down due to the increased standardized of frameworks, which makes it easier to avoid these types of failures. 
 
 ## There are 3 new entries in 2021. For each:
 
