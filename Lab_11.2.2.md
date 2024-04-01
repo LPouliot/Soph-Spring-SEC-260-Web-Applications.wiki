@@ -14,40 +14,51 @@
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7f97525a-3265-400b-88ff-c5036f3aeb84)
 
 A03:2017-Sensitive Data Exposure ->  A02:2021-Cryptographic Failures
+* The name was changed to Cryptographic Failures as it focuses on failures related to cryptography instead of Sensitive Data Exposure, which is more of a broad idea rather than a root cause. 
 
 A05:2017-Broken Access Control -> A01:2021-Broken Access Control 
+* This has been moved to the number one spot as it is the most serious web application security risk. As the data states, "...on average, 3.81% of applications tested had one or more Common Weakness Enumerations (CWEs) with more than 318k occurrences of CWEs in this risk category" 
 
 A06:2017-Security Misconfiguration -> A05:2021-Security Misconfiguration
+* This was moved up one as 90% of applications were tested for a form of misconfiguration with, "...average incidence rate of 4.5%, and over 208k occurrences of CWEs." Now that there has been more highly configurable software this category had to move up. 
 
 A09:2017-Vulnerable and Outdated Components -> A06:2021-Vulnerable and Outdated Components
+* This made quite a jump to 6th place as it is seen as the #2 Top 10 community survey and had enough data to make it to the Top 10 data analysis. It also moved up due to the difficulty of testing and accessing risks with older content. 
 
 A010:2017-Security Logging and Monitoring Failures -> A09:2021-Security Logging and Monitoring Failures
+* This section has been expanded to include more types of failures and is challenging to test for, along with the difficulty of being represented in CVE/CVSS data. This is why it has moved up to a higher ranking. 
 
 **NEW ONES**
 
 A04:2021-Insecure Design
+* This is one of the new categories for 2021 with a focus on risks with design flaws. The focus on threat modeling, secure design patterns and principles, and reference architectures are needed in order to advance security. 
 
 A08:2021-Software and Data Integrity Failures
+* This new section focuses on making assumptions related to software updates, any data, and CI/CD pipelines without integrity. 
 
 A10:2021-Server-Side Request Forgery
-
+* This was added from the Top 10 community survey into this category because it represents the situation where security members are stating that it is important, although it's not illustrated in the data at the current time. 
 
 ### **What has been consolidated and why?**
 
 A04:2017-XML External Entities (XXE) -> A05:2021-Security Misconfiguration
+* External Entities (XXE) have been morphed into this risk category as it matches the idea of a vulnerability being able to interfere with an application's processing and grabbing sensitive data, which is a misconfiguration on the security's end as they didn't prepare for this type of attack. 
 
 A07:2017-Cross-Site Scripting(XSS) -> A03:2021-Injection
+* Cross-site scripting (XSS) was moved to Injection as it is a small section in the broad category of Injection, so having it join a broader category with other similar types of attacks is better than separating. 
 
 A08:2017-Insecure Deserialization -> A08:2021-Software and Data Integrity Failures
+* Insecure Deserialization is now a part of this larger category due to the shared similarity when it comes to software not being verified correctly or not including integrity. 
 
 
 ### **What has been removed?**
+* I couldn't see anything that has been removed but some sections have been moved down 
 
 A01:2017-Injection -> A03:2021-Injection 
 
 A02:2017-Broken Authentication -> A07:2021-Identification and Authentication Failures
 
 
-## There are 3 new entries in 2021.  For each:
+## There are 3 new entries in 2021. For each:
 
 ### Write a paragraph in your own words describing the vulnerability. Site sources used.
