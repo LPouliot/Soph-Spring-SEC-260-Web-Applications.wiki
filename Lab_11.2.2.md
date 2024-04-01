@@ -60,7 +60,7 @@
 **A02:2017-Broken Authentication -> A07:2021-Identification and Authentication Failures**
 * Identification and Authentication Failures were brought down due to the increased standardization of frameworks, which makes it easier to avoid these types of failures. 
 
-# `There are 3 new entries in 2021. For each:`
+# There are 3 new entries in 2021. For each:
 
 ## Write a paragraph in your own words describing the vulnerability. Site sources used.
 * I already mentioned a little about the three new entries, but there will be more of an analysis here. 
