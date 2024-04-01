@@ -65,7 +65,8 @@
 ### Write a paragraph in your own words describing the vulnerability. Site sources used.
 * I already mentioned a little about the three new entries, but there will be more of an analysis here. 
 
-**A04:2021-Insecure Design** https://owasp.org/Top10/A04_2021-Insecure_Design/ 
+**A04:2021-Insecure Design** 
+* [Link to Website](https://owasp.org/Top10/A04_2021-Insecure_Design/)
 
 CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | Avg Weighted Impact | Max Coverage | Avg Coverage | Total Occurrences | Total CVEs
 -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -79,15 +80,20 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 
 
 
-**A08:2021-Software and Data Integrity Failures** https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/
+**A08:2021-Software and Data Integrity Failures** 
+* [Link to Website](https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/)
+
+CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | Avg Weighted Impact | Max Coverage | Avg Coverage | Total Occurrences | Total CVEs
+-- | -- | -- | -- | -- | -- | -- | -- | --
+10 | 16.67% | 2.05% | 6.94 | 7.94 | 75.04% | 45.35% | 47,972 | 1,152
 
 
 
 
+**A10:2021-Server-Side Request Forgery** 
+* [Link to Website](https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/)
 
-
-
-
-**A10:2021-Server-Side Request Forgery** https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
-
+CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | Avg Weighted Impact | Max Coverage | Avg Coverage | Total Occurrences | Total CVEs
+-- | -- | -- | -- | -- | -- | -- | -- | --
+1 | 2.72% | 2.72% | 8.28 | 6.72 | 67.72% | 67.72% | 9,503 | 385
 
