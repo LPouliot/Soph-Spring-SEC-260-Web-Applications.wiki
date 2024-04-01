@@ -60,12 +60,12 @@
 **A02:2017-Broken Authentication -> A07:2021-Identification and Authentication Failures**
 * Identification and Authentication Failures were brought down due to the increased standardization of frameworks, which makes it easier to avoid these types of failures. 
 
-## There are 3 new entries in 2021. For each:
+# `There are 3 new entries in 2021. For each:`
 
-### Write a paragraph in your own words describing the vulnerability. Site sources used.
+## Write a paragraph in your own words describing the vulnerability. Site sources used.
 * I already mentioned a little about the three new entries, but there will be more of an analysis here. 
 
-**A04:2021-Insecure Design** 
+### **A04:2021-Insecure Design** 
 * [Link to Website](https://owasp.org/Top10/A04_2021-Insecure_Design/)
 
 CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | Avg Weighted Impact | Max Coverage | Avg Coverage | Total Occurrences | Total CVEs
@@ -80,7 +80,7 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 
 
 
-**A08:2021-Software and Data Integrity Failures** 
+### **A08:2021-Software and Data Integrity Failures** 
 * [Link to Website](https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/)
 
 CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | Avg Weighted Impact | Max Coverage | Avg Coverage | Total Occurrences | Total CVEs
@@ -90,7 +90,7 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 
 
 
-**A10:2021-Server-Side Request Forgery** 
+### **A10:2021-Server-Side Request Forgery** 
 * [Link to Website](https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/)
 
 CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | Avg Weighted Impact | Max Coverage | Avg Coverage | Total Occurrences | Total CVEs
