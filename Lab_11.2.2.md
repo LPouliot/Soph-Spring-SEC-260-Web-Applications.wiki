@@ -5,11 +5,11 @@
 
 ***
 
-## Please review the Release Notes and provide the following:
+# Please review the Release Notes and provide the following:
 
-## Summarize the differences between 2017 and 2021 TOP 10
+# Summarize the differences between 2017 and 2021 TOP 10
 
-### **What has changed in ranking?**
+## **What has changed in ranking?**
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7f97525a-3265-400b-88ff-c5036f3aeb84)
 
@@ -39,7 +39,7 @@
 **A10:2021-Server-Side Request Forgery**
 * This was added from the Top 10 community survey into this category because it represents the situation where security members are stating that it is important, although it's not illustrated in the data at the current time. 
 
-### **What has been consolidated and why?**
+## **What has been consolidated and why?**
 
 **A04:2017-XML External Entities (XXE) -> A05:2021-Security Misconfiguration**
 * External Entities (XXE) have been morphed into this risk category as it matches the idea of a vulnerability being able to interfere with an application's processing and grabbing sensitive data, which is a misconfiguration on the security's end as they didn't prepare for this type of attack. 
@@ -51,7 +51,7 @@
 * Insecure Deserialization is now a part of this larger category due to the shared similarity when it comes to software not being verified correctly or not including integrity. 
 
 
-### **What has been removed?**
+## **What has been removed?**
 * I couldn't see anything that has been removed but some sections have been moved down 
 
 **A01:2017-Injection -> A03:2021-Injection**
