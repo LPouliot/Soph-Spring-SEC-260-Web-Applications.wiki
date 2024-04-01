@@ -72,12 +72,33 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 -- | -- | -- | -- | -- | -- | -- | -- | --
 40 | 24.19% | 3.00% | 6.46 | 6.78 | 77.25% | 42.51% | 262,407 | 2,691
 
+**Overview**
+* This section focuses on the risks related to design and architectural flaws along with threat modeling, secure design patterns, and reference architectures. The Notable Common Information, or CWE-256 includes, Unprotected Storage of Credentials, CWE-501: Trust Boundary Violation, and CWE-522: Insufficiently Protected Credentials. 
 
+**Description**
+* They represent everything that falls under the category “missing or ineffective control design.” When it comes to the difference between a secure and insecure design, a secure one can still have implementation defects that could be exploited but an insecure design cannot be fixed by a perfect implementation. This is because security controls were never created to defend against any attacks. The lack of business risk profiling in the software or system can also lead to a lack of development and failure to know what security design is needed. 
 
+**How to Prevent**
+* Establish and use a secure development lifecycle with AppSec professionals to help evaluate and design security and privacy-related controls
+* Establish and use a library of secure design patterns or paved road ready to use components
+* Use threat modeling for critical authentication, access control, business logic, and key flows
+* Integrate security language and controls into user stories
+* Integrate plausibility checks at each tier of your application (from frontend to backend)
+* Write unit and integration tests to validate that all critical flows are resistant to the threat model. Compile use-cases and misuse-cases for each tier of your application.
+* Segregate tier layers on the system and network layers depending on the exposure and protection needs
+* Segregate tenants robustly by design throughout all tiers
+* Limit resource consumption by user or service
 
+**Example of Attack**
+* A restaurant owns a website that allows discounts on food items depending on how many attendees before requiring a deposit. A malicious attacker can test if they can book multiple seats at once to cause tons of loss of income
 
-
-
+**References**
+* [OWASP Cheat Sheet: Secure Design Principles](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Product_Design_Cheat_Sheet.html)
+* [OWASP SAMM: Design:Security Architecture](https://owaspsamm.org/model/design/security-architecture/)
+* [OWASP SAMM: Design:Threat Assessment](https://owaspsamm.org/model/design/threat-assessment/)
+* [NIST – Guidelines on Minimum Standards for Developer Verification of Software](https://www.nist.gov/publications/guidelines-minimum-standards-developer-verification-software)
+* [The Threat Modeling Manifesto](https://threatmodelingmanifesto.org/)
+* [Awesome Threat Modeling](https://github.com/hysnsec/awesome-threat-modelling)
 
 
 ### **A08:2021-Software and Data Integrity Failures** 
