@@ -16,7 +16,7 @@
 **A03:2017-Sensitive Data Exposure ->  A02:2021-Cryptographic Failures**
 * The name was changed to Cryptographic Failures as it focuses on failures related to cryptography instead of Sensitive Data Exposure, which is more of a broad idea rather than a root cause. 
 
-**A05:2017-Broken Access Control -> A01:2021-Broken Access Control **
+**A05:2017-Broken Access Control -> A01:2021-Broken Access Control**
 * This has been moved to the number one spot as it is the most serious web application security risk. As the data states, "...on average, 3.81% of applications tested had one or more Common Weakness Enumerations (CWEs) with more than 318k occurrences of CWEs in this risk category" 
 
 **A06:2017-Security Misconfiguration -> A05:2021-Security Misconfiguration**
