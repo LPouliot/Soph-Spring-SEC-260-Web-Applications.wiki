@@ -48,8 +48,10 @@ Results
 ### `Submit:`
 
 1. Screenshots of successful completion of Levels 1 and 2
+* Already completed at above
 
 2. Brief explanation of Reflective XSS and how it works in your own words
+* 
 
 3. Brief explanation of Stored XSS and how it works in your own words
 
