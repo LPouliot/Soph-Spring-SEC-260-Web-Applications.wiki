@@ -194,7 +194,7 @@
 
 ## Week 12.1 JavaScript Info and XSS
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_12)
 >
 > [Lab-1]()
 >
