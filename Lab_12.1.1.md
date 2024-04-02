@@ -4,9 +4,19 @@ The website [https://xss-game.appspot.com/](https://xss-game.appspot.com/) has s
 
 To start to get familiar with simple XSS methods, do the first 2 levels of the game.
 
-**Level 1 covers Reflective XSS**
+### **Level 1 covers Reflective XSS**
 
-**Level 2 covers Stored XSS**
+Mission Objective
+* Inject a script to pop up a JavaScript alert() in the frame below.
+
+* Once you show the alert you will be able to advance to the next level.
+
+* https://xss-game.appspot.com/level1/frame?query=<script>alert(1)</script> 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5bc811e2-7ff3-41e7-8bb7-56571f767c65)
+
+
+### **Level 2 covers Stored XSS**
 
 Follow the hints and see if you can trigger the "pop-up"
 
