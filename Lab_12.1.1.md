@@ -73,7 +73,7 @@ Review this snippet of source code for the Level 3 Site:
 
 ```
 
-Look at how the <img src> tag is built - where does num come from?  Can you figure out how to use the <img src=no_file onerror='alert("VulnerableToXSS")'> test?
+Look at how the <img src> tag is built - where does num come from?  Can you figure out how to use the `<img src=no_file onerror='alert("VulnerableToXSS")'>` test?
 
 Hint- pay attention to the single quotes in the img src tag.
 
