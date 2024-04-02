@@ -37,7 +37,7 @@ Mission Objective
 
 Results 
 
-* <img src=“NoFile.gif” onerror=alert(‘Alert(2)’)>
+* `<img src=“NoFile.gif” onerror=alert(‘Alert(2)’)>`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7a96ef58-91f9-4667-8297-f149ab354ca2)
 
