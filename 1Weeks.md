@@ -191,3 +191,13 @@
 > [Lab-2](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_11.2.2)
 >
 > [Study Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Quiz-Two-Study-Guide)
+
+## Week 12.1 JavaScript Info and XSS
+
+> [Class Notes]()
+>
+> [Lab-1]()
+>
+> [Study Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Quiz-Two-Study-Guide)
+
+***
