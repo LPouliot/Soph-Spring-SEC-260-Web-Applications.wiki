@@ -196,7 +196,7 @@
 
 > [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_12)
 >
-> [Lab-1]()
+> [Lab-1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_12.1.1)
 >
 > [Study Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Quiz-Two-Study-Guide)
 
