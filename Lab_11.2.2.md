@@ -101,6 +101,7 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 * [Awesome Threat Modeling](https://github.com/hysnsec/awesome-threat-modelling)
 
 
+
 ### **A08:2021-Software and Data Integrity Failures** 
 * [Link to Website](https://owasp.org/Top10/A08_2021-Software_and_Data_Integrity_Failures/)
 
@@ -123,7 +124,15 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 * Ensure that unsigned or unencrypted serialized data is not sent to untrusted clients without some form of integrity check or digital signature to detect tampering or replay of the serialized data
 
 **Example of Attack**
-* 
+* Many home appliances like routers do not verify updates with signed firmware. The growing threat of unsigned firmware from attackers is expected to get worse. There is no mechanism to remediate other than to fix in a newer version and to wait for older ones to eventually die out. 
+
+**References**
+* [OWASP Cheat Sheet: Infrastructure as Code](https://cheatsheetseries.owasp.org/cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.html)
+* [OWASP Cheat Sheet: Deserialization](https://www.owasp.org/index.php/Deserialization_Cheat_Sheet)
+* [SAFECode Software Integrity Controls](https://safecode.org/publication/SAFECode_Software_Integrity_Controls0610.pdf)
+* [A 'Worst Nightmare' Cyberattack: The Untold Story Of The SolarWinds Hack](https://www.npr.org/2021/04/16/985439655/a-worst-nightmare-cyberattack-the-untold-story-of-the-solarwinds-hack)
+* [CodeCov Bash Uploader Compromise](https://about.codecov.io/security-update)
+* [Securing DevOps by Julien Vehent](https://www.manning.com/books/securing-devops)
 
 
 
@@ -134,3 +143,32 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 -- | -- | -- | -- | -- | -- | -- | -- | --
 1 | 2.72% | 2.72% | 8.28 | 6.72 | 67.72% | 67.72% | 9,503 | 385
 
+**Overview**
+*Luckily Server-Side Request Forgery (SSRF) shows a low incidence rate with above-average testing along with Exploit and impact potential ratings, which is why it is ranked 10th on the scale. Since there will be more single or cluster types of Common Weakness Enumerations (CWEs), the idea is to change into a larger category in a larger edition. 
+
+**Description**
+* These SSRF flaws occur when a web application grabs a remote resource without validating the user-supplied URL. This lets an attacker persuade the application to send a request to and unknown or unexpected destination. This can still happen even if there is a protected firewall, VPN, or ACL (Network access control list). Modern applications can give users URLs so it has become a pretty common occurrence. The severity of SSRF is also becoming higher due to cloud services and the complexity of architectures. 
+
+**How to prevent**
+* There are two ways, from the network layer (layer 3) or the application layer (layer 7). 
+
+* From the Network Layer
+* * Segment remote resource access functionality in separate networks to reduce the impact of SSRF
+* * Enforce “deny by default” firewall policies or network access control rules to block all but essential intranet traffic.
+
+* From the Application Layer
+* * Sanitize and validate all client-supplied input data
+* * Enforce the URL schema, port, and destination with a positive allow list
+* * Do not send raw responses to clients
+* * Disable HTTP redirections
+* * Be aware of the URL consistency to avoid attacks such as DNS rebinding and “time of check, time of use” (TOCTOU) race conditions
+
+**Example of Attack**
+* An example could be a sensitive data exposure, where an attacker can access local files or internal services to gain data. Some examples include file:///etc/passwd and http://localhost:28017/.
+
+**References**
+* [OWASP - Server-Side Request Forgery Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html)
+* [PortSwigger - Server-side request forgery (SSRF)](https://portswigger.net/web-security/ssrf)
+* [Acunetix - What is Server-Side Request Forgery (SSRF)?](https://www.acunetix.com/blog/articles/server-side-request-forgery-vulnerability/)
+* [SSRF bible](https://cheatsheetseries.owasp.org/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf)
+* [A New Era of SSRF - Exploiting URL Parser in Trending Programming Languages!](https://www.blackhat.com/docs/us-17/thursday/us-17-Tsai-A-New-Era-Of-SSRF-Exploiting-URL-Parser-In-Trending-Programming-Languages.pdf)
