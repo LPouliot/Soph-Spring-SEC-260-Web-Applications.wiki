@@ -144,7 +144,7 @@ CWEs Mapped | Max Incidence Rate | Avg Incidence Rate | Avg Weighted Exploit | A
 1 | 2.72% | 2.72% | 8.28 | 6.72 | 67.72% | 67.72% | 9,503 | 385
 
 **Overview**
-*Luckily Server-Side Request Forgery (SSRF) shows a low incidence rate with above-average testing along with Exploit and impact potential ratings, which is why it is ranked 10th on the scale. Since there will be more single or cluster types of Common Weakness Enumerations (CWEs), the idea is to change into a larger category in a larger edition. 
+* Luckily Server-Side Request Forgery (SSRF) shows a low incidence rate with above-average testing along with Exploit and impact potential ratings, which is why it is ranked 10th on the scale. Since there will be more single or cluster types of Common Weakness Enumerations (CWEs), the idea is to change into a larger category in a larger edition. 
 
 **Description**
 * These SSRF flaws occur when a web application grabs a remote resource without validating the user-supplied URL. This lets an attacker persuade the application to send a request to and unknown or unexpected destination. This can still happen even if there is a protected firewall, VPN, or ACL (Network access control list). Modern applications can give users URLs so it has become a pretty common occurrence. The severity of SSRF is also becoming higher due to cloud services and the complexity of architectures. 
