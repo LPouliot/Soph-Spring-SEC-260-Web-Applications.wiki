@@ -51,11 +51,14 @@ Results
 * Already completed at above
 
 2. Brief explanation of Reflective XSS and how it works in your own words
-* 
+* Reflective XSS is a type of cross-site scripting attack that utilizes a script that is injected into trusted websites. This sets up a trap for any unexpected users who click on the link that is set up to attack the website they are visiting. This type of attack can be found in user-created sections like forums or comment sections. XXS will allow harmful data to be inserted into a routine transaction, like a web request in the shape of a form. These type of attacks can also lure a user into a HTTP request when clicking on the malicious link through email or a webpage that seems safe. 
+
+* [Resource](https://www.veracode.com/security/reflected-xss#:~:text=Reflected%20XSS%20is%20a%20kind,the%20website%20they%20are%20visiting.)
 
 3. Brief explanation of Stored XSS and how it works in your own words
+* Instead of attacking the web server, this type of SXX attack goes for the user's browser by injecting and storing malicious code into web applications and servers. The application finds this request safe processes the user's input and stores it into the database. From there, each time content is displayed to other users, the malicious code is executed in their browsers. This then allows the attackers to preform actions in a user's session and steal data or other sensitive information. This is the most dangerous type of cross-site scripting as users don't have to click on a link or do anything for this malicious code to be run. 
 
-
+* [Resource](https://brightsec.com/blog/stored-xss/#:~:text=XSS%20is%20an%20attack%20technique,code%20on%20the%20application%20server.)
 
 ***
 
