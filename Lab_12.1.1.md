@@ -16,6 +16,8 @@ Mission Objective
 
 * Once you show the alert you will be able to advance to the next level.
 
+Results
+
 * https://xss-game.appspot.com/level1/frame?query=<script>alert(1)</script> 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5bc811e2-7ff3-41e7-8bb7-56571f767c65)
@@ -23,7 +25,25 @@ Mission Objective
 
 ### **Level 2 covers Stored XSS**
 
-Follow the hints and see if you can trigger the "pop-up"
+Mission Description
+* Web applications often keep user data in server-side and, increasingly, client-side databases and later display it to users. No matter where such user-controlled data comes from, it should be handled carefully.
+
+* This level shows how easily XSS bugs can be introduced in complex apps.
+
+Mission Objective
+* Inject a script to pop up an alert() in the context of the application.
+
+* Note: the application saves your posts so if you sneak in code to execute the alert, this level will be solved every time you reload it.
+
+Results 
+
+* <img src=“NoFile.gif” onerror=alert(‘Alert(2)’)>
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7a96ef58-91f9-4667-8297-f149ab354ca2)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/05dadb86-d9b8-42f3-a392-e2dd71225035)
+
+
 
 ### `Submit:`
 
