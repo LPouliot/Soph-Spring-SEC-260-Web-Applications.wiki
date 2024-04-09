@@ -69,6 +69,12 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
   * There are multiple failures in sanitizing the HTML. Snippet 1 worked because onmouseover was inadvertently omitted from the list of disallowed attributes in [sanitize.py](https://google-gruyere.appspot.com/code/?sanitize.py). Snippets 2 and 3 work because browsers tend to be forgiving with HTML syntax and the handling of both start and end tags is buggy.
 
 * Stored XSS via HTML Attribute
+  * You can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile.
+  * Head over to the profile to mess with Profile Color
+  * The color is rendered as style='color:color' when looking at inspect elements
+  * 
+
+
 
 The hints and documentation on the Codelab site will help you with your testing.
 
