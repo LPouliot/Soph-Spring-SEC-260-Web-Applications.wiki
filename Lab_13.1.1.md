@@ -12,6 +12,16 @@ If stuck on characters, there are plenty of ASCII tables & HTML URL Encoding Ref
 
 ***
 
+## Start Gruyere
+
+Your Gruyere instance id is 452433792141375179080755835968487115970.
+
+WARNING: Gruyere is not secure.
+
+Do not upload any personal or private data.
+
+***
+
 ## Challenge 1 - XSS
 
 On the right side of the Codelab page, you will find links to challenges.  To further understand XSS techniques, complete the following 3 challenges:
