@@ -50,6 +50,17 @@ Gruyere includes a number of special features and technologies which add attack 
 * Template language: Gruyere Template Language(GTL) is a new language that makes writing web pages easy as the templates connect directly to the database. Documentation for GTL can be found in [gruyere/gtl.py](https://google-gruyere.appspot.com/code/?gtl.py).
 * AJAX: Gruyere uses AJAX to implement refresh on the home and snippets page. You should ignore the AJAX parts of Gruyere except for the challenges that specifically tell you to focus on AJAX.
 
+
+## Using Gruyere
+
+To familiarize yourself with the features of Gruyere, complete the following tasks:
+
+* View another user's snippets by following the "All snippets" link on the main page. Also check out what they have their Homepage set to.
+* Sign up for an account for yourself to use when hacking. Do not use the same password for your Gruyere account as you use for any real service.
+* Fill in your account's profile, including a private snippet and an icon that will be displayed by your name.
+* Create a snippet (via "New Snippet") containing your favorite joke.
+* Upload a file (via "Upload") to your account.
+
 ***
 
 ## Challenge 1 - XSS
