@@ -71,7 +71,7 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
 * Stored XSS via HTML Attribute
   * You can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile.
   * Head over to the profile to mess with Profile Color
-  * The color is rendered as style='color:color' when looking at inspect elements
+  * The color is rendered as style='color:color' when looking at inspect elements, can insert and HTML attribute that executes a script 
   * 
 
 
@@ -87,7 +87,7 @@ In a stored XSS attack, the attacker stores the attack in the application (e.g.,
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a4cacbc5-3753-4e89-ba56-290babc378fc)
 
 
-### **Submit:**
+## **Submit:**
 * Screenshot showing successful exploitation for each of the 3 XSS exploits
 
 Reflected XSS
@@ -112,7 +112,7 @@ Stored XSS va HTML Atrribute
 
 Find a way to trick someone into deleting one of their Snippets
 
-### **Submit:**
+## **Submit:**
 * Screenshot demonstrating the CSRF exploit
 
 * Brief description of how CSRF and XSS can be used together
@@ -124,7 +124,7 @@ Find a way to trick someone into deleting one of their Snippets
 
 See if you can read the contents of the  "secret.txt" file on the Gruyere server using a path traversal attack. Hint: you will likely need to use percent encoding to specify the path in the browser
 
-### **Submit:**
+## **Submit:**
 * Screenshot of the secret.txt file contents
 
 * What was the URL you used to access the file?
@@ -138,7 +138,7 @@ Follow the challenge hints and see if you are able to overwrite the existing sec
 
 Hint: After you replace the secret.txt file - try and load it from a different browser session as there seems to be some session issues that will keep the old file loading even if you clear the cache.
 
-### **Submit:**
+## **Submit:**
 * Screenshot of the new secret.txt file contents being served by the Gruyere app
 
 * Briefly describe how an attacker could use this file replacement vulnerability to compromise a web server
