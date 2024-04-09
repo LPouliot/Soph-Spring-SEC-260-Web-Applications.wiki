@@ -38,6 +38,13 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
 
 The hints and documentation on the Codelab site will help you with your testing.
 
+## Notes
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/bba11f2d-f0af-4b95-b0a4-7871601e0db9)
+
+
+
+
 ### **Submit:**
 * Screenshot showing successful exploitation for each of the 3 XSS exploits
 
