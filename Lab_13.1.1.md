@@ -14,7 +14,7 @@ If stuck on characters, there are plenty of ASCII tables & HTML URL Encoding Ref
 
 ## Start Gruyere
 
-Your Gruyere instance id is 452433792141375179080755835968487115970.
+Your Gruyere instance ID is 452433792141375179080755835968487115970.
 
 WARNING: Gruyere is not secure.
 
