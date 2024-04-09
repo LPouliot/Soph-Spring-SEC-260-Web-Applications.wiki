@@ -20,9 +20,35 @@ WARNING: Gruyere is not secure.
 
 Do not upload any personal or private data.
 
-Never Used User: Guinea
+***
 
-Never Used Pass: 123Piggy
+## Notes
+
+To access Gruyere, go to https://google-gruyere.appspot.com/start. AppEngine will start a new instance of Gruyere for you, assign it a unique id and redirect you to https://google-gruyere.appspot.com/123/ (where 123 is your unique id).
+
+Each instance of Gruyere is "sandboxed" from the other instances so your instance won't be affected by anyone else using Gruyere. You'll need to use your unique id instead of 123 in all the examples.
+
+The Gruyere source code is available online so that you can use it for white-box hacking. You can browse the source code at https://google-gruyere.appspot.com/code/ or download all the files from https://google-gruyere.appspot.com/gruyere-code.zip. 
+
+## About the Code
+
+Gruyere is small and compact. Here is a quick rundown of the application code:
+* [gruyere.py](https://google-gruyere.appspot.com/code/?gruyere.py) is the main Gruyere web server
+* [data.py](https://google-gruyere.appspot.com/code/?data.py) stores the default data in the database. There is an administrator account and two default users.
+* [gtl.py](https://google-gruyere.appspot.com/code/?gtl.py) is the Gruyere template language
+* [sanitize.py](https://google-gruyere.appspot.com/code/?sanitize.py) is the Gruyere module used for sanitizing HTML to protect the application from security holes.
+* [resources/...](https://google-gruyere.appspot.com/code/) holds all template files, images, CSS, etc.
+
+## Features and Technologies
+
+Gruyere includes a number of special features and technologies which add attack surface. We'll highlight them here so you'll be aware of them as you try to attack it. Each of these introduces new vulnerabilities.
+
+* HTML in Snippets: Users can include a limited subset of HTML in their snippets.
+* File upload: Users can upload files to the server, e.g., to include pictures in their snippets.
+* Web administration: System administrators can manage the system using a web interface.
+* New accounts: Users can create their own accounts.
+* Template language: Gruyere Template Language(GTL) is a new language that makes writing web pages easy as the templates connect directly to the database. Documentation for GTL can be found in [gruyere/gtl.py](https://google-gruyere.appspot.com/code/?gtl.py).
+* AJAX: Gruyere uses AJAX to implement refresh on the home and snippets page. You should ignore the AJAX parts of Gruyere except for the challenges that specifically tell you to focus on AJAX.
 
 ***
 
@@ -39,8 +65,6 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
 The hints and documentation on the Codelab site will help you with your testing.
 
 ## Notes
-
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/bba11f2d-f0af-4b95-b0a4-7871601e0db9)
 
 
 
