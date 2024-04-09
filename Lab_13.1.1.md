@@ -58,8 +58,11 @@ To familiarize yourself with the features of Gruyere, complete the following tas
 On the right side of the Codelab page, you will find links to challenges.  To further understand XSS techniques, complete the following 3 challenges:
 
 * Reflected XSS
+  * `https://google-gruyere.appspot.com/452433792141375179080755835968487115970/%3Cscript%3Ealert(1)%3C/script%3E`
+  * 
 
 * Stored XSS
+* 
 
 * Stored XSS via HTML Attribute
 
@@ -76,6 +79,12 @@ In a stored XSS attack, the attacker stores the attack in the application (e.g.,
 
 ### **Submit:**
 * Screenshot showing successful exploitation for each of the 3 XSS exploits
+
+Reflected XSS
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/64c24c1e-7e0f-4930-bcaf-c5a1e686bc21)
+
+
 
 * Brief description of how each of the XSS exploits works
 
