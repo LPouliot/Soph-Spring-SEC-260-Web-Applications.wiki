@@ -201,3 +201,17 @@
 > [Study Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Quiz-Two-Study-Guide)
 
 ***
+
+## Week 12.2 Quiz!
+
+> ### [Second Quiz!]
+
+***
+
+## Week 13.1 
+
+> [Class Notes]()
+>
+> [Lab-1]()
+
+***
