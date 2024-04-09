@@ -208,10 +208,14 @@
 
 ***
 
-## Week 13.1 
+## Week 13.1  XSS (cont.) XSRF and Path Traversal
 
-> [Class Notes]()
->
 > [Lab-1]()
+
+***
+
+## Week 13.1  No Class
+
+> ### [No Class]
 
 ***
