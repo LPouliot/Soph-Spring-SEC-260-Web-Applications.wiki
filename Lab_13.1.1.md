@@ -12,16 +12,6 @@ If stuck on characters, there are plenty of ASCII tables & HTML URL Encoding Ref
 
 ***
 
-## Start Gruyere
-
-Your Gruyere instance ID is 452433792141375179080755835968487115970.
-
-WARNING: Gruyere is not secure.
-
-Do not upload any personal or private data.
-
-***
-
 ## Notes
 
 To access Gruyere, go to https://google-gruyere.appspot.com/start. AppEngine will start a new instance of Gruyere for you, assign it a unique id and redirect you to https://google-gruyere.appspot.com/123/ (where 123 is your unique id).
@@ -77,7 +67,11 @@ The hints and documentation on the Codelab site will help you with your testing.
 
 ## Notes
 
+In a **reflected XSS attack**, the attack is in the request itself (frequently the URL) and the vulnerability occurs when the server inserts the attack in the response verbatim or incorrectly escaped or sanitized. The victim triggers the attack by browsing to a malicious URL created by the attacker.
 
+In a stored XSS attack, the attacker stores the attack in the application (e.g., in a snippet) and the victim triggers the attack by browsing to a page on the server that renders the attack, by not properly escaping or sanitizing the stored data.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a4cacbc5-3753-4e89-ba56-290babc378fc)
 
 
 ### **Submit:**
