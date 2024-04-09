@@ -28,3 +28,40 @@ The hints and documentation on the Codelab site will help you with your testing.
 * Screenshot showing successful exploitation for each of the 3 XSS exploits
 
 * Brief description of how each of the XSS exploits works
+
+***
+
+## Challenge 2 - XSRF
+
+Find a way to trick someone into deleting one of their Snippets
+
+### **Submit:**
+* Screenshot demonstrating the CSRF exploit
+
+* Brief description of how CSRF and XSS can be used together
+
+
+***
+
+## Challenge 3 - Information Disclosure by Path Traversal
+
+See if you can read the contents of the  "secret.txt" file on the Gruyere server using a path traversal attack. Hint: you will likely need to use percent encoding to specify the path in the browser
+
+### **Submit:**
+* Screenshot of the secret.txt file contents
+
+* What was the URL you used to access the file?
+
+
+***
+
+## Challenge 4 - Data Tampering by Path Traversal
+
+Follow the challenge hints and see if you are able to overwrite the existing secret.txt file with a new one that you created.
+
+Hint: After you replace the secret.txt file - try and load it from a different browser session as there seems to be some session issues that will keep the old file loading even if you clear the cache.
+
+### **Submit:**
+* Screenshot of the new secret.txt file contents being served by the Gruyere app
+
+* Briefly describe how an attacker could use this file replacement vulnerability to compromise a web server
