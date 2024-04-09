@@ -20,6 +20,10 @@ WARNING: Gruyere is not secure.
 
 Do not upload any personal or private data.
 
+Never Used User: Guinea
+
+Never Used Pass: 123Piggy
+
 ***
 
 ## Challenge 1 - XSS
