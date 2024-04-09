@@ -72,8 +72,9 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
   * You can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile.
   * Head over to the profile to mess with Profile Color
   * The color is rendered as style='color:color' when looking at inspect elements, can insert and HTML attribute that executes a script 
+  * `yellow' onload='alert(2)' onmouseover='alert(Alert3)`
+  * You may need to move the mouse over the snippet to trigger the attack. This attack works because the first quote ends the style attribute and the second quote starts the onload attribute.
   * 
-
 
 
 The hints and documentation on the Codelab site will help you with your testing.
@@ -101,6 +102,8 @@ Stored XSS
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/39986e0d-e4e5-4c86-8f82-ef45e31c6f99)
 
 Stored XSS va HTML Atrribute
+
+
 
 
 
