@@ -96,6 +96,8 @@ Reflected XSS
 
 Stored XSS
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/0c9c7e6f-007b-472b-863a-813f23abb7d9)
+
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/39986e0d-e4e5-4c86-8f82-ef45e31c6f99)
 
 Stored XSS va HTML Atrribute
