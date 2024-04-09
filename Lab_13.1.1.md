@@ -58,11 +58,15 @@ To familiarize yourself with the features of Gruyere, complete the following tas
 On the right side of the Codelab page, you will find links to challenges.  To further understand XSS techniques, complete the following 3 challenges:
 
 * Reflected XSS
+  * What we want is a URL that when clicked on will execute a script
   * `https://google-gruyere.appspot.com/452433792141375179080755835968487115970/%3Cscript%3Ealert(1)%3C/script%3E`
-  * 
 
 * Stored XSS
-* 
+  * What we want to do is put a script in a place where Gruyere will serve it back to another user. What we want to do is put a script in a place where Gruyere will serve it back to another user.
+  * Created a user (with a user and pass that I will never use) to get the profile settings
+  * Create a new snipit using the command `<img src=“NoFile.gif” onerror=alert(‘Alert(2)’)>` and submit it, which will prompt the error
+  * Some other scripts would be: `<a onmouseover="alert(1)" href="#">read this!</a>` and `<p <script>alert(1)</script>hello` and `</td <script>alert(1)</script>hello`
+  * There are multiple failures in sanitizing the HTML. Snippet 1 worked because onmouseover was inadvertently omitted from the list of disallowed attributes in [sanitize.py](https://google-gruyere.appspot.com/code/?sanitize.py). Snippets 2 and 3 work because browsers tend to be forgiving with HTML syntax and the handling of both start and end tags is buggy.
 
 * Stored XSS via HTML Attribute
 
@@ -83,6 +87,12 @@ In a stored XSS attack, the attacker stores the attack in the application (e.g.,
 Reflected XSS
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/64c24c1e-7e0f-4930-bcaf-c5a1e686bc21)
+
+Stored XSS
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/39986e0d-e4e5-4c86-8f82-ef45e31c6f99)
+
+Stored XSS va HTML Atrribute
 
 
 
