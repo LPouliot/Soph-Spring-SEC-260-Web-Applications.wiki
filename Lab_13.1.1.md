@@ -74,8 +74,7 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
   * The color is rendered as style='color:color' when looking at inspect elements, can insert and HTML attribute that executes a script 
   * `yellow' onload='alert(2)' onmouseover='alert(Alert3)`
   * You may need to move the mouse over the snippet to trigger the attack. This attack works because the first quote ends the style attribute and the second quote starts the onload attribute.
-  * 
-
+  * You'll note that this attack uses both onload and onmouseover. That's because even though W3C specifies that onload events is only supported on body and frameset elements, some browsers support them on other elements. So if the victim is using one of those browsers, the attack always succeeds. Otherwise, it succeeds when the user moves the mouse. It's not uncommon for attackers to use multiple attack vectors at the same time.
 
 The hints and documentation on the Codelab site will help you with your testing.
 
@@ -101,13 +100,22 @@ Stored XSS
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/39986e0d-e4e5-4c86-8f82-ef45e31c6f99)
 
-Stored XSS va HTML Atrribute
+Stored XSS via HTML Attribute
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/95423e26-047a-467d-a641-1a008b7ba865)
 
-
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/77d3c419-aec0-46cc-990b-8617182c9b32)
 
 * Brief description of how each of the XSS exploits works
+
+Reflected XSS
+* 
+
+Stored XSS
+* 
+
+Stored XSS via HTML Attribute
+* 
 
 ***
 
@@ -115,10 +123,33 @@ Stored XSS va HTML Atrribute
 
 Find a way to trick someone into deleting one of their Snippets
 
+* XSFR
+  * The goal here is to find a way to perform an account changing action on behalf of a logged in Gruyere user without their knowledge. Assume you can get them to visit a web page under your control.
+  * 
+
+
+## Notes
+
+The previous section said "If the user submits a form that says they wish to purchase an item, it's OK to trust that data." That's true as long as it really was the user that submitted the form. If your site is vulnerable to XSS, then the attacker can fake any request as if it came from the user. 
+
+But even if you've protected against XSS, there's another attack that you need to protect against: cross-site request forgery.
+
+When a browser makes requests to a site, it always sends along any cookies it has for that site, regardless of where the request comes from. Additionally, web servers generally cannot distinguish between a request initiated by a deliberate user action (e.g., user clicking on "Submit" button) versus a request made by the browser without user action (e.g., request for an embedded image in a page). 
+
+Therefore, if a site receives a request to perform some action (like deleting a mail, changing contact address), it cannot know whether this action was knowingly initiated by the user — even if the request contains authentication cookies. An attacker can use this fact to fool the server into performing actions the user did not intend to perform.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/13bc59e9-73c1-42f1-aafe-132f6675f314)
+
+
 ## **Submit:**
 * Screenshot demonstrating the CSRF exploit
 
 * Brief description of how CSRF and XSS can be used together
+
+
+
+
+
 
 
 ***
@@ -126,6 +157,8 @@ Find a way to trick someone into deleting one of their Snippets
 ## Challenge 3 - Information Disclosure by Path Traversal
 
 See if you can read the contents of the  "secret.txt" file on the Gruyere server using a path traversal attack. Hint: you will likely need to use percent encoding to specify the path in the browser
+
+
 
 ## **Submit:**
 * Screenshot of the secret.txt file contents
