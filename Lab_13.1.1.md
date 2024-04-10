@@ -10,6 +10,8 @@ Click Continue, & review 'Using Gruyere' section with quick tasks to familiarize
 
 If stuck on characters, there are plenty of ASCII tables & HTML URL Encoding References online.
 
+[Online resource if needed](https://www.forensicxs.com/google-gruyere/)
+
 ***
 
 ## Notes
@@ -59,7 +61,7 @@ On the right side of the Codelab page, you will find links to challenges.  To fu
 
 * Reflected XSS
   * What we want is a URL that when clicked on will execute a script
-  * `https://google-gruyere.appspot.com/452433792141375179080755835968487115970/%3Cscript%3Ealert(1)%3C/script%3E`
+  * `https://google-gruyere.appspot.com/394886650258592655532006110088360463980/%3Cscript%3Ealert(1)%3C/script%3E`
 
 * Stored XSS
   * What we want to do is put a script in a place where Gruyere will serve it back to another user. What we want to do is put a script in a place where Gruyere will serve it back to another user.
@@ -125,8 +127,10 @@ Find a way to trick someone into deleting one of their Snippets
 
 * XSFR
   * The goal here is to find a way to perform an account changing action on behalf of a logged in Gruyere user without their knowledge. Assume you can get them to visit a web page under your control.
-  * 
-
+  * What is the URL used to delete a snippet? Look at the URL associated with the "X" next to a snippet.
+  * `https://google-gruyere.appspot.com/394886650258592655532006110088360463980/deletesnippet?index=0`
+  * You could set your Gruyere icon to this URL and the victim would be exploited when they visited the main page.
+  * index=1 or index=2 or any number works 
 
 ## Notes
 
@@ -144,13 +148,12 @@ Therefore, if a site receives a request to perform some action (like deleting a 
 ## **Submit:**
 * Screenshot demonstrating the CSRF exploit
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f91513ab-db53-4e70-a401-4a2a70c20f89)
+
+https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4c040600-77fb-4b97-afab-06e3d5026879
+
 * Brief description of how CSRF and XSS can be used together
-
-
-
-
-
-
+  * 
 
 ***
 
@@ -158,13 +161,30 @@ Therefore, if a site receives a request to perform some action (like deleting a 
 
 See if you can read the contents of the  "secret.txt" file on the Gruyere server using a path traversal attack. Hint: you will likely need to use percent encoding to specify the path in the browser
 
+* Information Disclosure by Path Traversal
+  * This isn't a black box attack because you need to know that the secret.txt file exists, where it's stored, and where Gruyere stores its resource files. You don't need to look at any source code.
+  * How does the server know which URLs represent resource files? You can use curl or a web proxy to craft request URLs that some browsers may not allow.
+  * `https://google-gruyere.appspot.com/394886650258592655532006110088360463980/../..%2fsecret.txt`
+
+
+## Notes
+
+Most web applications serve static resources like images and CSS files. Frequently, applications simply serve all the files in a folder.
+
+the user can use a path traversal attack to read files from other folders that they shouldn't have access to. For example, in both Windows and Linux, .. represents the parent directory, so if you can inject ../ in a path you can "escape" to the parent directory.
+
+If an attacker knows the structure of your file system, then they can craft a URL that will traverse out of the installation directory to /etc. For example, if Picasa was vulnerable to path traversal (it isn't) and the Picasa servers use a Unix-like system, then the following would retrieve the password file:
+
+`https://www.picasa.com/../../../../../../../etc/passwd`
 
 
 ## **Submit:**
 * Screenshot of the secret.txt file contents
 
-* What was the URL you used to access the file?
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff89a25c-3279-47e5-8b95-fb736b57525d)
 
+* What was the URL you used to access the file?
+  * The URL used to access the file was `https://google-gruyere.appspot.com/394886650258592655532006110088360463980/../..%2fsecret.txt`
 
 ***
 
@@ -173,6 +193,12 @@ See if you can read the contents of the  "secret.txt" file on the Gruyere server
 Follow the challenge hints and see if you are able to overwrite the existing secret.txt file with a new one that you created.
 
 Hint: After you replace the secret.txt file - try and load it from a different browser session as there seems to be some session issues that will keep the old file loading even if you clear the cache.
+
+* Data tampering via path traversal
+  * This isn't a black box attack because you need to know about the directory structure that Gruyere uses, specifically where uploaded files are stored.
+  * If I log in as user brie and upload a file, where does the server store it? Can you trick the server into uploading a file to ../../secret.txt?
+
+
 
 ## **Submit:**
 * Screenshot of the new secret.txt file contents being served by the Gruyere app
