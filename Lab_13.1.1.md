@@ -1,10 +1,8 @@
 # OWASP Class Lab 2- Gruyere
 
-As we continue exploring the OWASP vulnerabilities, for this class lab we will work with Google Codelabs Gruyere site - the "cheesiest site on the web!"
+Continue exploring the OWASP vulnerabilities and work with Google Codelabs Gruyere site * The "cheesiest site on the web!"
 
-Working on your own or in groups of 2, connect to the Gruyere site at [https://google-gruyere.appspot.com/#0__hackers](https://google-gruyere.appspot.com/#0__hackers)
-
-(Can work together, however both must upload via Canvas.)
+Connect to the Gruyere site at [https://google-gruyere.appspot.com/#0__hackers](https://google-gruyere.appspot.com/#0__hackers)
 
 Click Continue, & review 'Using Gruyere' section with quick tasks to familiarize yourself with the features of Gruyere. Then in a new tab, go to [https://google-gruyere.appspot.com/start](https://google-gruyere.appspot.com/start) to start your instance of the Gruyere site.
 
@@ -16,11 +14,19 @@ If stuck on characters, there are plenty of ASCII tables & HTML URL Encoding Ref
 
 ## Notes
 
-To access Gruyere, go to https://google-gruyere.appspot.com/start. AppEngine will start a new instance of Gruyere for you, assign it a unique id and redirect you to https://google-gruyere.appspot.com/123/ (where 123 is your unique id).
+AppEngine will start a new instance of Gruyere for you, assign it a unique id and redirect you to https://google-gruyere.appspot.com/123/ (where 123 is your unique id).
 
 Each instance of Gruyere is "sandboxed" from the other instances so your instance won't be affected by anyone else using Gruyere. You'll need to use your unique id instead of 123 in all the examples.
 
-The Gruyere source code is available online so that you can use it for white-box hacking. You can browse the source code at https://google-gruyere.appspot.com/code/ or download all the files from https://google-gruyere.appspot.com/gruyere-code.zip. 
+The Gruyere source code is available online so that you can use it for white-box hacking. You can browse the source code at https://google-gruyere.appspot.com/code/ 
+
+### Two important factors:
+
+**Black box hacking**
+* Finding security bugs by experimenting with the application and manipulating input fields and URL parameters, trying to cause application errors, and looking at the HTTP requests and responses to guess server behavior. * You do not have access to the source code, although understanding how to view source and being able to view http headers (as you can in Chrome or LiveHTTPHeaders for Firefox) is valuable
+
+**White-box hacking**
+* You have access to the source code and can use automated or manual analysis to identify bugs
 
 ## About the Code
 
@@ -197,10 +203,17 @@ Hint: After you replace the secret.txt file - try and load it from a different b
 * Data tampering via path traversal
   * This isn't a black box attack because you need to know about the directory structure that Gruyere uses, specifically where uploaded files are stored.
   * If I log in as user brie and upload a file, where does the server store it? Can you trick the server into uploading a file to ../../secret.txt?
+  * Created  a user brie/../... and uploaded a secret.txt file with the preferred text 
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4ba3d357-0820-434c-bb18-05d5daeba65b)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/92685493-2d56-4ac3-aa1b-2dc690fde460)
 
 
 ## **Submit:**
 * Screenshot of the new secret.txt file contents being served by the Gruyere app
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/49c2f54d-6605-4f4f-99d4-382641fd8823)
+
 
 * Briefly describe how an attacker could use this file replacement vulnerability to compromise a web server
