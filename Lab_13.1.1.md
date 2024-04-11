@@ -117,13 +117,13 @@ Stored XSS via HTML Attribute
 * Brief description of how each of the XSS exploits works
 
 Reflected XSS
-* 
+* Reflected Cross-Site Scripting is a type of inject attack where scrips are inserted into websites and reflected off the web server, usually as an error or any response that has some or all input sent to the server as part of the request. Usually, they are delivered to the victim through email or on a website and can be activated when the user clicks on the link. The injected code then travels to the affected website and then back to the user's browser, where the code is executed. 
 
 Stored XSS
-* 
+* Stored Cross-Site Scripting is another form of XSS but instead the injected script is stored on servers like databases, forums, and comment fields,  instead of the user interface. A victim retrieves the malicious code from the server when it requests information from the web browser's stored information. 
 
 Stored XSS via HTML Attribute
-* 
+* Stored Cross-Site Scripting via HTML Attribute is another form of XSS but malicious code is injected into the server through HTML or JavaScript. This is completed by this script being inserted into user-input sections where the application accepts them and stores them in a database. What separates this attack from a regular stored XSS is the uses of HTML attributes such as, `src`, `href`, `onmouseover`, and `onclick`. They can be activated when certain events occur, such as an image uploading, a mouse is moved over a certain link, or when something is clicked. 
 
 ***
 
