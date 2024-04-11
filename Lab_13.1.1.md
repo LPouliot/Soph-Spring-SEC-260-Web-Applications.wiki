@@ -123,7 +123,11 @@ Stored XSS
 * Stored Cross-Site Scripting is another form of XSS but instead the injected script is stored on servers like databases, forums, and comment fields,  instead of the user interface. A victim retrieves the malicious code from the server when it requests information from the web browser's stored information. 
 
 Stored XSS via HTML Attribute
-* Stored Cross-Site Scripting via HTML Attribute is another form of XSS but malicious code is injected into the server through HTML or JavaScript. This is completed by this script being inserted into user-input sections where the application accepts them and stores them in a database. What separates this attack from a regular stored XSS is the uses of HTML attributes such as, `src`, `href`, `onmouseover`, and `onclick`. They can be activated when certain events occur, such as an image uploading, a mouse is moved over a certain link, or when something is clicked. 
+* Stored Cross-Site Scripting via HTML Attribute is another form of XSS but malicious code is injected into the server through HTML or JavaScript. This is completed by this script being inserted into user-input sections where the application accepts them and stores them in a database. What separates this attack from a regular stored XSS is the uses of HTML attributes such as, `src`, `href`, `onmouseover`, and `onclick`. They can be activated when certain events occur, such as an image uploading, a mouse being moved over a certain link, or when something is clicked. 
+
+[Resource for Reflective and Stored XSS](https://owasp.org/www-community/attacks/xss/)
+
+[Resource for Stored XSS via HTML Attribute](https://portswigger.net/support/exploiting-xss-injecting-into-tag-attributes)
 
 ***
 
@@ -159,7 +163,9 @@ Therefore, if a site receives a request to perform some action (like deleting a 
 https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4c040600-77fb-4b97-afab-06e3d5026879
 
 * Brief description of how CSRF and XSS can be used together
-  * 
+  * Cross-Site Request Forgery and Cross-Site Scripting can be used together to create vulnerabilities. For a mini explanation, CSRF is an attack that forces a user to complete unwanted actions on a web application for which they are currently authenticated. It attacks a victim to send an HTTP request to a target without their acknowledgment to complete a malicious action as the victim. Both CSRF and XSS affect web-based applications. When these two work together, an external attacker can allow infiltration and an escalation of privilege to gain private resources. A good example of this is phishing, where email or phone messaging is utilized to have the victim click on a malicious link that contains CSRF and XSS to gain content, send information, and download any malicious content without the victim knowing. 
+
+[Resource](https://www.infosecinstitute.com/resources/application-security/csrf-xss-lethal-combination/#:~:text=One%20common%20form%20of%20this,without%20the%20unsuspecting%20user's%20knowledge.)
 
 ***
 
@@ -215,5 +221,6 @@ Hint: After you replace the secret.txt file - try and load it from a different b
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/49c2f54d-6605-4f4f-99d4-382641fd8823)
 
-
 * Briefly describe how an attacker could use this file replacement vulnerability to compromise a web server
+  * These types of attacks happen when web browsers allow users to upload files without validating names, file size, file type, and the content it has inside. There are a few reasons why file uploading or replacement can cause problems. Some of those include server-side and client-side attacks or DOS attacks. Server-side attacks deal with malicious web-shell scripts that allow the attacker to run commands and look through files while client-side attacks deal with cross-site scripting (XSS). DoS attacks use the upload function of the web browser to overwhelm the server through overuse. 
+* [Resource](https://www.we45.com/post/how-to-exploit-file-upload-vulnerabilities-and-how-to-fix-them)
