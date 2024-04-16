@@ -97,7 +97,13 @@ Accept warning for duplicate binding - this means that our new site will be used
 
 From IIS Manager - Highlight Default Website and click "Stop"
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/203b2647-54e9-4b83-ac2d-f776532abe0e)
+
+
 Then, Highlight your new website and click "Start"
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4f9c143a-93a8-49ed-bad4-0b6cf7a0c636)
+
 
 ***
 
@@ -107,6 +113,8 @@ Then, Highlight your new website and click "Start"
 
 In Home View for Your Website in IIS Manager, double-click Authentication.
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4d965d5a-42ca-47a2-80cb-dd0f4323eb02)
+
 On the Authentication page, select Anonymous Authentication.
 
 In the Actions pane, click Edit to set the security principal (user credentials) under which anonymous users will connect to the site.
@@ -114,6 +122,9 @@ In the Actions pane, click Edit to set the security principal (user credentials)
 In the Edit Anonymous Authentication Credentials dialog box, select one of the following options:
 * We want IIS to run by using the account that is currently specified on the property page for the application pool, select Application pool identity. By default, this identity is the IUSR account.
 * Click OK
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/446f3094-62be-4e15-9465-958ab57002dc)
+
 
 ***
 
@@ -124,14 +135,27 @@ Open Notepad
 Add some text to a file like: "SEC 260 Test Page for <your first name>"
 
 Within Notepad, save file as "sec260.html" on your desktop and Make sure to change Save as type to "Any" or it will add an additional .txt . Then move the .html file to c:\inetpub\SEC260Site .
+* Drag and drop the HTML notepad file from the host file explorer into the VM desktop 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/bce7a673-0b32-4252-80e1-91714aee07f6)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/d38b0e5d-05be-485c-93fc-318c6ce50f5d)
 
 Go to IIS Manager and Highlight your website
 
 Double click Default Document: then Add - Enter sec260.html
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/508c67c9-8f49-458e-b9d3-891ef9083e20)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/09c2037e-fe50-4be9-a082-9e438f73cbb3)
+
 Move sec260.html to the top of the list
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ded05aae-cd25-4993-acef-49c77641f0d3)
+
 Click on your website in the Connections pane - and then Restart under Manage Website
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/303926aa-9769-47cd-b9a1-c9dd9ba62f20)
 
 Reload your page from a browser - you should see your text from the sec260.html file
 
