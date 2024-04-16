@@ -77,7 +77,7 @@ Open IIS Manager
 
 In the Connections pane, right-click the Sites node in the tree under the server name, and then click Add Website.
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a739797b-7c84-4aa8-9047-53e621159fcb)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/d291b755-fa18-4463-b1f5-12c0b8b6c168)
 
 In the Add Website dialog box, enter a friendly name for your website in the Site name box.
 
