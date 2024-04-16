@@ -41,6 +41,9 @@ On the Select Destination Server page, select Select a server from the server po
 On the Select Server Roles page, select Web Server (IIS).
 
 Make sure "Include Management Tool" option is checked and click Add Features. click Next.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c1df86f7-efd1-46c4-824e-3210962e4bd7)
+
 On the Select Features page, notice the preselected features, and then click Next.
 
 On the Web Server Role (IIS) page, click Next.
@@ -48,13 +51,21 @@ On the Web Server Role (IIS) page, click Next.
 On the Select Role Services page, note the preselected role services, and then click Next.
 
 Click Install - which will build a static-content web server.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f5ff4f7a-2cc9-4f1c-94e1-40f76462566d)
+
 On the Installation Progress page, confirm that your installation of the Web Server (IIS) role and required role services completed successfully, and then click Close.
 
-To verify that IIS installed successfully, enter the following into a web browser on your Windows 10 Workstation:
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/d23d78b1-3b78-4f8d-93bd-b0c89c3b968e)
 
-http://<IP_Address_of_your_Windows_server >
+To verify that IIS installed successfully, enter the following into a web browser on your Windows 10 Workstation:
+* IP addr - 192.168.7.191
+
+http://<IP_Address_of_your_Windows_server 
 
 You should see the default IIS Welcome page.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/0e1b2603-6158-4e85-8839-84905a08c9c5)
 
 ***
 
@@ -65,15 +76,22 @@ Open IIS Manager
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a673d59a-21e6-4e1a-a1bf-0725f3bc6620)
 
 In the Connections pane, right-click the Sites node in the tree under the server name, and then click Add Website.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a739797b-7c84-4aa8-9047-53e621159fcb)
+
 In the Add Website dialog box, enter a friendly name for your website in the Site name box.
 
 In the Physical path box or click the browse button (...) to navigate the file system
 
 Browse to c:\inetpub and Make a New Folder called SEC260Site
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1aa953f7-b116-4ee0-bc35-7efdf0349a23)
+
 Accept the defaults for the Bindings to have the server run on port 80
 
 Check "Start Website Immediately" and click OK
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1d1be104-2fb1-4d98-95ac-edaeb02f0c0b)
 
 Accept warning for duplicate binding - this means that our new site will be used instead of the default site.
 
