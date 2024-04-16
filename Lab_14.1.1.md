@@ -17,6 +17,7 @@
 
 4. Launch VM in VMWare Workstation after checking for Bridged Networking w/ 4G RAM.
 * Clicking on the VM and look for settings 
+* Click OK once completed 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f9bd8412-6945-4f73-b37e-e4413c24a7cd)
 
