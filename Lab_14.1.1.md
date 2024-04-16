@@ -176,6 +176,7 @@ Reload your page from a browser - you should see your text from the sec260.html 
 
 ### Screenshot of web server log's contents where you saw first displayed the default IIS Welcome page
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/529c03f1-52e7-463d-9165-f92472acf9b4)
 
 
 # `Lab Questions`
