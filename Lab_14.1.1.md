@@ -91,7 +91,7 @@ Accept the defaults for the Bindings to have the server run on port 80
 
 Check "Start Website Immediately" and click OK
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1d1be104-2fb1-4d98-95ac-edaeb02f0c0b)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/e67d0875-5cac-4525-923f-0a5f5a04f7ac)
 
 Accept warning for duplicate binding - this means that our new site will be used instead of the default site.
 
