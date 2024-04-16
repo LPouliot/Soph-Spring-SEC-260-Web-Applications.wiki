@@ -210,6 +210,8 @@
 
 ## Week 13.1  XSS (cont.) XSRF and Path Traversal
 
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_13)
+>
 > [Lab-1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_13.1.1)
 
 ***
