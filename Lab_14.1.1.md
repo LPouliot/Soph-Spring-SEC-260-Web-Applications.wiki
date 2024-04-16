@@ -1,6 +1,6 @@
 # IIS Install and Configuration -  Class Activity
 
-## Copy and Start-up WinSrv01-Base.ova VM
+# `Copy and Start-up WinSrv01-Base.ova VM`
 
 1. Download: [https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharingLinks to an external site.](https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharing) 
 
@@ -12,7 +12,7 @@
 
 ***
 
-## Install IIS on Windows Server
+# `Install IIS on Windows Server`
 
 ### In Server Manager, select Dashboard, and click Configure the local server-Add roles and features.
 
@@ -42,7 +42,7 @@ You should see the default IIS Welcome page.
 
 ***
 
-## Add a Website to IIS
+# `Add a Website to IIS`
 
 Open IIS Manager
 
@@ -67,7 +67,7 @@ Then, Highlight your new website and click "Start"
 
 ***
 
-## Configure Anonymous Authentication
+# `Configure Anonymous Authentication`
 
 ### Anonymous authentication gives users access to the public areas of your website without prompting them for a user name or password. You can configure anonymous authentication by using the default anonymous user account (IUSR), or you can set up a local user account for anonymous users.
 
@@ -83,7 +83,7 @@ In the Edit Anonymous Authentication Credentials dialog box, select one of the f
 
 ***
 
-##  Set "Default Document"
+#  `Set "Default Document"`
 
 Open Notepad
 
@@ -104,7 +104,7 @@ Reload your page from a browser - you should see your text from the sec260.html 
 
 ***
 
-## Submit
+# `Submit`
 
 ### Screenshot of IIS Server Manager with your website created 
 
@@ -113,7 +113,7 @@ Reload your page from a browser - you should see your text from the sec260.html 
 ### Screenshot of web server log's contents where you saw first displayed the default IIS Welcome page
 
 
-## Lab Questions
+# `Lab Questions`
 
 ### What is the default user account that runs IIS?
 
