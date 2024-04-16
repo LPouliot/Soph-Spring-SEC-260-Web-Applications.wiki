@@ -222,7 +222,7 @@
 
 ## Week 14.1 IIS
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_13)
 >
 > [Lab-1](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Lab_14.1.1)
 >
