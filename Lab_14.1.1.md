@@ -10,7 +10,7 @@
 
 5. Login as sec260: 2616
 
-
+***
 
 ## Install IIS on Windows Server
 
@@ -40,7 +40,75 @@ http://<IP_Address_of_your_Windows_server >
 
 You should see the default IIS Welcome page.
 
+***
+
+## Add a Website to IIS
+
+Open IIS Manager
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a673d59a-21e6-4e1a-a1bf-0725f3bc6620)
+
+In the Connections pane, right-click the Sites node in the tree under the server name, and then click Add Website.
+In the Add Website dialog box, enter a friendly name for your website in the Site name box.
+
+In the Physical path box or click the browse button (...) to navigate the file system
+
+Browse to c:\inetpub and Make a New Folder called SEC260Site
+
+Accept the defaults for the Bindings to have the server run on port 80
+
+Check "Start Website Immediately" and click OK
+
+Accept warning for duplicate binding - this means that our new site will be used instead of the default site.
+
+From IIS Manager - Highlight Default Website and click "Stop"
+
+Then, Highlight your new website and click "Start"
+
+***
+
+## Configure Anonymous Authentication
+
+### Anonymous authentication gives users access to the public areas of your website without prompting them for a user name or password. You can configure anonymous authentication by using the default anonymous user account (IUSR), or you can set up a local user account for anonymous users.
+
+In Home View for Your Website in IIS Manager, double-click Authentication.
+
+On the Authentication page, select Anonymous Authentication.
+
+In the Actions pane, click Edit to set the security principal (user credentials) under which anonymous users will connect to the site.
+
+In the Edit Anonymous Authentication Credentials dialog box, select one of the following options:
+* We want IIS to run by using the account that is currently specified on the property page for the application pool, select Application pool identity. By default, this identity is the IUSR account.
+* Click OK
+
+***
+
+##  Set "Default Document"
+
+Open Notepad
+
+Add some text to a file like: "SEC 260 Test Page for <your first name>"
+
+Within Notepad, save file as "sec260.html" on your desktop and Make sure to change Save as type to "Any" or it will add an additional .txt . Then move the .html file to c:\inetpub\SEC260Site .
+
+Go to IIS Manager and Highlight your website
+
+Double click Default Document: then Add - Enter sec260.html
+
+Move sec260.html to the top of the list
+
+Click on your website in the Connections pane - and then Restart under Manage Website
+
+Reload your page from a browser - you should see your text from the sec260.html file
 
 
+***
 
+## Submit
+
+### Screenshot of IIS Server Manager with your website created 
+
+### Screenshot of your page in a browser
+
+### Screenshot of web server log's contents where you saw first displayed the default IIS Welcome page
 
