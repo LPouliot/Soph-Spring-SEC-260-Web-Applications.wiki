@@ -182,9 +182,12 @@ Reload your page from a browser - you should see your text from the sec260.html 
 # `Lab Questions`
 
 ### What is the default user account that runs IIS?
+* 
 
 ### Where is the path of the default location for websites with IIS?
+* 
 
 ### What is the default path for web server logs?
+* 
 
 
