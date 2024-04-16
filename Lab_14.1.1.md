@@ -168,9 +168,14 @@ Reload your page from a browser - you should see your text from the sec260.html 
 
 ### Screenshot of IIS Server Manager with your website created 
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/80a40761-12cc-43bb-bd2f-593e5fce837e)
+
 ### Screenshot of your page in a browser
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f4017cdb-1c65-482c-8b67-b039aee15db1)
+
 ### Screenshot of web server log's contents where you saw first displayed the default IIS Welcome page
+
 
 
 # `Lab Questions`
