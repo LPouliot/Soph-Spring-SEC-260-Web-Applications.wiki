@@ -159,6 +159,8 @@ Click on your website in the Connections pane - and then Restart under Manage We
 
 Reload your page from a browser - you should see your text from the sec260.html file
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/8ec65951-16c4-416f-b9f6-9db51cabaa1d)
+
 
 ***
 
