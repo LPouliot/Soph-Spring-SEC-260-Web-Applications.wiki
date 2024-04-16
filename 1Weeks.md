@@ -219,3 +219,19 @@
 > ### [No Class]
 
 ***
+
+## Week 14.1 
+
+> [Class Notes]()
+>
+> [Lab-1]()
+
+***
+
+## Week 14.2 
+
+> [Class Notes]()
+>
+> [Lab-1]()
+
+***
