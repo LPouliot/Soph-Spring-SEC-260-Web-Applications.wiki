@@ -1,10 +1,12 @@
 # IIS Install and Configuration -  Class Activity
 
-# `Copy and Start-up WinSrv01-Base.ova VM`
+# `IIS Install and Configuration`
 
-1. Download: [https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharingLinks to an external site.](https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharing) 
+1. Copy and Start-up WinSrv01-Base.ova VM
 
-2. Open VMware Workstation, navigate to Open WinSrv01-Base1.ova, and import it.
+2. Download: [https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharingLinks to an external site.](https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharing) 
+
+3. Open VMware Workstation, navigate to Open WinSrv01-Base1.ova, and import it.
 
 4. Launch VM in VMWare Workstation after checking for Bridged Networking w/ 4G RAM.
 
