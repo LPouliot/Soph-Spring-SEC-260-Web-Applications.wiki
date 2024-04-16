@@ -7,8 +7,21 @@
 2. Download: [https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharingLinks to an external site.](https://drive.google.com/file/d/1r7xFvOEYl-TS-F1XVT95TGyaCk2wV9r7/view?usp=sharing) 
 
 3. Open VMware Workstation, navigate to Open WinSrv01-Base1.ova, and import it.
+* Download the file above and open up VMware in the background
+* Open file and double click on the downloaded file
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b8e09888-2c8d-4fdb-8256-1a59cdd8b768)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1b634034-6224-4ff3-8217-8af5403dc00f)
+
 
 4. Launch VM in VMWare Workstation after checking for Bridged Networking w/ 4G RAM.
+* Clicking on the VM and look for settings 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f9bd8412-6945-4f73-b37e-e4413c24a7cd)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/62896ddf-6daa-4aed-90b1-56bc2e6072fd)
+
 
 5. Login as sec260: 2616
 
