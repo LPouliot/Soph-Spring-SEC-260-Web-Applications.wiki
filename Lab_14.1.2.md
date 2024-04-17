@@ -16,7 +16,7 @@
 
 [9 Steps to Securing IIS - by Roberta Bragg in Redmod](https://redmondmag.com/articles/2001/08/01/9-steps-to-securing-iis.aspx)
 
-[Main steps to secure Apps and APIs in your IIS webserver - by Walter Filho in Medium](https://medium.com/@wasantosfi/main-steps-to-secure-apps-and-apis-in-your-iis-web server-9ff667154cf3)
+[Main steps to secure Apps and APIs in your IIS webserver - by Walter Filho in Medium](https://medium.com/@wasantosfi/main-steps-to-secure-apps-and-apis-in-your-iis-webserver-9ff667154cf3)
 
 [What are the most effective ways to secure IIS? - by Steve Bakanov in Linkedin](https://www.linkedin.com/advice/3/what-most-effective-ways-secure-iis-skills-it-services-y6inc)
 
