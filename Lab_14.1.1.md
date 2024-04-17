@@ -182,12 +182,14 @@ Reload your page from a browser - you should see your text from the sec260.html 
 # `Lab Questions`
 
 ### What is the default user account that runs IIS?
-* For IIS, the local account or default user account is called IUSR_MachineName. This is the default account created by IIS when Anonymous authentication is enabled, which is both used by the File Transfer Protocol (FTP) and the HyperText Transfer Protocol (HTTP).  However, in IIS, the built-in account (IUSR) replaced the IUSR_MachineName and IIS_IUSRS replaces the IIS_WPG group. A
+* For IIS, the local account or default user account is called IUSR_MachineName. This is the default account created by IIS when Anonymous authentication is enabled, which is both used by the File Transfer Protocol (FTP) and the HyperText Transfer Protocol (HTTP).  However, in IIS, the built-in account (IUSR) replaced the IUSR_MachineName and IIS_IUSRS replaced the IIS_WPG group. This account resembles a network or a local service account. 
+* [Resource](https://learn.microsoft.com/en-us/troubleshoot/developer/webapps/iis/www-authentication-authorization/default-permissions-user-rights)
 
 ### Where is the path of the default location for websites with IIS?
-* 
+* When it comes to making a website using IIS, the default website configuration is installed in the C:\inetpub\wwwroot directory in the web server and serves as the default root to hold websites hosted by IIS. This is completed by creating a site in the ApplicationHost.config file, this entry specifies the network binding for the site and maps to a location in the file system. 
+* [Resource](https://learn.microsoft.com/en-us/iis/get-started/getting-started-with-iis/create-a-web-site)
 
 ### What is the default path for web server logs?
-* 
-
+* When IIS is installed, the default path for web server logs can be found in %SystemDrive%\inetpub\logs\LogFiles. By default, the IIS utilizes the World Wide Web Consortium, or W3C log file format, however, this can be changed to IIS, NCSA, or Custom. Logging can easily be found by looking into the Internet Information Services (IIS) Manager and entering the server name of choice. On the home page should be the logging icon, which can be clicked. This is also the correct area to change the default settings for logging, such as log destination and entry counts. 
+* [Resource](https://learn.microsoft.com/en-us/iis/configuration/system.applicationhost/sites/sitedefaults/logfile/)
 
