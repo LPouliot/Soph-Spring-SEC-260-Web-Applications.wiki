@@ -24,6 +24,8 @@
 
 From Microsoft Build
 * Request Filtering
-  * 
+  * Enabling filtering rules is vital when it comes to safety, as they can restrict the types of HTTP requests that IIS processes. Blocking specific HTTP requests through filters can help prevent harmful requests from reaching the server. These attacks could be Cross-Site Scripting (XSS), XSRF, and Path Traversals, all types of attacks that have already been discussed in class. The request filter scans any incoming requests and rejects anything that matches the rules displaying what is unwanted, depending on what is set up in the filtration settings. All websites and FTP sites must have protection that includes filter rules By default, IIS rejects requests for users to gain critical code segments along with items in the file name extensions. Other items other than URLs include HTTP (such as GET and POST). Other requirements can be added to the filter, such as request lengths in URL, query strings, along header size. These size filters do help with any attacks like DoS, or Denial-of-service. Not only can these filters be configured on specific websites, but they can also be configured server-level to apply to all websites hosted on that same server. 
+ 
+
 
 
