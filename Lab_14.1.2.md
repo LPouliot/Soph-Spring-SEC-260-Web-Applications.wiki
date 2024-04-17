@@ -16,7 +16,7 @@
 
 [9 Steps to Securing IIS - by Roberta Bragg in Redmod](https://redmondmag.com/articles/2001/08/01/9-steps-to-securing-iis.aspx)
 
-[Main steps to secure Apps and APIs in your IIS webserver - by Walter Filho in Medium](https://medium.com/@wasantosfi/main-steps-to-secure-apps-and-apis-in-your-iis-webserver-9ff667154cf3)
+[Main steps to secure Apps and APIs in your IIS webserver - by Walter Filho in Medium](https://medium.com/@wasantosfi/main-steps-to-secure-apps-and-apis-in-your-iis-web server-9ff667154cf3)
 
 [What are the most effective ways to secure IIS? - by Steve Bakanov in Linkedin](https://www.linkedin.com/advice/3/what-most-effective-ways-secure-iis-skills-it-services-y6inc)
 
@@ -33,8 +33,10 @@ From Redmond
 
 From Medium 
 * Never let code-detailed errors leak
-  * When an application errors or if something goes wrong, a message is displayed to the user letting them know what happened along with a more detailed error message to the localhost, but the detailed message should never be sent to the client. In order to avoid this, there a few steps that can be taken. 
+  * When an application errors or if something goes wrong, a message is displayed to the user letting them know what happened along with a more detailed error message to the localhost, but the detailed message should never be sent to the client. In order to avoid this, there are a few steps that can be taken. Opening the `machine.config` file `located in %systemroot%\Microsoft.NET\Framework\<framework version>\Config` found in the <system.web> section, adding the tag <deployment retail=’true’ /> should be the first step in removing the detailed error. Next, going into the features view in IIS Manager of the selected server, open `.NET error pages` and edit the modal setting to On or Remote in settings. Heading back to the Features view and editing Error Pages to `Custom error pages` or `Detailed errors for local requests and custom errors for remote requests`. These options will now allow errors to be custom-made and manually created to prevent users from seeing any personal data from detailed errors. 
  
-
+From LinkedIn
+* Use HTTPS and Certificates
+  * HTTPS is a method used for security, as it is a protocol that encrypts data exchanged between web servers and clients. It prevents tampering, spoofing, and any forms of eavesdropping. To utilize HTTPS, a digital certificate is needed from a trusted certificate authority, or CA, which verifies the web server's identity and authenticity is trustworthy. To request and install certificates, head into the IIS manager console or the certreq command-line tool. HTTP Strict Transport Security, or HSTS header can also be used to enforce HTTPS on the web server and prevent attacks. Some other tips are properly configuring website bindings to connect the certificate with the correct domain name and HTTPS port, along with configuring IIS to only use HTTPS by redirecting all HTTP requests into HTTPS, which can be completed manually through settings or the web.config file. Utilizing TLS 1.2 or higher as a strong encryption platform to configure SSL/TLS certificates and disabling older versions is another method of securing IIS. 
 
 
