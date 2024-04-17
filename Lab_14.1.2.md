@@ -21,3 +21,9 @@
 [What are the most effective ways to secure IIS? - by Steve Bakanov in Linkedin](https://www.linkedin.com/advice/3/what-most-effective-ways-secure-iis-skills-it-services-y6inc)
 
 **4 Security controls + their descriptions.**
+
+From Microsoft Build
+* Request Filtering
+  * 
+
+
