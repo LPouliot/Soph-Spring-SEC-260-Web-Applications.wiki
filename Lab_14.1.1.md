@@ -182,7 +182,7 @@ Reload your page from a browser - you should see your text from the sec260.html 
 # `Lab Questions`
 
 ### What is the default user account that runs IIS?
-* 
+* For IIS, the local account or default user account is called IUSR_MachineName. This is the default account created by IIS when Anonymous authentication is enabled, which is both used by the File Transfer Protocol (FTP) and the HyperText Transfer Protocol (HTTP).  However, in IIS, the built-in account (IUSR) replaced the IUSR_MachineName and IIS_IUSRS replaces the IIS_WPG group. A
 
 ### Where is the path of the default location for websites with IIS?
 * 
