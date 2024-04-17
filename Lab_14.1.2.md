@@ -29,9 +29,11 @@ From Microsoft Build
 
 From Redmond
 * Choose The Best Authentication Method for The Purpose
-  * Even though anonymous access will do well for websites, wanting to configure authentication to allow account users to access personal data will need more secure options. When only the basics are applied for authentication, the password is only encoded and not encrypted, which means it more vulnerable for packet sniffing and decoders. 
+  * Even though anonymous access will do well for websites, wanting to configure authentication to allow account users to access personal data will need more secure options. When only the basics are applied for authentication, the password is only encoded and not encrypted, which means it is more vulnerable to packet sniffing and decoders. A way to ensure protection is by using Secure Sockets Layer, or SSL. This allows the entire session, including the password, to be encrypted. Utilize Integrated Windows authentication to allow negotiations of Kerberos and NTLM, but this has to be set manually as it isn't passed through a firewall by default. However, this requires clients to have trusted certifications when using the website. When it also comes to the default website root, denying access to IUSR_computername and IWAM_ computername name account is very important. There is a folder level that allows anonymous users access but it is easy to clear the "Allow inheritable permissions from parent to propagate to this object" checkbox option. 
 
-
+From Medium 
+* Never let code-detailed errors leak
+  * When an application errors or if something goes wrong, a message is displayed to the user letting them know what happened along with a more detailed error message to the localhost, but the detailed message should never be sent to the client. In order to avoid this, there a few steps that can be taken. 
  
 
 
