@@ -14,28 +14,44 @@ Screenshot showing that the control was implemented
 
 ***
 
-# Request Filtering
+# `Request Filtering`
 
+## Brief Description
 
+Enabling filtering rules is vital for safety, as they can restrict the types of HTTP requests that IIS processes. Blocking specific HTTP requests through filters can help prevent harmful requests from reaching the server. These attacks could be Cross-Site Scripting (XSS), XSRF, and Path Traversals, all types of attacks that have already been discussed in class.
 
-
-
-
-***
-# Choose The Best Authentication Method for The Purpose
-
-
-
-
-
-***
-# Never let code-detailed errors leak
-
+## Steps taken to implement them 
 
 
 
 
 ***
-# Use HTTPS and Certificates
+# `Choose The Best Authentication Method for The Purpose`
+
+## Brief Description
+
+When only the basics are applied for authentication, the password is only encoded and not encrypted, which means it is more vulnerable to packet sniffing and decoders. A way to ensure protection is by using Secure Sockets Layer, or SSL. This allows the entire session, including the password, to be encrypted. 
+
+## Steps taken to implement them 
 
 
+
+***
+# `Never let code-detailed errors leak`
+
+## Brief Description
+
+When an application errors or if something goes wrong, a message is displayed to the user letting them know what happened, along with a more detailed error message to the localhost, but the detailed message should never be sent to the client.
+
+## Steps taken to implement them 
+
+
+
+***
+# `Use HTTPS and Certificates`
+
+## Brief Description
+
+HTTPS is a method used for security, as it is a protocol that encrypts data exchanged between web servers and clients. It prevents tampering, spoofing, and any other forms of eavesdropping. To utilize HTTPS, a digital certificate is needed from a trusted certificate authority, or CA, which verifies the web server's identity and authenticity.
+
+## Steps taken to implement them 
