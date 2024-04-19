@@ -234,7 +234,7 @@
 
 ## Week 14.2 
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_14)
 >
 > [Lab-1]()
 
