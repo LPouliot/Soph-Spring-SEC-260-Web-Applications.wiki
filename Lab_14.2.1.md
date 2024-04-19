@@ -8,9 +8,9 @@
 
 ## Submit:
 
-### Brief Description of each control
+Brief Description of each control
 
-### Screenshot showing that the control was implemented
+Screenshot showing that the control was implemented
 
 ***
 
