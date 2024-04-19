@@ -6,7 +6,7 @@
 
 ***
 
-## Submit:
+# Submit:
 
 Brief Description of each control
 
@@ -14,26 +14,28 @@ Screenshot showing that the control was implemented
 
 ***
 
-## Request Filtering
+# Request Filtering
 
-
-
-
-***
-## Choose The Best Authentication Method for The Purpose
 
 
 
 
 
 ***
-## Never let code-detailed errors leak
+# Choose The Best Authentication Method for The Purpose
 
 
 
 
 
 ***
-## Use HTTPS and Certificates
+# Never let code-detailed errors leak
+
+
+
+
+
+***
+# Use HTTPS and Certificates
 
 
