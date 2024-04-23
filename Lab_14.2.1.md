@@ -7,7 +7,7 @@
 
 ***
 
-# Submit:
+# $Submit:$
 
 Brief Description of each control
 
