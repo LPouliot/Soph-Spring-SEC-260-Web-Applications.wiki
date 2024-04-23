@@ -33,7 +33,13 @@ From there, there are options to choose from. These include File Name Extensions
 
 To avoid others using scripting, it's a good idea to get rid of verbs that are commonly used in scripting, then the IIS can pinpoint a request that has the denied verbs and stop it from working. Luckily this also works with nouns, such as GET and POST. 
 
+For this example, GET will be used to demonstrate the usage of HTTP Verbs.
 
+Below is what GET looks like when it has not been blocked. It shows everything found on the website
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c8b1c720-a49b-4f29-a774-100851a0ec0e)
+
+Head over to 
 
 
 ***
