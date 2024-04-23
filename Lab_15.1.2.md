@@ -10,6 +10,8 @@ Log into your MySQL Server:
 #> mysql -u root -p
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/44b12efa-f1b6-42ce-bf56-d631fefb5817)
+
 Showing existing databases.  Use a [SHOW DATABASES](http://dev.mysql.com/doc/refman/5.7/en/show-databases.html) statement:
 
 ```
@@ -25,6 +27,8 @@ mysql> SHOW DATABASES;
 4 rows in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/46593c54-5832-467b-b771-270380570574)
+
 
 Creating a new database.  Use a [CREATE DATABASE](http://dev.mysql.com/doc/refman/5.7/en/create-database.html) statement:
 
@@ -32,6 +36,8 @@ Creating a new database.  Use a [CREATE DATABASE](http://dev.mysql.com/doc/refma
 mysql> CREATE DATABASE pets;
 Query OK, 1 row affected (0.01 sec)
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/38043a16-a96d-4c24-9504-221ff268246c)
 
 Check if the database has been created:
 
@@ -48,6 +54,8 @@ mysql> SHOW DATABASES;
 +--------------------+
 5 rows in set (0.00 sec)
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/bbbb1ec7-cc91-44aa-9cda-67a746dfc19a)
 
 Creating a table inside a database.  First, pick the database in which you want to create the table with a [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement:
 
