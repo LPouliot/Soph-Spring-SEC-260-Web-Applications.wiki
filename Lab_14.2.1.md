@@ -38,6 +38,7 @@ The image below shows the website before the HTTP verbs were added
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/885c3db6-a868-429d-81c2-7448ba2b9c2c)
 
 Now, use the Deny Verb section and include ?, <, and >
+* VERY IMPORTANT - make sure to go into Edit Feature Settings and uncheck Allow unlisted verbs
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff6ae8fe-53cb-4179-b1fe-dc0c844c2423)
 
