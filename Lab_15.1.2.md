@@ -157,11 +157,15 @@ mysql> SELECT name FROM cats WHERE owner = 'Charlie';
 1 row in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/98e16214-3580-4bd7-8ac9-8c700e3c90bd)
+
 Deleting a record from a table.  Use a [DELETE](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
 
 ```
-mysql> DELETE FROM cats WHERE name='Freya';
+mysql> DELETE FROM cats WHERE name = 'Freya';
 Query OK, 1 row affected (0.05 sec)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ecb17610-141a-4e5b-a601-8f2b247fccde)
 
 mysql> SELECT * FROM cats;
 +----+---------+--------+------------+
@@ -173,14 +177,17 @@ mysql> SELECT * FROM cats;
 2 rows in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1bd154d9-8ad3-4ac1-acb3-31c25776307f)
 
-Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTERclause to specify the location of the new column:
+Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTER clause to specify the location of the new column:
 
 ```
 mysql> ALTER TABLE cats ADD gender CHAR(1) AFTER name;
 Query OK, 0 rows affected (0.24 sec)
 Records: 0  Duplicates: 0  Warnings: 0
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ee39a6c6-1e3e-4d6b-9c3d-831f4bd1b37b)
 
 Use [DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) to check the result:
 
@@ -197,6 +204,9 @@ mysql> DESCRIBE cats;
 +--------+------------------+------+-----+---------+----------------+
 5 rows in set (0.00 sec)
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/4d99360a-c833-440f-817a-d2fc0d1008c9)
+
 
 [SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) shows a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement, which provides even more details on the table:
 
@@ -215,12 +225,16 @@ Create Table: CREATE TABLE `cats` (
 1 row in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/441073fe-8ffa-48d0-9d23-e00d3c0ffe65)
+
 Use [ALTER TABLE...DROP](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) to delete a column:
 
 ```
 mysql> ALTER TABLE cats DROP gender;
 Query OK, 0 rows affected (0.19 sec)
 Records: 0  Duplicates: 0  Warnings: 0
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/252c13d5-9510-4606-8c64-2557d7d8175f)
 
 mysql> DESCRIBE cats;
 +-------+------------------+------+-----+---------+----------------+
@@ -234,11 +248,16 @@ mysql> DESCRIBE cats;
 4 rows in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ef646dd2-b7ed-4437-beba-9eb49fc03378)
+
 *** 
 
 ## `SUBMIT: Screenshots of:`
 
 SELECT * FROM cats;
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/d5530176-0560-4ec0-92ca-ff29c396da7b)
 
 DESCRIBE cats;
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/996a136a-1a23-4dd8-b7ec-488cd1bb0d82)
