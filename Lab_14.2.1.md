@@ -33,15 +33,17 @@ From there, there are options to choose from. These include File Name Extensions
 
 To avoid others using scripting, it's a good idea to get rid of verbs that are commonly used in scripting, then the IIS can pinpoint a request that has the denied verbs and stop it from working. Luckily this also works with nouns, such as GET and POST. 
 
-The image below shows the website before the HTTP verbs/Nouns were added
+The image below shows the website before any changes were made
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ba46422f-f270-4b4f-aa39-d024b00cc9d0)
 
 
+Now, use the URL section and include http://192.168.7.187?<script>alert(1)</script>
 
-Now, use the Deny Verb section and include GET
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ac1f85c7-8dae-437e-b027-5a9b5ba691dc)
 
 
-
-Exit the homepage and refresh the website, then head back to CMD to try again. There should be an error. 
+Exit the homepage and refresh the website, then head back to the website and refresh. There should be an error 
 
 
 
