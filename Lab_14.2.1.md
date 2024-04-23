@@ -44,7 +44,7 @@ Now, use the Deny Verb section and include ?, <, and >
 
 Exit the homepage and refresh the website, then head back to the browser page and refresh that too. Now there should be an error. 
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/df918617-d1c0-42d9-aa1c-b6dab6c22acb)
 
 
 ***
