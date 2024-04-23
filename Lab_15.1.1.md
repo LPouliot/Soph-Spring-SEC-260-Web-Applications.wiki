@@ -30,8 +30,6 @@ Set MySQL to start on server boot:
 Run this command to finish setting up the installation:
 * mysql_secure_installation
 
-
-
 You will be asked for the root password. Because you didn't set it earlier, press Enter to set a password now. Remember your password!
 
 Type "Y" to set the root password.
