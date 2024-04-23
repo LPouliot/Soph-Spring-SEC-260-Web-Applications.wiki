@@ -143,6 +143,8 @@ mysql> SELECT * FROM cats;
 3 rows in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/6d57a18b-99a1-42e9-a114-03b63d264aa5)
+
 To select specific columns and rows by a certain condition using the WHERE clause:
 
 ```
