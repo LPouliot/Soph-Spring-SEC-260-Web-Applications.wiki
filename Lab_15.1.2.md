@@ -64,6 +64,8 @@ mysql> USE pets
 Database changed
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ab68bc77-8dd0-44b4-b177-3f96c5367895)
+
 The [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement tells MySQL to use pets as the default database for subsequent statements. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
 
 ```
@@ -77,9 +79,11 @@ CREATE TABLE cats
 );
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f64c52b0-e449-4684-9805-bfac22d1549f)
+
 Data types you can use in each column are explained in [Data Types](http://dev.mysql.com/doc/refman/5.7/en/data-types.html). [Using Primary Keys](http://dev.mysql.com/doc/refman/5.7/en/optimizing-primary-keys.html) explains the concept of a primary key. What follows a # on each line is a comment, which is ignored by the mysql client; see [Comment SyntaxLinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/comments.html) for other comment styles.
 
-Check if the table has been created with a [SHOW TABLESLinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/show-tables.html) statement:
+Check if the table has been created with a [SHOW TABLES](http://dev.mysql.com/doc/refman/5.7/en/show-tables.html) statement:
 
 ```
 mysql> SHOW TABLES;
@@ -90,6 +94,9 @@ mysql> SHOW TABLES;
 +----------------+
 1 row in set (0.00 sec)
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/d56e16ae-c910-4eda-9d91-9dad807dc11b)
+
 
 [DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) shows information on all columns of a table:
 
@@ -106,6 +113,8 @@ mysql> DESCRIBE cats;
 4 rows in set (0.00 sec)
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/99edb285-89e6-407d-9af9-87a481f54401)
+
 Adding records into a table.  Use, for example, an [INSERT...VALUES](http://dev.mysql.com/doc/refman/5.7/en/insert.html) statement:
 
 ```
@@ -114,6 +123,9 @@ INSERT INTO cats ( name, owner, birth) VALUES
   ( 'Freya', 'Gutenberg', '2017-11-10' ),
   ( 'Patches', 'Charlie', '2015-05-15' );
 ```
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/db41ccfc-6f92-4aa9-8e18-d332e9a205c7)
+
 
 See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
 
