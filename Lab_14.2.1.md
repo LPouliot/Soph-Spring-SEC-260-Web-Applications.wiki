@@ -41,6 +41,10 @@ Now, use the Deny Verb section and include ?, <, and >
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff6ae8fe-53cb-4179-b1fe-dc0c844c2423)
 
+Exit the homepage and refresh the website, then head back to the browser page and refresh that too. Now there should be an error. 
+
+
+
 
 ***
 # `Choose The Best Authentication Method for The Purpose`
