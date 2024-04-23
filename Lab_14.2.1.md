@@ -39,7 +39,14 @@ Below is what GET looks like when it has not been blocked. It shows everything f
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c8b1c720-a49b-4f29-a774-100851a0ec0e)
 
-Head over to 
+Head over to Deny Verb and add GET
+* Make sure to go back to the homepage and refresh
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7b669388-2d25-41ea-a19a-4ef8eb7ecd86)
+
+Once the website is refreshed, try the GET request again. This time there should be a different answer
+
+
 
 
 ***
