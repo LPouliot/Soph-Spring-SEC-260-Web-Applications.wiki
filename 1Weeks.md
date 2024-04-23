@@ -240,7 +240,7 @@
 
 ***
 
-## Week 15.1
+## Week 15.1 SQL Basics
 
 > [Class Notes]()
 >
