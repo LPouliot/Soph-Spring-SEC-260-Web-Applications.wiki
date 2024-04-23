@@ -41,13 +41,14 @@ You will be asked more questions as part of the security configuration. It is a 
 Restart Apache:
 * sudo systemctl restart httpd.service
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/bc649151-7f8b-4ac0-b2a4-a9e2ed9bae32)
 
 ***
 
 ## `Test PHP processing on Apache`
 
 Create a new PHP file under the /var/www/html directory:
-* sudo vim /var/www/html/info.php
+* sudo vi /var/www/html/info.php
 
 
 When the file opens, type in the following code:
@@ -58,6 +59,8 @@ phpinfo();
 ?>
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c9349add-f376-4ac6-bea1-c1817944109e)
+
 To verify it worked, type this URL in your browser (Kali):
 * http://your server's IP address/info.php
 
@@ -65,7 +68,12 @@ To verify it worked, type this URL in your browser (Kali):
 
 ## `Submit Screenshot of info.php accessed from browser - showing mysqli info. Similar to this:`
 
+Yay it works 
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a50d4ad7-378f-40bd-b0a8-a66b225d9b84)
 
+Submission here 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/7752b96c-8c1d-4b02-814a-bf5ef2a5c513)
 
 
