@@ -1,0 +1,222 @@
+# Create MySQL Database
+
+## Basic Operations with MySQL
+
+Here are some basic operations with the MySQL server. [SQL Statement Syntax](https://dev.mysql.com/doc/refman/5.7/en/sql-statements.html) explains in detail the rich syntax and functionality of the SQL statements that are illustrated below.
+
+Log into your MySQL Server:
+
+```
+#> mysql -u root -p
+```
+
+Showing existing databases.  Use a [SHOW DATABASES](http://dev.mysql.com/doc/refman/5.7/en/show-databases.html) statement:
+
+```
+mysql> SHOW DATABASES;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+4 rows in set (0.00 sec)
+```
+
+
+Creating a new database.  Use a [CREATE DATABASE](http://dev.mysql.com/doc/refman/5.7/en/create-database.html) statement:
+
+```
+mysql> CREATE DATABASE pets;
+Query OK, 1 row affected (0.01 sec)
+```
+
+Check if the database has been created:
+
+```
+mysql> SHOW DATABASES;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| pets               |
+| sys                |
++--------------------+
+5 rows in set (0.00 sec)
+```
+
+Creating a table inside a database.  First, pick the database in which you want to create the table with a [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement:
+
+```
+mysql> USE pets
+Database changed
+```
+
+The [USE](http://dev.mysql.com/doc/refman/5.7/en/use.html) statement tells MySQL to use pets as the default database for subsequent statements. Next, create a table with a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement:
+
+```
+CREATE TABLE cats
+(
+  id              INT unsigned NOT NULL AUTO_INCREMENT, # Unique ID for the record
+  name            VARCHAR(150) NOT NULL,                # Name of the cat
+  owner           VARCHAR(150) NOT NULL,                # Owner of the cat
+  birth           DATE NOT NULL,                        # Birthday of the cat
+  PRIMARY KEY     (id)                                  # Make the id the primary key
+);
+```
+
+Data types you can use in each column are explained in [Data Types](http://dev.mysql.com/doc/refman/5.7/en/data-types.html). [Using Primary Keys](http://dev.mysql.com/doc/refman/5.7/en/optimizing-primary-keys.html) explains the concept of a primary key. What follows a # on each line is a comment, which is ignored by the mysql client; see [Comment SyntaxLinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/comments.html) for other comment styles.
+
+Check if the table has been created with a [SHOW TABLESLinks to an external site.](http://dev.mysql.com/doc/refman/5.7/en/show-tables.html) statement:
+
+```
+mysql> SHOW TABLES;
++----------------+
+| Tables_in_pets |
++----------------+
+| cats           |
++----------------+
+1 row in set (0.00 sec)
+```
+
+[DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) shows information on all columns of a table:
+
+```
+mysql> DESCRIBE cats;
++-------+------------------+------+-----+---------+----------------+
+| Field | Type             | Null | Key | Default | Extra          |
++-------+------------------+------+-----+---------+----------------+
+| id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| name  | varchar(150)     | NO   |     | NULL    |                |
+| owner | varchar(150)     | NO   |     | NULL    |                |
+| birth | date             | NO   |     | NULL    |                |
++-------+------------------+------+-----+---------+----------------+
+4 rows in set (0.00 sec)
+```
+
+Adding records into a table.  Use, for example, an [INSERT...VALUES](http://dev.mysql.com/doc/refman/5.7/en/insert.html) statement:
+
+```
+INSERT INTO cats ( name, owner, birth) VALUES
+  ( 'Siggy', 'Harold', '2018-01-05' ),
+  ( 'Freya', 'Gutenberg', '2017-11-10' ),
+  ( 'Patches', 'Charlie', '2015-05-15' );
+```
+
+See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
+
+Retrieving records from a table.  Use a [SELECT](http://dev.mysql.com/doc/refman/5.7/en/select.html) statement, and “*” to match all columns:
+
+```
+mysql> SELECT * FROM cats;
++----+---------+--------+------------+
+| id | name    | owner  | birth      |
++----+---------+--------+------------+
+|  1 | Siggy   | Harold | 2018-01-05 |
+|  2 | Freya  | Greta  | 2017-11-10 |
+|  3 | Patches | Charlie  | 2015-05-15 |
++----+---------+--------+------------+
+3 rows in set (0.00 sec)
+```
+
+To select specific columns and rows by a certain condition using the WHERE clause:
+
+```
+mysql> SELECT name FROM cats WHERE owner = 'Charlie';
++--------+
+| name   |
++--------+
+| Patches|
++--------+
+1 row in set (0.00 sec)
+```
+
+Deleting a record from a table.  Use a [DELETE](http://dev.mysql.com/doc/refman/5.7/en/delete.html) statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
+
+```
+mysql> DELETE FROM cats WHERE name='Freya';
+Query OK, 1 row affected (0.05 sec)
+
+mysql> SELECT * FROM cats;
++----+---------+--------+------------+
+| id | name    | owner  | birth      |
++----+---------+--------+------------+
+|  1 | Siggy   | Harold | 2018-01-05 |
+|  3 | Patches | Charlie | 2015-05-15 |
++----+---------+--------+------------+
+2 rows in set (0.00 sec)
+```
+
+
+Adding or deleting a column from a table.  Use an [ALTER TABLE...ADD](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) statement to add a column. You can use, for example, an AFTERclause to specify the location of the new column:
+
+```
+mysql> ALTER TABLE cats ADD gender CHAR(1) AFTER name;
+Query OK, 0 rows affected (0.24 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+```
+
+Use [DESCRIBE](http://dev.mysql.com/doc/refman/5.7/en/explain.html) to check the result:
+
+```
+mysql> DESCRIBE cats;
++--------+------------------+------+-----+---------+----------------+
+| Field  | Type             | Null | Key | Default | Extra          |
++--------+------------------+------+-----+---------+----------------+
+| id     | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| name   | varchar(150)     | NO   |     | NULL    |                |
+| gender | char(1)          | YES  |     | NULL    |                |
+| owner  | varchar(150)     | NO   |     | NULL    |                |
+| birth  | date             | NO   |     | NULL    |                |
++--------+------------------+------+-----+---------+----------------+
+5 rows in set (0.00 sec)
+```
+
+[SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) shows a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/create-table.html) statement, which provides even more details on the table:
+
+```
+mysql> SHOW CREATE TABLE cats\G
+*************************** 1. row ***************************
+       Table: cats
+Create Table: CREATE TABLE `cats` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(150) NOT NULL,
+  `gender` char(1) DEFAULT NULL,
+  `owner` varchar(150) NOT NULL,
+  `birth` date NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=latin1
+1 row in set (0.00 sec)
+```
+
+Use [ALTER TABLE...DROP](http://dev.mysql.com/doc/refman/5.7/en/alter-table.html) to delete a column:
+
+```
+mysql> ALTER TABLE cats DROP gender;
+Query OK, 0 rows affected (0.19 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+mysql> DESCRIBE cats;
++-------+------------------+------+-----+---------+----------------+
+| Field | Type             | Null | Key | Default | Extra          |
++-------+------------------+------+-----+---------+----------------+
+| id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| name  | varchar(150)     | NO   |     | NULL    |                |
+| owner | varchar(150)     | NO   |     | NULL    |                |
+| birth | date             | NO   |     | NULL    |                |
++-------+------------------+------+-----+---------+----------------+
+4 rows in set (0.00 sec)
+```
+
+*** 
+
+## `SUBMIT: Screenshots of:`
+
+SELECT * FROM cats;
+
+
+DESCRIBE cats;
