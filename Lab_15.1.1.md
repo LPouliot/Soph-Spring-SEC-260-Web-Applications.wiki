@@ -1,9 +1,12 @@
 # Install MySQL on PHP Server
 
 ## `Installing MySQL on an Apache PHP Server (LAMP Stack)`
+
 * Make sure you have php installed in your web server (rocky)
 * We will add the php-mysql package to your installation:
 * yum install php-mysqlnd
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/16edb88f-6d61-45e3-847b-45930b22869e)
 
 ***
 
@@ -12,14 +15,22 @@
 Install MariaDB, which is a community-developed fork of MySQL:
 * yum install mariadb-server mariadb
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b209cd85-fa0e-4733-8c6a-8aafc8e0c707)
+
 Start the service:
 * systemctl start mariadb
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b285447e-3c83-4e52-8c3c-0d0cc9b2750a)
 
 Set MySQL to start on server boot:
 * systemctl enable mariadb.service
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/17565071-ddc2-44ad-b1c3-86ede4be6815)
+
 Run this command to finish setting up the installation:
 * mysql_secure_installation
+
+
 
 You will be asked for the root password. Because you didn't set it earlier, press Enter to set a password now. Remember your password!
 
