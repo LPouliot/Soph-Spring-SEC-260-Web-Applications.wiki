@@ -22,6 +22,13 @@ Enabling filtering rules is vital for safety, as they can restrict the types of 
 
 ## Steps taken to implement them 
 
+Open up the Internet Information Services (IIS) Manager and look for the specific webpage that is going to be changed. Make sure to be in the default website home page before entering Request Filtering 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/08ff7fd9-b549-44cc-95ce-b43770baa817)
+
+From there, there are options to choose from. These include File Name Extensions, Rules, Hidden Segments, URLs, HTTP Verbs, Headers, and Query Strings. All of these can be changed, such as their settings. Adding and denying inputted material is also allowed. For this test, head into the HTTP Verbs section and find Deny Verb 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/89016431-540a-4bea-b068-ffd3393b84c9)
 
 
 
