@@ -46,7 +46,7 @@ Head over to Deny Verb and add GET
 
 Once the website is refreshed, try the GET request again. This time there should be a different answer
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/539519f6-37a3-42d9-aab4-89173bc03cb2)
 
 
 ***
