@@ -3,6 +3,7 @@
 ## Follow-up Lab to IIS Security Research:
 
 ### Using your IIS server VM from last session, implement 4 of the security controls you researched in your IIS homework assignment.
+* 192.168.7.187
 
 ***
 
@@ -30,6 +31,15 @@ From there, there are options to choose from. These include File Name Extensions
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/89016431-540a-4bea-b068-ffd3393b84c9)
 
+To avoid others using scripting, it's a good idea to get rid of verbs that are commonly used in scripting, then the IIS can pin point a request that has the denied verbs and stop it from working.
+
+The image below shows the website before the HTTP verbs were added
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/885c3db6-a868-429d-81c2-7448ba2b9c2c)
+
+Now, use the Deny Verb section and include ?, <, and >
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff6ae8fe-53cb-4179-b1fe-dc0c844c2423)
 
 
 ***
