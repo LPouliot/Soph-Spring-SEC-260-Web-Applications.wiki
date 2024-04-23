@@ -31,20 +31,18 @@ From there, there are options to choose from. These include File Name Extensions
 
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/89016431-540a-4bea-b068-ffd3393b84c9)
 
-To avoid others using scripting, it's a good idea to get rid of verbs that are commonly used in scripting, then the IIS can pin point a request that has the denied verbs and stop it from working.
+To avoid others using scripting, it's a good idea to get rid of verbs that are commonly used in scripting, then the IIS can pinpoint a request that has the denied verbs and stop it from working. Luckily this also works with nouns, such as GET and POST. 
 
-The image below shows the website before the HTTP verbs were added
+The image below shows the website before the HTTP verbs/Nouns were added
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/885c3db6-a868-429d-81c2-7448ba2b9c2c)
 
-Now, use the Deny Verb section and include ?, <, and >
-* VERY IMPORTANT - make sure to go into Edit Feature Settings and uncheck Allow unlisted verbs
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ff6ae8fe-53cb-4179-b1fe-dc0c844c2423)
+Now, use the Deny Verb section and include GET
 
-Exit the homepage and refresh the website, then head back to the browser page and refresh that too. Now there should be an error. 
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/df918617-d1c0-42d9-aa1c-b6dab6c22acb)
+
+Exit the homepage and refresh the website, then head back to CMD to try again. There should be an error. 
+
 
 
 ***
