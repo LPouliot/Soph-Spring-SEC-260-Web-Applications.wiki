@@ -103,7 +103,7 @@ It is easiest to modify the birthday page/script for this challenge so make copi
 Modify owner.html so that the form asks for owner's last name and then calls owner.php
 * in addition to the text changes, update name="name" to name="owner" for the input box.
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ac4b734a-cc52-47a4-ac53-0579a3c60765)
 
 Modify owner.php so it looks up and displays the cat record for that owner.
 * The POST parameter is now called "owner"
