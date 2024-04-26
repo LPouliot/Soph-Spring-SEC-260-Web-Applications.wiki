@@ -14,7 +14,7 @@ First, we need to create a new MySQL user that Apache/PHP will use to access the
 * Then, replace user and password with your values:
 
 ```
-GRANT ALL PRIVILEGES ON pets.* To 'user'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON pets.* To 'lily'@'localhost' IDENTIFIED BY 'lily123';
 ```
 
 Exit MySQL - and then log back in as your new user (mysql -u user -p) to verify the account works and can access the pets database
