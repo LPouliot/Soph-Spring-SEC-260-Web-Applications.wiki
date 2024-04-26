@@ -18,6 +18,9 @@ GRANT ALL PRIVILEGES ON pets.* To 'lily'@'localhost' IDENTIFIED BY 'lily123';
 ```
 
 Exit MySQL - and then log back in as your new user (mysql -u user -p) to verify the account works and can access the pets database
+* `mysql -u lily -p`
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5b310549-f898-4b14-814a-ccc84ceab831)
 
 
 ***
@@ -42,14 +45,16 @@ Cat's Name: <input type="text" name="name" id="name"></br>
 </html>
 ```
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/8008260d-acb8-49d4-98b9-7b67be0b7fec)
+
 Sample birthday.php (Remember: // are comments and not needed)
 
 ```
 <?php
 // Set the vars used for your DB connection, using new acct creds
 // Replace the values with your values below
-  $username="cyber";
-  $password="dog";
+  $username="lily";
+  $password="lily123";
   $database="pets";
 
 //Acquire the Cat's name from your html POST
@@ -67,7 +72,7 @@ Sample birthday.php (Remember: // are comments and not needed)
   $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
 
 
-//Resource id results must be iterpreted
+//Resource id results must be interpreted
 //This while loop will run thru the results row by row & echo name & birth fields
 if ($result->num_rows > 0) {
   while($row=$result->fetch_assoc()) {
@@ -82,6 +87,9 @@ if ($result->num_rows > 0) {
 
 ***
 ## `Submit: Screenshot of successful birthday lookup (through browser)`
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/641f4870-9e8a-47ad-834a-3ebaab5f33f2)
+
 
 
 ***
