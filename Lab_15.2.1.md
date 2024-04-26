@@ -88,9 +88,9 @@ if ($result->num_rows > 0) {
 ***
 ## `Submit: Screenshot of successful birthday lookup (through browser)`
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/641f4870-9e8a-47ad-834a-3ebaab5f33f2)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/484fc8a8-ec2a-4578-8a1f-ef5cec23ef16)
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c71a27b9-5dac-4e4e-a990-53e5b03b9fd0)
 
 ***
 ## `Challenge 2 - Form and script so owner can access their cat's record`
