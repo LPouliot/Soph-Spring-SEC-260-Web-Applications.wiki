@@ -130,11 +130,20 @@ Hints:
 * You will want to add an OR statement to the WHERE clause that is always true.
 * Pay attention to the single quotes!
 
+I was paying attention to the example in the lecture from today and was playing around with the options to see what I could come up with 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5d3de191-d150-4b08-acd8-ce61d677dee7)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/397893af-f9ee-457f-9c85-cded4ff1780a)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/34bc1588-0efa-4b8a-85d2-76e7d08f2581)
 
 ***
 ## `Submit: Screenshot with returned records (SQL Injection through browser)`
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/f24ab5d0-9318-4449-8d66-954b2d7e46ac)
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/336b3c35-33cf-4698-a584-08f00e260ae3)
 
 
 
