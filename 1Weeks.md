@@ -252,7 +252,7 @@
 
 ## Week 15.2 SQL Basics
 
-> [Class Notes]()
+> [Class Notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Class_Notes_15)
 >
 > [Lab-1]()
 >
