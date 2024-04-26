@@ -95,17 +95,22 @@ if ($result->num_rows > 0) {
 ***
 ## `Challenge 2 - Form and script so owner can access their cat's record`
 
-It is easiest to modify the birthday page/script for this challenge so make copies of birthday.html and birthday.php as owner.html and owner.php
+It is easiest to modify the birthday page/script for this challenge so make copies of `birthday.html and birthday.php as owner.html and owner.php`
+* `cp birthday.php owner.php`
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/057b23cf-6162-4c4a-8bde-e4fe5e3216b8)
 
 Modify owner.html so that the form asks for owner's last name and then calls owner.php
 * in addition to the text changes, update name="name" to name="owner" for the input box.
+
 
 
 Modify owner.php so it looks up and displays the cat record for that owner.
 * The POST parameter is now called "owner"
 * Update the echo line to have the different fields from the database display for the cat's record.
 * "</br>" adds a line break if you want them on different lines.
+
+
 
 ***
 ## `Submit: Screenshot of a successful lookup (through browser)`
