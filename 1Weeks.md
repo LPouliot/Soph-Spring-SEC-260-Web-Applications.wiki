@@ -262,4 +262,4 @@
 
 ## Final!!
 
-> [Study-Guide]()
+> [Study-Guide](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Final-Exam-Study-Guide)
