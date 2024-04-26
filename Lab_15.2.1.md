@@ -110,10 +110,15 @@ Modify owner.php so it looks up and displays the cat record for that owner.
 * Update the echo line to have the different fields from the database display for the cat's record.
 * "</br>" adds a line break if you want them on different lines.
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/c3a07a4f-cc63-4744-8793-2e85ef5a1886)
 
 ***
 ## `Submit: Screenshot of a successful lookup (through browser)`
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/5c230c33-a372-48a8-a92d-d1766b63af10)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/11738199-202a-42a5-ba9b-bbf034b93e84)
+
 
 ***
 ## `Challenge 3 - SQL Injection`
