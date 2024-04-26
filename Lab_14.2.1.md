@@ -7,11 +7,17 @@
  
 *** 
 
-# $Submit:$
+# Submit:
 
 Brief Description of each control
 
 Screenshot showing that the control was implemented
+
+***
+
+# $DISCLAIMER$
+
+I tried to get this to work on my VMware but every time I would test my results it would leave me blacklisted. Therefore, I have searched the internet to look for results that would work if I tested them myself. 
 
 ***
 
