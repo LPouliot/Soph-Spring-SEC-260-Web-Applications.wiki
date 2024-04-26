@@ -1,0 +1,124 @@
+# MySQL and PHP Integration Lab
+
+## `Lab Preparation`
+
+Start your rocky VM
+
+Make sure that httpd and mariadb services are running
+
+Connect to your mysql configuration (mysql -u root -p)
+
+Check to see that the pets database is present
+
+First, we need to create a new MySQL user that Apache/PHP will use to access the DB. (Easy look up)
+* Then, replace user and password with your values:
+
+```
+GRANT ALL PRIVILEGES ON pets.* To 'user'@'localhost' IDENTIFIED BY 'password';
+```
+
+Exit MySQL - and then log back in as your new user (mysql -u user -p) to verify the account works and can access the pets database
+
+
+***
+## `Challenge 1 - Cat birthday lookup form and script`
+
+For this challenge, you will create an html form to look up a cat's birthday from the 'pets' database.  To do this, you can create two files in your /var/www/html directory:
+
+* birthday.html: this file has the form that users can browse to and enter a cat's name
+* birthday.php: the php script that the birthday.html form calls and performs a query in the mysql database
+
+Sample birthday.html:
+
+```
+<html>
+<body>
+<form action="birthday.php" method="post">
+Look up your cat's birthday! </br>
+Cat's Name: <input type="text" name="name" id="name"></br>
+<input type="Submit">
+</form>
+</body>
+</html>
+```
+
+Sample birthday.php (Remember: // are comments and not needed)
+
+```
+<?php
+// Set the vars used for your DB connection, using new acct creds
+// Replace the values with your values below
+  $username="cyber";
+  $password="dog";
+  $database="pets";
+
+//Acquire the Cat's name from your html POST
+  $name=$_POST['name'];
+
+//Establish MySQL connection called $mysqli
+  $mysqli=new mysqli('localhost', $username, $password, $database);
+
+
+//Define your query - pay close attention to ' and "!
+  $query="SELECT * FROM cats WHERE name='".$name."'";
+
+//Run query - result is reurned as a resource id
+//If query has error, _LINE_ will print the error from mysql
+  $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
+
+
+//Resource id results must be iterpreted
+//This while loop will run thru the results row by row & echo name & birth fields
+if ($result->num_rows > 0) {
+  while($row=$result->fetch_assoc()) {
+  echo $row['name']."'s birthday is ".$row['birth']."</br>";
+  }
+  }
+  else {
+  echo 'NO RESULTS';
+  }
+?>
+```
+
+***
+## `Submit: Screenshot of successful birthday lookup (through browser)`
+
+
+***
+## `Challenge 2 - Form and script so owner can access their cat's record`
+
+It is easiest to modify the birthday page/script for this challenge so make copies of birthday.html and birthday.php as owner.html and owner.php
+
+
+Modify owner.html so that the form asks for owner's last name and then calls owner.php
+* in addition to the text changes, update name="name" to name="owner" for the input box.
+
+
+Modify owner.php so it looks up and displays the cat record for that owner.
+* The POST parameter is now called "owner"
+* Update the echo line to have the different fields from the database display for the cat's record.
+* "</br>" adds a line break if you want them on different lines.
+
+***
+## `Submit: Screenshot of a successful lookup (through browser)`
+
+***
+## `Challenge 3 - SQL Injection`
+
+The forms and scripts we have created are vulnerable to SQL injection!  The challenge is to see if you can display all cat's birthdays (birthdate form) and/or records (owner form) using SQL injection.
+
+Hints:
+* The key is closely reviewing the "$query = syntax" section.  Spend some time writing out what the query would look like as it is passed to the database.
+* You will want to add an OR statement to the WHERE clause that is always true.
+* Pay attention to the single quotes!
+
+
+***
+## `Submit: Screenshot with returned records (SQL Injection through browser)`
+
+
+
+
+
+
+
