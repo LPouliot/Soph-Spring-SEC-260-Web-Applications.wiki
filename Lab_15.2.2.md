@@ -15,7 +15,7 @@ Make sure pets database is loaded
 
 Using the birthday html and scripts as a template, you will create a version using prepared statements.Copy birthday.html to birthday-sec.html. Update the new html file to point to birthday-sec.php
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/e26be496-de6e-463b-b17e-6200b96cda5a)
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/87d3d5da-f315-460a-b3d7-52dbc45ca756)
 
 ***
 
