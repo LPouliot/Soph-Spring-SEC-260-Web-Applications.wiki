@@ -11,13 +11,16 @@ Make sure pets database is loaded
 
 
 ***
-## `Create a PHP script with a prepared statement`
+## `Create a html script with a prepared statement`
 
-Using the birthday html and scripts as a template, you will create a version using prepared statements.
+Using the birthday html and scripts as a template, you will create a version using prepared statements.Copy birthday.html to birthday-sec.html. Update the new html file to point to birthday-sec.php
 
-Copy birthday.html to birthday-sec.html. Update the new html file to point to birthday-sec.php
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/e26be496-de6e-463b-b17e-6200b96cda5a)
 
-Create birthday-sec.php using prepared statements:
+***
+
+## Create birthday-sec.php using prepared statements:
+
 * The first part of the php script with the database variables, $name=$_POST['name'] and "$mysqli = new ..." will be the same.
 
 * Then it gets different:
@@ -47,6 +50,39 @@ Create birthday-sec.php using prepared statements:
     * example: else {
     * echo 'No Results';
     * }
+
+```
+<?php
+  $username="apache_php";
+  $password="password";
+  $database="pets";
+
+  $name=$_POST['name'];
+
+  $mysqli=new mysqli('localhost', $username, $password, $database);
+
+  $stmt=$mysqli->prepare("SELECT birth FROM cats WHERE name=?");
+
+  $stmt->bind_param('s', $name);
+
+  $stmt->execute();
+
+  $stmt->bind_result($birth);
+
+  $stmt->store_result();
+
+  if ($stmt->num_rows > 0) {
+    while ($stmt->fetch()) {
+      echo $name . "'s birthday is " . $birth . "</br>";
+    }
+  } else {
+    echo 'NO RESULTS';
+  }
+
+  $stmt->close();
+  $mysqli->close();
+?>
+```
 
 *** 
 ## `Submissions`
