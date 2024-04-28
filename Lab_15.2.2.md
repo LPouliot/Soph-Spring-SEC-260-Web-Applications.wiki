@@ -89,8 +89,6 @@ Using the birthday html and scripts as a template, you will create a version usi
 
 ### Submit screenshot of .php file and successful web result
 
-![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ad05c45f-5da3-4743-a7fe-80bd662271be)
-
 
 
 ### Submit screenshot of SQLi attempt & web results using new .php file
