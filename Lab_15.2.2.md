@@ -55,7 +55,7 @@ Using the birthday html and scripts as a template, you will create a version usi
 <?php
   $username="apache_php";
   $password="password";
-  $database="pets";
+  $database="cats";
 
   $name=$_POST['name'];
 
