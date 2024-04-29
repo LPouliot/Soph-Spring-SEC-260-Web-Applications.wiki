@@ -89,8 +89,16 @@ Using the birthday html and scripts as a template, you will create a version usi
 
 ### Submit screenshot of .php file and successful web result
 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/756a43ec-f857-4e12-8e8b-6a2be1026104)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/45d364e5-4322-433e-b53f-dfe2647e2b3b)
 
 
 ### Submit screenshot of SQLi attempt & web results using new .php file
+
+Attempting to use the same SQL Injection from the previous lab
+* 'OR '1'='1
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/1f7e2008-afc3-4021-a4e2-9b547c7e9927)
 
 
