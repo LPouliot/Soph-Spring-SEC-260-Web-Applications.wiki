@@ -127,8 +127,20 @@ Go to Online Certification Authority, click select, and choose the certification
 
 To bind the certificate to the website with the website hosting the Web Adaptor, it must be bound to port 443 in IIS. 
 
-Select the site in tree view in the actions page and choose bindings 
+Select the site in tree view on the actions page and choose bindings 
 * If port 443 is not there, click add and type, then select https.
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/e6d75d40-5bfb-4de1-b390-18a7903fc1bf)
+
+From SSL certificate down-down, select the certificate name and then OK
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b2e708bb-e723-4581-b417-5d018fa87f68)
+
+To check the web adaptor's configuration:
+* https://webadaptor.domain.com/arcgis/webadaptor
+
+To check the HTTPS request to the ArcGIS Server Manager:
+* https://webadaptor.domain.com/arcgis/manager
 
 
 
