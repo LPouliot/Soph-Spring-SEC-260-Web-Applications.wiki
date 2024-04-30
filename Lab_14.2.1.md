@@ -85,7 +85,7 @@ Enable anonymous authentication and enable Windows authentication
 
 To set secure access, disable anonymous authentication and enable windows authentication
 
-
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/d59a1cff-1166-4739-85f2-b162530a827c)
 
 ***
 # `Never let code-detailed errors leak`
@@ -106,3 +106,29 @@ Opening the machine.config file located in %systemroot%\Microsoft.NET\Framework\
 HTTPS is a method used for security, as it is a protocol that encrypts data exchanged between web servers and clients. It prevents tampering, spoofing, and any other forms of eavesdropping. To utilize HTTPS, a digital certificate is needed from a trusted certificate authority, or CA, which verifies the web server's identity and authenticity.
 
 ## Steps taken to implement them 
+* [Enabling SSL on your web server](https://enterprise.arcgis.com/en/web-adaptor/10.3/install/iis/enable-https-on-your-web-server-server-.htm)
+
+In ISS Manager, head to the connections page and select Server Certificates 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/3d52d955-b504-4f2a-9b19-5df4d3fccb23)
+
+Go over to actions and create a domain certificate 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/ef98d554-0da8-424d-ba1a-3b30c73c6bea)
+
+In Distinguished Name Properties, enter the required information on the certificate:
+* Common Name: give a fully qualified domain name of the machine
+* Other Sectors: enter information for specific organization and location
+* Click Next when done
+
+Go to Online Certification Authority, click select, and choose the certification authority the domain will sign. If nothing is there, check in the Specify Online Certification Authority. 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/6d7d7fe2-be65-40a1-bee6-8120cf2f9fa0)
+
+To bind the certificate to the website with the website hosting the Web Adaptor, it must be bound to port 443 in IIS. 
+
+Select the site in tree view in the actions page and choose bindings 
+* If port 443 is not there, click add and type, then select https.
+
+
+
