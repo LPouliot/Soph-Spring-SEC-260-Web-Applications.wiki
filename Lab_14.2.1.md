@@ -137,10 +137,10 @@ From SSL certificate down-down, select the certificate name and then OK
 ![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/b2e708bb-e723-4581-b417-5d018fa87f68)
 
 To check the web adaptor's configuration:
-* https://webadaptor.domain.com/arcgis/webadaptor
+* `https://webadaptor.domain.com/arcgis/webadaptor`
 
 To check the HTTPS request to the ArcGIS Server Manager:
-* https://webadaptor.domain.com/arcgis/manager
+* `https://webadaptor.domain.com/arcgis/manager`
 
 
 
