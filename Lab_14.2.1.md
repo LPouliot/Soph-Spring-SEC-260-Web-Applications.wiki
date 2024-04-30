@@ -63,6 +63,27 @@ Once the website is refreshed, try the GET request again. This time there should
 When only the basics are applied for authentication, the password is only encoded and not encrypted, which means it is more vulnerable to packet sniffing and decoders. A way to ensure protection is by using Secure Sockets Layer, or SSL. This allows the entire session, including the password, to be encrypted. 
 
 ## Steps taken to implement them 
+* [Enable Security in IIS Manager](https://www.transpara.com/knowledge-base/enable-security-iis-manager/#:~:text=set%20secure%20access%3A-,In%20IIS%20Manager%2C%20click%20the%20virtual%20directory%20for%20which%20you,Enable%20Windows%20Authentication)
+* [Visual KPI Security and Encryption Overview](https://www.transpara.com/knowledge-base/visual-kpi-security/)
+
+Three different levels 
+* The interfaces-the parent directory of the interfaces (data sources)
+* WebService (Designer)
+* Visual KPI Server instance (website)
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/cffc3a68-8a28-4c0a-8b3e-093c7b47e038)
+
+Access can either be opened or closed for the server when it is closed, the user has to authenticate with a username and a password 
+
+For opening access, enter ISS Manager and open Authentication through open features
+ 
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a4e385f8-793b-4523-8bdf-df5b6b00d406)
+
+Enable anonymous authentication and enable Windows authentication 
+
+![image](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/assets/113251856/a52f1ea4-6b87-4c76-83cc-c8a51eb519d0)
+
+To set secure access, disable anonymous authentication and enable windows authentication
 
 
 
@@ -75,7 +96,7 @@ When an application errors or if something goes wrong, a message is displayed to
 
 ## Steps taken to implement them 
 
-
+Opening the machine.config file located in %systemroot%\Microsoft.NET\Framework\<framework version>\Config found in the <system.web> section and adding the tag should be the first step in removing the detailed error. Next, going into the features view in IIS Manager of the selected server, open .NET error pages and edit the modal setting to On or Remote in settings. Heading back to the Features view and editing Error Pages to Custom error pages or Detailed errors for local requests and custom errors for remote requests. These options will now allow errors to be custom-made and manually created to prevent users from seeing any personal data from detailed errors. 
 
 ***
 # `Use HTTPS and Certificates`
