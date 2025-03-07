@@ -49,7 +49,7 @@
 
 2. Start your Kali VM
 * username: champuser
-* password: Lily
+
 
 3. Open a web browser 
 
